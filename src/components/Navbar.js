@@ -15,13 +15,13 @@ export default function Navbar() {
             </div>
             <nav className="text-[#fff]">
                 <ul className="flex gap-[34px]">
-                    <li><a href="#" className={`${asimovian.className} text-2xl` }>Inicio</a></li>
-                    <li><a href="#" className={`${asimovian.className} text-2xl` }>Soluciones</a></li>
-                    <li><a href="#" className={`${asimovian.className} text-2xl` }>Sectores</a></li>
-                    <li><a href="#" className={`${asimovian.className} text-2xl` }>Productos</a></li>
-                    <li><a href="#" className={`${asimovian.className} text-2xl` }>Recursos</a></li>
-                    <li><a href="#" className={`${asimovian.className} text-2xl` }>Nosotros</a></li>
-                    <li><a href="#" className={`${asimovian.className} text-2xl` }>Paquetes Integrados</a></li>
+                    <li><a href="#" className={`${asimovian.className} text-2xl sm:text-base md:text-lg` }>Inicio</a></li>
+                    <li><a href="#" className={`${asimovian.className} text-2xl sm:text-base md:text-lg` }>Soluciones</a></li>
+                    <li><a href="#" className={`${asimovian.className} text-2xl sm:text-base md:text-lg` }>Sectores</a></li>
+                    <li><a href="#" className={`${asimovian.className} text-2xl sm:text-base md:text-lg` }>Productos</a></li>
+                    <li><a href="#" className={`${asimovian.className} text-2xl sm:text-base md:text-lg` }>Recursos</a></li>
+                    <li><a href="#" className={`${asimovian.className} text-2xl sm:text-base md:text-lg` }>Nosotros</a></li>
+                    <li><a href="#" className={`${asimovian.className} text-2xl sm:text-base md:text-lg` }>Paquetes Integrados</a></li>
                 </ul>
             </nav>
             <div className="text-[#fff] flex gap-[18px] ">
