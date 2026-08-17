@@ -52,7 +52,7 @@ export default function Page() {
                 <span className="text-white font-normal text-[1rem] md:text-[1.5rem]">Todo en uno para tu MiPyme</span>
               </div>
               <div className="relative z-10 grid grid-cols-1 md:grid-cols-3 min-h-screen p-[50px] gap-[70px] place-items-center">
-                <article className="bg-white w-[412px] h-[453px] p-[30px] rounded-2xl">
+                <article className="bg-white w-[100%] sm:w-[412px] sm:h-[453px] p-[30px] rounded-2xl">
                     <div>
                       <h3>Venaltec Rural Avanzado</h3>
                     </div>
@@ -69,7 +69,7 @@ export default function Page() {
                     </div>
                 </article>
 
-                <article className="bg-white w-[412px] h-[453px] p-[30px] rounded-2xl">
+                <article className="bg-white w-[100%] sm:w-[412px] sm:h-[453px] p-[30px] rounded-2xl">
                     <div>
                       <h3>Venaltec Rural Avanzado</h3>
                     </div>
@@ -86,7 +86,7 @@ export default function Page() {
                     </div>
                 </article>
 
-                <article className="bg-white w-[412px] h-[453px] p-[30px] rounded-2xl">
+                <article className="bg-white w-[100%] sm:w-[412px] sm:h-[453px] p-[30px] rounded-2xl">
                     <div>
                       <h3>Venaltec Rural Avanzado</h3>
                     </div>
