@@ -1,17 +1,21 @@
 
 import Image from "next/image";
+import IconoFlecha from "../../public/iconos/IconoFlecha";
 
-export default function Cardservicio({titulo, imagen, descripcion, href, textoalt, textoboton}) {
+export default function Cardservicio({titulo, imagen, descripcion, href, textoalt, textoboton, titulopequeño}) {
 
     return(
-        <article className="bg-white border-1 border-[#E2E8F0] rounded-[30px] px-[23px] py-[20] flex flex-col gap-[30px] items-center">
-            <h3 className=" text-[#1A1C1C] text-[2rem] font-bold">{titulo}</h3>
+        <article className="bg-white border-1 border-[#E2E8F0] rounded-[30px] px-[23px] py-[20] flex flex-col gap-[30px] items-center relative w-full sm:w-[463px] sm:h-auto">
+            <h3 className=" text-[#1A1C1C] text-[1.5rem] sm:text-[2rem] text-center font-bold">{titulo}<span className="text-[1rem] pl-[2px] font-bold">{titulopequeño}</span></h3>
 
             <Image className="w-full h-auto rounded-[30px]" src={imagen} alt={textoalt} width={640} height={427}/>
 
-            <p className="text-[#444650]">{descripcion}</p>
-            <div>
-                <a className=" bg-[#1E4F91] px-[17px] md:px-[32px] py-[17px] text-white rounded-[10px]" href={href}>{textoboton}</a>
+            <p className="text-[#444650] pb-[15px]">{descripcion}</p>
+            <div className="absolute -bottom-10 left50 ">
+                <a className="inline-flex items-center gap-2 bg-[#1E4F91] px-[17px] md:px-[32px] py-[17px] text-white rounded-[10px]" href={href}>
+                    <span>{textoboton}</span>
+                    <IconoFlecha/>
+                </a>
             </div>
         </article>
     );

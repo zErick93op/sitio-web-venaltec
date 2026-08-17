@@ -1,7 +1,8 @@
 const servicios = [
   {
     titulo: "Conectividad Satelital",
-    imagen: "/carrusel-inicio/imagen1.webp",
+    titulopequeño:"",
+    imagen: "/servicios/conectividad-satelital.webp",
     descripcion:
       "Internet de alta velocidad incluso en los lugares más remotos.",
     href: "#",
@@ -9,8 +10,9 @@ const servicios = [
     textoboton: "Conectividad Satelital",
   },
   {
-    titulo: "Energía Autónoma (Solar Híbrida)",
-    imagen: "/carrusel-inicio/imagen2.webp",
+    titulo: "Energía Autónoma",
+    titulopequeño:"(Solar Híbrida)",
+    imagen: "/servicios/energia-autonoma.webp",
     descripcion:
       "Energía 24/7 sin depender de la red eléctrica.",
     href: "#",
@@ -18,8 +20,9 @@ const servicios = [
     textoboton: "Energía Autónoma",
   },
   {
-    titulo: "Protección (Ciberseguridad + IA)",
-    imagen: "/carrusel-inicio/imagen3.webp",
+    titulo: "Protección",
+    titulopequeño:"(Ciberseguridad + IA)",
+    imagen: "/servicios/proteccion.webp",
     descripcion:
       "Protección digital y física contra amenazas modernas.",
     href: "#",
@@ -28,7 +31,8 @@ const servicios = [
   },
   {
     titulo: "Continuidad de Negocios",
-    imagen: "/carrusel-inicio/imagen4.webp",
+    titulopequeño:"",
+    imagen: "",
     descripcion:
       "Tu negocio sigue operando, aunque todo falle.",
     href: "#",
