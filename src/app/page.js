@@ -7,7 +7,11 @@ import DotField from '../components/DotField'
 import Cardservicio from "../components/Cardservicio"
 import servicios from "../data/servicios"
 import Bgcirclemove from "../components/Bgcirclemove"
+import LogosCarousel from "../components/AutoScroll"
 import IconoCheck from "../../public/iconos/Iconocheck"
+import Iconoclientes from "../../public/iconos/Iconoclientes"
+import Iconolocation from "../../public/iconos/Iconolocation"
+import Iconoherramienta from "../../public/iconos/Iconoherramienta"
 
 export default function Page() {
   return (
@@ -114,6 +118,98 @@ export default function Page() {
             </div>
       </section>
 
+      <section className="relative min-h-screen">
+        <div className="absolute inset-0 z-0">
+          <DotField dotRadius={1.5}
+            dotSpacing={14}
+            bulgeStrength={67}
+            glowRadius={160}
+            sparkle={false}
+            waveAmplitude={0}
+            cursorRadius={500}
+            cursorForce={0.1}
+            bulgeOnly
+            gradientFrom="#111827"
+            gradientTo="#4b5563"
+            glowColor="transparent" />
+        </div>
+        <div className="md:p-[50px]">
+          <div className="relative z-20 w-[100%] flex justify-center py-[10px]">
+            <div className="border-b-4 border-[#A73918] w-auto text-center">
+              <h2 className="text-[#1E4F91] font-bold text-[1.5rem] md:text-[3rem]">Sectores que Atendemos</h2>
+            </div>
+          </div>
+          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-10 place-items-center min-h-screen px-6 py-16">
+
+            <article className="w-[100%] h-[288px] flex  justify-center items-center bg-[url(/sectores/Agroindrustria.webp)] bg-cover bg-center rounded-lg p-[20px]">
+
+                <a href='#' className='text-white font-bold text-[2rem] text-center px-[30px] py-[10px] bg-white/10 border border-white/20 w-auto rounded-md backdrop-blur-sm '>Agroindrustria Rural</a>
+
+            </article>
+
+            <article className="w-[100%] h-[288px] flex justify-center items-center bg-[url(/sectores/Turismoruralyhb.webp)] bg-cover bg-center rounded-lg p-[20px]">
+
+              <a href="" className='text-white font-bold text-[2rem] text-center px-[30px] py-[10px] bg-white/10 border border-white/20 w-auto rounded-md backdrop-blur-sm '>Turismo Rural y Hoteles Boutique</a>
+
+            </article>
+            
+            <article className="w-[100%] h-[288px] flex justify-center items-center bg-[url(/sectores/Clinicasycentroseducativos.webp)] bg-cover bg-center rounded-lg p-[20px]">
+            
+              <a href="" className='text-white font-bold text-[2rem] text-center px-[30px] py-[10px] bg-white/10 border border-white/20 w-auto rounded-md backdrop-blur-sm '>Clínicas y Centros Educativos Privados</a>
+
+            </article>
+
+            <article className="w-[100%] h-[288px] flex justify-center items-center bg-[url(/sectores/Sectorpublico.webp)] bg-cover bg-center rounded-lg p-[20px]">
+            
+              <a href="" className='text-white font-bold text-[2rem] text-center px-[30px] py-[10px]bg-white/10 border border-white/20 w-auto rounded-md backdrop-blur-sm '>Sector Público</a>
+
+            </article>  
+          </div>
+        </div>
+      </section>
+
+      
+      <section className="relative min-h-screen">
+            <div className="absolute inset-0">
+              <Bgcirclemove/>
+            </div>
+            <div className="relative z-20 w-[100%] flex flex-col items-center py-[60px] gap-[50px]">
+              <div className="relative flex flex-col items-center">
+                <div className="border-b-4 border-[#A73918] w-auto text-center">
+                  <h2 className="text-white font-bold text-[1.5rem] md:text-[3rem]">Confianza Que Respaldamos</h2>
+                </div>
+              </div>
+              <div className="w-[100%] flex justify-around flex-wrap sm:flex-nowrap px-[20px]">
+
+                  <div className="flex flex-row gap-[10px] items-center">
+                    <Iconoherramienta/>
+                    <div className="flex flex-col items-center justify-center">
+                      <span className="text-white font-bold text-[2rem]">+200</span>
+                      <span className="text-white font-light text-[1.5rem]">instalaciones Confianza que Respaldamos</span>
+                    </div>
+                  </div>
+
+                  <div className="flex flex-row gap-[10px] items-center">
+                    <Iconoclientes/>
+                    <div className="flex flex-col items-center justify-center">
+                      <span className="text-white font-light text-[1.5rem] "> <span className="text-white font-bold text-[2rem]">500</span> Clientes atentidos</span>
+                      <span className="text-white font-light text-[1.5rem]"> <span className="text-white font-bold text-[2rem]">+20</span> años de experiencia</span>
+                    </div>
+                  </div>
+
+                  <div className="flex flex-row gap-[10px] items-center">
+                    <Iconolocation/>
+                    <div className="flex items-center">
+                      <span className="text-white font-light text-[1.5rem]">Soporte local en <span className="text-white font-bold text-[2rem]">8 regicones del Perú</span> </span>
+                    </div>
+                  </div>
+
+              </div>
+              <div>
+                <LogosCarousel />
+              </div>
+            </div>
+      </section>
       <Footer/>
     </>
   )
