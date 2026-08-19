@@ -15,6 +15,29 @@
   min-width: 0;
 }
 
+.logos-embla .embla__slide {
+  flex: 0 0 auto;
+  min-width: auto;
+}
+
+.logos-container {
+  gap: 0;
+  padding-right: 40px;
+}
+
+.logos-slide {
+  flex: 0 0 33.33%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.logos-spacer {
+  flex: 0 0 10px;
+  height: 100%;
+}
+
 
 /* BGCIRCLEMOVE ANIMATIONS - movimiento dinámico, cobertura total */
 @keyframes blob1 {
@@ -66,6 +89,20 @@
   75%  { transform: translate3d(35px, 25px, 0) scale(1.05); border-radius: 50% 50% 45% 55% / 45% 55% 45% 55%; }
   100% { transform: translate3d(0, 0, 0) scale(1); border-radius: 50% 50% 55% 45% / 50% 50% 45% 55%; }
 }
+@keyframes blobAnchor {
+  0%   { transform: translate3d(0, 0, 0) scale(1); }
+  25%  { transform: translate3d(10px, 5px, 0) scale(1.03); }
+  50%  { transform: translate3d(-8px, 8px, 0) scale(0.98); }
+  75%  { transform: translate3d(6px, 3px, 0) scale(1.02); }
+  100% { transform: translate3d(0, 0, 0) scale(1); }
+}
+@keyframes blobAnchor2 {
+  0%   { transform: translate3d(0, 0, 0) scale(1); }
+  25%  { transform: translate3d(-8px, 6px, 0) scale(1.02); }
+  50%  { transform: translate3d(10px, -4px, 0) scale(0.97); }
+  75%  { transform: translate3d(-5px, 8px, 0) scale(1.03); }
+  100% { transform: translate3d(0, 0, 0) scale(1); }
+}
 
 .animate-blob1 { animation: blob1 5s ease-in-out infinite; }
 .animate-blob2 { animation: blob2 6s ease-in-out 0.3s infinite; }
@@ -74,6 +111,8 @@
 .animate-blob5 { animation: blob5 4s ease-in-out 0.8s infinite; }
 .animate-blob6 { animation: blob6 5s ease-in-out 1s infinite; }
 .animate-blob7 { animation: blob7 6.5s ease-in-out 0.5s infinite; }
+.animate-blobAnchor { animation: blobAnchor 8s ease-in-out infinite; }
+.animate-blobAnchor2 { animation: blobAnchor2 9s ease-in-out 0.4s infinite; }
 
 /* Mobile: sin border-radius, movimiento amplio, cobertura total */
 @media (max-width: 768px) {
@@ -126,10 +165,12 @@
   .animate-blob5 { animation-duration: 5s; }
   .animate-blob6 { animation-duration: 6.5s; }
   .animate-blob7 { animation-duration: 4s; }
+  .animate-blobAnchor { animation-duration: 8s; }
+  .animate-blobAnchor2 { animation-duration: 9s; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .animate-blob1, .animate-blob2, .animate-blob3, .animate-blob4, .animate-blob5, .animate-blob6, .animate-blob7 {
+  .animate-blob1, .animate-blob2, .animate-blob3, .animate-blob4, .animate-blob5, .animate-blob6, .animate-blob7, .animate-blobAnchor, .animate-blobAnchor2 {
     animation: none;
   }
 }

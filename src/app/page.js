@@ -169,11 +169,11 @@ export default function Page() {
       </section>
 
       
-      <section className="relative min-h-screen">
+      <section className="relative p-[30px]">
             <div className="absolute inset-0">
               <Bgcirclemove/>
             </div>
-            <div className="relative z-20 w-[100%] flex flex-col items-center py-[60px] gap-[50px]">
+            <div className="relative z-20 w-[100%] flex flex-col items-center gap-[50px]">
               <div className="relative flex flex-col items-center">
                 <div className="border-b-4 border-[#A73918] w-auto text-center">
                   <h2 className="text-white font-bold text-[1.5rem] md:text-[3rem]">Confianza Que Respaldamos</h2>
@@ -184,12 +184,12 @@ export default function Page() {
                   <div className="flex flex-row gap-[10px] items-center">
                     <Iconoherramienta/>
                     <div className="flex flex-col items-center justify-center">
-                      <span className="text-white font-bold text-[2rem]">+200</span>
-                      <span className="text-white font-light text-[1.5rem]">instalaciones Confianza que Respaldamos</span>
+                      <span className="text-white font-bold text-[2rem] text">+200</span>
+                      <span className="text-white font-light text-[1.5rem] text-center">instalaciones Confianza que Respaldamos</span>
                     </div>
                   </div>
 
-                  <div className="flex flex-row gap-[10px] items-center">
+                  <div className="flex flex-row gap-[10px] items-center w-[800px] justify-center">
                     <Iconoclientes/>
                     <div className="flex flex-col items-center justify-center">
                       <span className="text-white font-light text-[1.5rem] "> <span className="text-white font-bold text-[2rem]">500</span> Clientes atentidos</span>
@@ -200,12 +200,12 @@ export default function Page() {
                   <div className="flex flex-row gap-[10px] items-center">
                     <Iconolocation/>
                     <div className="flex items-center">
-                      <span className="text-white font-light text-[1.5rem]">Soporte local en <span className="text-white font-bold text-[2rem]">8 regicones del Perú</span> </span>
+                      <span className="text-white font-light text-[1.5rem]">Soporte local en <span className="text-white font-bold text-[2rem]">8 regiones del Perú</span> </span>
                     </div>
                   </div>
 
               </div>
-              <div>
+              <div className="w-full overflow-x-clip">
                 <LogosCarousel />
               </div>
             </div>
