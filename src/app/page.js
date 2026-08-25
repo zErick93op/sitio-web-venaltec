@@ -13,6 +13,8 @@ import Iconoclientes from "../../public/iconos/Iconoclientes"
 import Iconolocation from "../../public/iconos/Iconolocation"
 import Iconoherramienta from "../../public/iconos/Iconoherramienta"
 import ClientesCarousel from "../components/AutoScrollClientes"
+import Bgcta from "../components/Bgcta"
+
 
 export default function Page() {
   return (
@@ -210,6 +212,7 @@ export default function Page() {
               </div>
             </div>
       </section>
+
       <section className="relative md:p-[50px]">
         <div className="absolute inset-0 z-0">
           <DotField dotRadius={1.5}
@@ -236,6 +239,59 @@ export default function Page() {
           </div>
         </div>
       </section>
+
+     <section className="relative min-h-screen">
+        <div className="absolute inset-0 z-0">
+          <Bgcta/>
+        </div>
+        <div className="relative z-10 flex items-center min-h-screen md:items-center justify-around flex-wrap p-[20px] md:p-0 gap-[30px]">
+          <div className="w-full md:w-[55%] text-center flex flex-col gap-[32px]">
+            <h2 className="text-white font-bold text-[1.5rem] md:text-[40px]">¿LISTO PARA TRANSFORMAR TU NEGOCIO?</h2>
+            <span className="text-white font-bold text-[1rem] md:text-[32px] p-[10px] md:p-[20px] border-4 rounded-[16px]">Recibe una cotización personalizada en menos de 24 horas</span>
+          </div>
+
+          <div className="w-full md:w-auto p-0 md:p-[10px]">
+            <form className="w-full sm:w-[497px] flex flex-col gap-[24px]">
+
+              <div className="flex flex-col sm:flex-row gap-[24px]">
+                <div className="flex flex-col w-full gap-[8px]">
+                  <label className="text-white" for="name">Nombre Completo</label>
+                  <input className="bg-white px-[12px] py-[14px] rounded-[4px]" type="text" id="name" placeholder="Juan Pérez"></input>
+                </div>
+                <div className="flex flex-col w-full gap-[8px]">
+                  <label className="text-white" for="number">Teléfono</label>
+                  <input className="bg-white px-[12px] py-[14px] rounded-[4px]" type="tel" id="number" placeholder="+XXXXX"></input>
+                </div>
+              </div>
+
+              <div className="flex flex-col gap-[8px]">
+                <label className="text-white" for="email">Correo Electrónico</label>
+                <input className="bg-white px-[12px] py-[14px] rounded-[4px]" type="email" id="email" placeholder="juan@empresa.com"></input>
+              </div>
+
+              <div className="flex flex-col sm:flex-row gap-[24px]">
+                <div className="flex flex-col w-full gap-[8px]">
+                  <label className="text-white" htmlFor="sector">Sector / Rubro</label>
+                  <select className="bg-white px-[12px] py-[14px] rounded-[4px]" id="sector" name="sector" placeholder="Elige Opción">
+                    <option className="text-[#6B7280]">Elige Opción</option>
+                  </select>
+                </div>
+                <div className="flex flex-col w-full gap-[8px]">
+                  <label className="text-white" htmlFor="empresa">Tamaño de empresa</label>
+                  <select className="bg-white px-[12px] py-[14px] rounded-[4px]" id="empresa" name="empresa" placeholder="Elige Opción">
+                    <option className="text-[#6B7280]">Elige Opción</option>
+                  </select>
+                </div>
+              </div>
+              <div className="flex flex-col gap-[8px]">
+                <label className="text-white gap-[8px]" for="message" >Mensaje</label>
+                <textarea className="bg-white px-[12px] py-[14px] rounded-[4px] h-[128px]" id="message" name="message" placeholder="Cuéntanos tus retos de conectividad o energía..."></textarea>
+              </div>
+              <button className="text-white font-bold bg-[#00103E] py-[16px] rounded-[4px] cursor-pointer">Recibir cotización personalizada</button>
+            </form>
+          </div>
+        </div>
+     </section>
       <Footer/>
     </>
   )
