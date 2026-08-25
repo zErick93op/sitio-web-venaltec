@@ -20,6 +20,21 @@
   min-width: auto;
 }
 
+.clientes-embla .embla__slide {
+  flex: 0 0 auto;
+  min-width: auto;
+}
+
+.clientes-container {
+  gap: 0;
+  padding-right: 20px;
+}
+
+.clientes-slide {
+  flex: 0 0 auto;
+  padding: 0 10px;
+}
+
 .logos-container {
   gap: 0;
   padding-right: 40px;
@@ -37,6 +52,17 @@
   flex: 0 0 10px;
   height: 100%;
 }
+
+/*shadow custom */
+
+.box-sombra {
+  box-shadow: -10px 7px 0 rgba(0, 0, 0, 0.4);
+}
+
+
+
+
+
 
 
 /* BGCIRCLEMOVE ANIMATIONS - movimiento dinámico, cobertura total */

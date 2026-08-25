@@ -32,7 +32,7 @@ const servicios = [
   {
     titulo: "Continuidad de Negocios",
     titulopequeño:"",
-    imagen: "",
+    imagen: "/servicios/conectividad-satelital.webp",
     descripcion:
       "Tu negocio sigue operando, aunque todo falle.",
     href: "#",

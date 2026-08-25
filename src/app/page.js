@@ -12,6 +12,7 @@ import IconoCheck from "../../public/iconos/Iconocheck"
 import Iconoclientes from "../../public/iconos/Iconoclientes"
 import Iconolocation from "../../public/iconos/Iconolocation"
 import Iconoherramienta from "../../public/iconos/Iconoherramienta"
+import ClientesCarousel from "../components/AutoScrollClientes"
 
 export default function Page() {
   return (
@@ -52,12 +53,12 @@ export default function Page() {
               <Bgcirclemove/>
             </div>
             <div className="relative z-20 w-[100%] flex flex-col justify-center py-[10px]">
-              <div className="relative flex flex-col items-center">
+              <div className="flex justify-center py-[10px]">
                 <div className="border-b-4 border-[#A73918] w-auto text-center">
                   <h2 className="text-white font-bold text-[1.5rem] md:text-[3rem]">Paquetes Venaltec Total</h2>
                 </div>
-                <span className="text-white font-normal text-[1rem] md:text-[1.5rem]">Todo en uno para tu MiPyme</span>
               </div>
+              <span className="text-white font-normal text-[1rem] md:text-[1.5rem] text-center">Todo en uno para tu MiPyme</span>
               <div className="relative z-10 grid grid-cols-1 lg:grid-cols-3 min-h-screen p-[50px] gap-[70px] place-items-center">
 
                 <article className="bg-white w-[100%] sm:w-[412px] rounded-2xl border-2 border-[#1E4F91] flex flex-col gap-[20px]">
@@ -168,13 +169,12 @@ export default function Page() {
         </div>
       </section>
 
-      
-      <section className="relative p-[30px]">
+      <section className="relative md:p-[50px]">
             <div className="absolute inset-0">
               <Bgcirclemove/>
             </div>
             <div className="relative z-20 w-[100%] flex flex-col items-center gap-[50px]">
-              <div className="relative flex flex-col items-center">
+              <div className="flex justify-center py-[10px]">
                 <div className="border-b-4 border-[#A73918] w-auto text-center">
                   <h2 className="text-white font-bold text-[1.5rem] md:text-[3rem]">Confianza Que Respaldamos</h2>
                 </div>
@@ -189,7 +189,7 @@ export default function Page() {
                     </div>
                   </div>
 
-                  <div className="flex flex-row gap-[10px] items-center w-[800px] justify-center">
+                  <div className="flex flex-row gap-[10px] items-center w-[800px] sm:justify-center">
                     <Iconoclientes/>
                     <div className="flex flex-col items-center justify-center">
                       <span className="text-white font-light text-[1.5rem] "> <span className="text-white font-bold text-[2rem]">500</span> Clientes atentidos</span>
@@ -209,6 +209,32 @@ export default function Page() {
                 <LogosCarousel />
               </div>
             </div>
+      </section>
+      <section className="relative md:p-[50px]">
+        <div className="absolute inset-0 z-0">
+          <DotField dotRadius={1.5}
+            dotSpacing={14}
+            bulgeStrength={67}
+            glowRadius={160}
+            sparkle={false}
+            waveAmplitude={0}
+            cursorRadius={500}
+            cursorForce={0.1}
+            bulgeOnly
+            gradientFrom="#111827"
+            gradientTo="#4b5563"
+            glowColor="transparent" />
+        </div>
+        <div className="h-[600px]">
+          <div className="flex justify-center py-[10px]">
+            <div className="border-b-4 border-[#A73918] w-auto text-center">
+              <h2 className="text-[#1E4F91] font-bold text-[1.5rem] md:text-[3rem]">Lo que dicen nuestros clientes</h2>
+            </div>
+          </div>
+          <div className="overflow-x-clip w-full h-[450px] flex flex-col justify-center">
+            <ClientesCarousel/>
+          </div>
+        </div>
       </section>
       <Footer/>
     </>
