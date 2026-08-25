@@ -194,15 +194,15 @@ export default function Page() {
                   <div className="flex flex-row gap-[10px] items-center w-[800px] sm:justify-center">
                     <Iconoclientes/>
                     <div className="flex flex-col items-center justify-center">
-                      <span className="text-white font-light text-[1.5rem] "> <span className="text-white font-bold text-[2rem]">500</span> Clientes atentidos</span>
-                      <span className="text-white font-light text-[1.5rem]"> <span className="text-white font-bold text-[2rem]">+20</span> años de experiencia</span>
+                      <span className="text-white font-light text-[1.5rem] text-center "> <span className="text-white font-bold text-[2rem]">500</span> Clientes atentidos</span>
+                      <span className="text-white font-light text-[1.5rem] text-center"> <span className="text-white font-bold text-[2rem]">+20</span> años de experiencia</span>
                     </div>
                   </div>
 
                   <div className="flex flex-row gap-[10px] items-center">
                     <Iconolocation/>
                     <div className="flex items-center">
-                      <span className="text-white font-light text-[1.5rem]">Soporte local en <span className="text-white font-bold text-[2rem]">8 regiones del Perú</span> </span>
+                      <span className="text-white font-light text-[1.5rem] text-center">Soporte local en <span className="text-white font-bold text-[2rem]">8 regiones del Perú</span> </span>
                     </div>
                   </div>
 
