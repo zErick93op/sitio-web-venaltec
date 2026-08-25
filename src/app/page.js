@@ -246,11 +246,11 @@ export default function Page() {
         </div>
         <div className="relative z-10 flex items-center min-h-screen md:items-center justify-around flex-wrap p-[20px] md:p-0 gap-[30px]">
           <div className="w-full md:w-[55%] text-center flex flex-col gap-[32px]">
-            <h2 className="text-white font-bold text-[1.5rem] md:text-[40px]">¿LISTO PARA TRANSFORMAR TU NEGOCIO?</h2>
-            <span className="text-white font-bold text-[1rem] md:text-[32px] p-[10px] md:p-[20px] border-4 rounded-[16px]">Recibe una cotización personalizada en menos de 24 horas</span>
+            <h2 className="text-white font-bold text-[1.5rem] md:text-[35px]">¿LISTO PARA TRANSFORMAR TU NEGOCIO?</h2>
+            <span className="text-white font-bold text-[1rem] md:text-[25px] p-[10px] md:p-[20px] border-4 rounded-[16px]">Recibe una cotización personalizada en menos de 24 horas</span>
           </div>
 
-          <div className="w-full md:w-auto p-0 md:p-[10px]">
+          <div className="w-full md:w-auto p-0 md:p-[10px] flex justify-center">
             <form className="w-full sm:w-[497px] flex flex-col gap-[24px]">
 
               <div className="flex flex-col sm:flex-row gap-[24px]">
