@@ -38,7 +38,7 @@ export default function EmblaCarousel() {
                   <span className='text-white font-bold text-[1.5rem] md:text-[3rem]'>tu rurales y de sierra.</span>
                 </div>
 
-                <a href='#' className='text-white font-light text-center p-[20px] bg-white/10 border border-white/20 w-[100%] md:w-[30%] rounded-md '>¡Cotiza hoy y conéctate!</a>
+                <a href='#' className='text-white font-light text-center p-[20px] bg-white/10 border border-white/20 w-[100%] md:w-[30%] rounded-md backdrop-blur-sm'>¡Cotiza hoy y conéctate!</a>
 
               </div>
             </div>
@@ -70,7 +70,7 @@ export default function EmblaCarousel() {
                   <span className='text-white font-bold text-[1.5rem] md:text-[3rem] block'>de tu emprendimiento.</span>
                 </div>
 
-                <a href='#' className='text-white font-light text-center p-[20px] bg-white/20 border w-[100%] md:w-[30%] rounded-md border-white/20 '>¡Cotiza hoy y conéctate!</a>
+                <a href='#' className='text-white font-light text-center p-[20px] bg-white/20 border w-[100%] md:w-[30%] rounded-md border-white/20 backdrop-blur-sm '>¡Cotiza hoy y conéctate!</a>
 
               </div>
             </div>
