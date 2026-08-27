@@ -39,6 +39,8 @@ export default function Soluciones() {
                     ))}
 
                     
+                      {/* Este div lo puse fuera del .map del componente Cardservicio ya que no me deja modoficar con exactitud este item dentro del grid para ponerlo al medio, ahora que lo hice de forma manual creando un div y dentro del article ya me dejo ponerlo al medio.. */}  
+
                     <div className="lg:col-span-2">
                         <article className="bg-white border-1 border-[#E2E8F0] rounded-[30px] px-[23px] py-[20] flex flex-col gap-[30px] items-center relative w-full sm:w-[463px] sm:h-auto">
                             <h3 className=" text-[#1A1C1C] text-[1.5rem] sm:text-[2rem] text-center font-bold">Proyectos Especiales e Infraestructura TIC<span className="text-[1rem] pl-[2px] font-bold"></span></h3>
