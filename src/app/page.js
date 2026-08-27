@@ -42,8 +42,8 @@ export default function Page() {
               <h2 className="text-[#1E4F91] font-bold text-[1.5rem] md:text-[3rem]">Nuestros Pilares</h2>
             </div>
           </div>
-          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-20 place-items-center min-h-screen px-6 py-16">
-            {servicios.map((servicio) => (
+          <div className="relative z-10 flex flex-wrap justify-center gap-20 min-h-screen px-6 py-16">
+            {servicios.slice(0, 4).map((servicio) => (
               <Cardservicio key={servicio.titulo} {...servicio} />
             ))}
           </div>

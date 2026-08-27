@@ -39,6 +39,36 @@ const servicios = [
     textoalt: "Cumplimiento normativo",
     textoboton: "Continuidad de Negocios",
   },
+  {
+  titulo: "Transformación Digital",
+  titulopequeño:"",
+  imagen: "/servicios/conectividad-satelital.webp",
+  descripcion:
+    "Pedirle Información a Ing. José",
+  href: "#",
+  textoalt: "Cumplimiento normativo",
+  textoboton: "Transformación Digital",
+  },
+  {
+  titulo: "Normatividad y Cumplimiento",
+  titulopequeño:"",
+  imagen: "/servicios/conectividad-satelital.webp",
+  descripcion:
+    "Pedirle Información a Ing. José",
+  href: "#",
+  textoalt: "Cumplimiento normativo",
+  textoboton: "Normativa y Cumplimiento",
+  },
+  // {
+  // titulo: "Proyectos Especiales e Infraestructura TIC",
+  // titulopequeño:"",
+  // imagen: "/servicios/conectividad-satelital.webp",
+  // descripcion:
+  //   "Pedirle Información a Ing. José",
+  // href: "#",
+  // textoalt: "Proyectos Especiales e Infraestructura TIC",
+  // textoboton: "Proyectos Especiales e Infraestructura TIC",
+  // }
 ];
 
 export default servicios;

@@ -1,0 +1,64 @@
+'use client'
+
+import Navbar from "../../components/Navbar";
+import Footer from "../../components/Footer";
+import DotField from "../../components/DotField";
+import Cardservicio from "../../components/Cardservicio"
+import servicios from "@/data/servicios";
+import IconoFlecha from "../../../public/iconos/IconoFlecha";
+import Image from "next/image";
+
+export default function Soluciones() {
+    return (
+        <>
+        <Navbar/>
+        <main className="relative min-h-screen">
+            <div className="absolute inset-0 z-0">
+                <DotField dotRadius={1.5}
+                dotSpacing={14}
+                bulgeStrength={67}
+                glowRadius={160}
+                sparkle={false}
+                waveAmplitude={0}
+                cursorRadius={500} 
+                cursorForce={0.1}
+                bulgeOnly
+                gradientFrom="#111827"
+                gradientTo="#4b5563"
+                glowColor="transparent" />
+            </div>
+            <div className="relative z-10 md:p-[50px]">
+                <div className="relative z-20 w-[100%] flex justify-center py-[10px]">
+                    <div className="border-b-4 border-[#A73918] w-auto text-center">
+                        <h2 className="text-[#1E4F91] font-bold text-[1.5rem] md:text-[3rem]">Soluciones integradas que trabajan juntas</h2>
+                    </div>
+                </div>
+                <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-20 place-items-center min-h-screen px-6 py-16">
+                    {servicios.map((servicio) => (
+                        <Cardservicio key={servicio.titulo} {...servicio} />
+                    ))}
+
+                    
+                    <div className="lg:col-span-2">
+                        <article className="bg-white border-1 border-[#E2E8F0] rounded-[30px] px-[23px] py-[20] flex flex-col gap-[30px] items-center relative w-full sm:w-[463px] sm:h-auto">
+                            <h3 className=" text-[#1A1C1C] text-[1.5rem] sm:text-[2rem] text-center font-bold">Proyectos Especiales e Infraestructura TIC<span className="text-[1rem] pl-[2px] font-bold"></span></h3>
+
+                            <Image className="w-full h-auto rounded-[30px]" src="/servicios/conectividad-satelital.webp" alt="Proyectos Especiales e Infraestructura TIC" width={640} height={427}/> 
+
+                            <p className="text-[#444650] pb-[15px]">Pedirle Información a Ing.José</p>
+                            <div className="absolute -bottom-10 left50 ">
+                                <a className="inline-flex items-center gap-2 bg-[#1E4F91] px-[17px] md:px-[32px] py-[17px] text-white rounded-[10px]" href="">
+                                    <span>Proyectos Especiales e Infraestructura TIC</span>
+                                    <IconoFlecha/>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                </div>
+            </div>
+        </main>
+        <Footer/>
+        </>
+    );
+};
