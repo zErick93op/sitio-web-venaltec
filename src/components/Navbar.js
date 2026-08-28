@@ -1,5 +1,4 @@
-import { header } from "motion/react-client";
-
+import Link from 'next/link'
 import {Asimovian} from 'next/font/google'
 
 const asimovian = Asimovian({
@@ -15,13 +14,13 @@ export default function Navbar() {
             </div>
             <nav className="text-[#fff] hidden md:block">
                 <ul className="flex gap-[34px]">
-                    <li ><a href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Inicio</a></li>
-                    <li ><a href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Soluciones</a></li>
-                    <li ><a href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Sectores</a></li>
-                    <li ><a href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Productos</a></li>
-                    <li ><a href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Recursos</a></li>
-                    <li ><a href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Nosotros</a></li>
-                    <li ><a href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Paquetes Integrados</a></li>
+                    <li ><Link href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Inicio</Link></li>
+                    <li ><Link href="/soluciones" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Soluciones</Link></li>
+                    <li ><Link href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Sectores</Link></li>
+                    <li ><Link href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Productos</Link></li>
+                    <li ><Link href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Recursos</Link></li>
+                    <li ><Link href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Nosotros</Link></li>
+                    <li ><Link href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Paquetes Integrados</Link></li>
                 </ul>   
             </nav>
             <div className="text-[#fff] flex gap-[18px] flex items-center">
