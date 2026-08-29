@@ -1,19 +1,19 @@
 'use client'
 
-import Navbar from "../components/Navbar"
-import Footer from "../components/Footer"
-import EmblaCarousel from "../components/Carousel"
-import DotField from '../components/DotField'
-import Cardservicio from "../components/Cardservicio"
-import servicios from "../data/servicios"
-import Bgcirclemove from "../components/Bgcirclemove"
-import LogosCarousel from "../components/AutoScroll"
-import IconoCheck from "../../public/iconos/Iconocheck"
-import Iconoclientes from "../../public/iconos/Iconoclientes"
-import Iconolocation from "../../public/iconos/Iconolocation"
-import Iconoherramienta from "../../public/iconos/Iconoherramienta"
-import ClientesCarousel from "../components/AutoScrollClientes"
-import Bgcta from "../components/Bgcta"
+import Navbar from "../../components/Navbar"
+import Footer from "../../components/Footer"
+import EmblaCarousel from "../../components/Carousel"
+import DotField from '../../components/DotField'
+import Cardservicio from "../../components/Cardservicio"
+import servicios from "../../data/servicios"
+import Bgcirclemove from "../../components/Bgcirclemove"
+import LogosCarousel from "../../components/AutoScroll"
+import IconoCheck from "../../../public/iconos/Iconocheck"
+import Iconoclientes from "../../../public/iconos/Iconoclientes"
+import Iconolocation from "../../../public/iconos/Iconolocation"
+import Iconoherramienta from "../../../public/iconos/Iconoherramienta"
+import ClientesCarousel from "../../components/AutoScrollClientes"
+import Bgcta from "../../components/Bgcta"
 
 
 export default function Page() {
