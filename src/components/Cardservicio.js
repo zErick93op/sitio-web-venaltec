@@ -11,7 +11,7 @@ export default function Cardservicio({titulo, imagen, descripcion, href, textoal
 
             <Image className="w-full h-auto rounded-[30px]" src={imagen} alt={textoalt} width={640} height={427}/>
 
-            <p className="text-[#444650] pb-[15px]">{descripcion}</p>
+            <p className="text-[#444650] pb-[15px] text-center">{descripcion}</p>
             <div className="absolute -bottom-10 left50 ">
                 <Link className="inline-flex items-center gap-2 bg-[#1E4F91] px-[17px] md:px-[32px] py-[17px] text-white rounded-[10px]" href={href}>
                     <span>{textoboton}</span>
