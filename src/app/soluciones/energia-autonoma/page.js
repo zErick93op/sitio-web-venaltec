@@ -13,13 +13,13 @@ export default function Energiaautonoma() {
                 <div className="flex flex-row flex-wrap absolute w-full h-full p-[20px] md:p-[50px]">
                     <div className="flex flex-col gap-[30px] md:gap-[50px] w-full md:w-[100%] text-right">
                         <div className="w-full flex justify-end">
-                            <div className="w-full md:w-[80%] py-[10px] bg-white/10 text-center border-1 border-white/10 rounded-sm">
+                            <div className="w-full md:w-[90%] py-[10px] bg-white/10 text-center border-1 border-white/10 rounded-sm">
                                 <h1 className="text-[2rem] sm:text-[3rem] md:text-[70px] font-bold text-white">Energía Autónoma Solar Híbrida</h1>
                             </div>
                         </div>
                         <span className="text-[1.25rem] md:text-[35px] text-center sm:text-right font-bold text-white">Ilumina y energiza tu negocio 24/7, incluso sin red eléctrica.</span>
                         <div className="w-[100%] flex flex-row justify-end text-center">
-                            <span className="w-full md:w-[70%] text-[1rem] md:text-[20px] font-light text-white">Olvídate de los cortes de luz que paralizan tu producción. Nuestros sistemas solares híbridos combinan paneles solares, inversores y baterías para garantizar energía continua y económica.</span>
+                            <span className="w-full md:w-[55%] text-[1rem] md:text-[20px] font-light text-white">Olvídate de los cortes de luz que paralizan tu producción. Nuestros sistemas solares híbridos combinan paneles solares, inversores y baterías para garantizar energía continua y económica.</span>
                         </div>
                     </div>
                 </div>
