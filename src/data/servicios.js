@@ -1,3 +1,4 @@
+
 const servicios = [
   {
     titulo: "Conectividad Satelital",
@@ -5,7 +6,7 @@ const servicios = [
     imagen: "/servicios/conectividad-satelital.webp",
     descripcion:
       "Internet de alta velocidad incluso en los lugares más remotos.",
-    href: "#",
+    href: "/soluciones/conectividad-satelital",
     textoalt: "Internet satelital Starlink",
     textoboton: "Conectividad Satelital",
   },
@@ -15,7 +16,7 @@ const servicios = [
     imagen: "/servicios/energia-autonoma.webp",
     descripcion:
       "Energía 24/7 sin depender de la red eléctrica.",
-    href: "#",
+    href: "/soluciones/energia-autonoma",
     textoalt: "Paneles de energía solar",
     textoboton: "Energía Autónoma",
   },
@@ -25,7 +26,7 @@ const servicios = [
     imagen: "/servicios/proteccion.webp",
     descripcion:
       "Protección digital y física contra amenazas modernas.",
-    href: "#",
+    href: "/soluciones/ciberseguridad-y-seguridad-fisica",
     textoalt: "Ciberseguridad para tu negocio",
     textoboton: "Ciberseguridad y Seguridad Física",
   },
@@ -35,7 +36,7 @@ const servicios = [
     imagen: "/servicios/conectividad-satelital.webp",
     descripcion:
       "Tu negocio sigue operando, aunque todo falle.",
-    href: "#",
+    href: "/soluciones/continuidad-de-negocios",
     textoalt: "Cumplimiento normativo",
     textoboton: "Continuidad de Negocios",
   },
@@ -45,7 +46,7 @@ const servicios = [
   imagen: "/servicios/conectividad-satelital.webp",
   descripcion:
     "Pedirle Información a Ing. José",
-  href: "#",
+  href: "/soluciones/transformacion-digital",
   textoalt: "Cumplimiento normativo",
   textoboton: "Transformación Digital",
   },
@@ -55,7 +56,7 @@ const servicios = [
   imagen: "/servicios/conectividad-satelital.webp",
   descripcion:
     "Pedirle Información a Ing. José",
-  href: "#",
+  href: "/soluciones/normatividad-y-cumplimiento",
   textoalt: "Cumplimiento normativo",
   textoboton: "Normativa y Cumplimiento",
   },

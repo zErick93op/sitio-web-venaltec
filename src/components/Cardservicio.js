@@ -1,6 +1,7 @@
 
 import Image from "next/image";
 import IconoFlecha from "../../public/iconos/IconoFlecha";
+import Link from "next/link";
 
 export default function Cardservicio({titulo, imagen, descripcion, href, textoalt, textoboton, titulopequeño}) {
 
@@ -12,10 +13,10 @@ export default function Cardservicio({titulo, imagen, descripcion, href, textoal
 
             <p className="text-[#444650] pb-[15px]">{descripcion}</p>
             <div className="absolute -bottom-10 left50 ">
-                <a className="inline-flex items-center gap-2 bg-[#1E4F91] px-[17px] md:px-[32px] py-[17px] text-white rounded-[10px]" href={href}>
+                <Link className="inline-flex items-center gap-2 bg-[#1E4F91] px-[17px] md:px-[32px] py-[17px] text-white rounded-[10px]" href={href}>
                     <span>{textoboton}</span>
                     <IconoFlecha/>
-                </a>
+                </Link>
             </div>
         </article>
     );

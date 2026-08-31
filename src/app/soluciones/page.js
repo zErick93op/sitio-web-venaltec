@@ -7,6 +7,7 @@ import Cardservicio from "../../components/Cardservicio"
 import servicios from "@/data/servicios";
 import IconoFlecha from "../../../public/iconos/IconoFlecha";
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Soluciones() {
     return (
@@ -49,10 +50,10 @@ export default function Soluciones() {
 
                             <p className="text-[#444650] pb-[15px]">Pedirle Información a Ing.José</p>
                             <div className="absolute -bottom-10 left50 ">
-                                <a className="inline-flex items-center gap-2 bg-[#1E4F91] px-[17px] md:px-[32px] py-[17px] text-white rounded-[10px]" href="">
+                                <Link className="inline-flex items-center gap-2 bg-[#1E4F91] px-[17px] md:px-[32px] py-[17px] text-white rounded-[10px]" href="/soluciones/proyectos-especiales-e-infraestructura-tic">
                                     <span>Proyectos Especiales e Infraestructura TIC</span>
                                     <IconoFlecha/>
-                                </a>
+                                </Link>
                             </div>
                         </article>
                     </div>
