@@ -1,6 +1,12 @@
 import Navbar from "../../../components/Navbar"
 import Footer from "../../../components/Footer";
 import HeroSolutions from "../../../components/HeroSolutions"
+import Bgcta from "../../../components/Bgcta"
+
+const cta = {
+    
+
+}
 
 
 export default function Tranformaciondigital() {
@@ -24,6 +30,15 @@ export default function Tranformaciondigital() {
                             <span className="w-full md:w-[70%] text-[1rem] md:text-[20px] font-light text-white"></span>
                         </div>
                     </div>
+                </div>
+            </section>
+            <section className="min-h-[55vh] relative">
+                <div className="absolute inset-0">
+                    <Bgcta/>
+                </div>
+                <div>
+                    <h4></h4>
+                    <span></span>
                 </div>
             </section>
         </main>
