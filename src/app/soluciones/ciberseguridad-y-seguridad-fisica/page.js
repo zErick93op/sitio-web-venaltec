@@ -2,12 +2,22 @@ import Navbar from "../../../components/Navbar"
 import Footer from "../../../components/Footer";
 import HeroSolutions from "../../../components/HeroSolutions"
 import Bgcta from "../../../components/Bgcta"
+import Bgcirclemove from "../../../components/Bgcirclemove"
 import Link from "next/link";
+import Iconoescudo from "../../../../public/iconos/Iconoescudo";
 
 const cta = {
     titulo: "Protege tu negocio hoy...",
-    solicitar: "Solicita evaluación de seguridad gratuita."
+    solicitar: "Solicita evaluación de seguridad gratuita"
 }
+
+const esencial = [
+  { titulo: "Firewall Gestionado", descripcion: "Controla y filtra el tráfico de internet, bloqueando accesos no autorizados." },
+  { titulo: "Firewall Gestionado", descripcion: "Protege tu red perimetral con reglas actualizadas y monitoreo continuo." },
+  { titulo: "Antivirus Empresarial (EDR)", descripcion: "Detecta y responde en tiempo real a virus, malware y comportamientos sospechosos en tus computadoras." },
+  { titulo: "Protección contra Ransomware", descripcion: "Evita que tus archivos sean secuestrados y encriptados por ciberdelincuentes." },
+]
+
 export default function Proteccion() {
     return (
         <>
@@ -23,7 +33,7 @@ export default function Proteccion() {
                             </div>
                         </div>
                         <div className="w-[100%] flex flex-row justify-end text-center">
-                            <span className=" w-[70%] text-[1.25rem] md:text-[35px] text-center sm:text-text font-bold text-white">Protegemos tu negocio de amenazas digitales y físicas con soluciones prácticas y a tu medida.</span>
+                            <span className=" w-[70%] text-[1.25rem] md:text-[35px] text-center sm:text-right font-bold text-white">Protegemos tu negocio de amenazas digitales y físicas con soluciones prácticas y a tu medida.</span>
                         </div>
                         <div className="w-[100%] flex flex-row justify-end text-center">
                             <span className="w-full md:w-[70%] text-[1rem] md:text-[20px] font-light text-white"></span>
@@ -31,13 +41,102 @@ export default function Proteccion() {
                     </div>
                 </div>
             </section>
+
+            {/* Ciberseguridad Esencial */}
+            <section className=" py-[80px] px-[20px] md:px-[80px] bg-[#F9F9F8]">
+                <div className=" mb-[50px] w-full flex flex-col justify-center items-center">
+                    <h2 className="text-center w-fit text-[#00103E]  border-b-4 border-[#A73918] font-semibold text-[1.5rem] md:text-[2rem] ">Ciberseguridad Esencial</h2>
+                </div>
+                <div className="flex flex-col md:flex-row items-center gap-[40px] max-w-[1100px] mx-auto">
+                    <div className="w-full md:w-[40%] flex justify-center">
+                        <img src="/servicios/proteccion-integral/imagensection1.svg" alt="Ciberseguridad Esencial" className="w-full max-w-[350px]"/>
+                    </div>
+                    <div className="w-full md:w-[60%] grid grid-cols-1 sm:grid-cols-2 gap-[20px]">
+                        {esencial.map((item, i) => (
+                            <article key={i} className="p-[20px] bg-white flex flex-col gap-[15px] border border-[#E2E8F0] rounded-lg">
+                                <div className="p-[12px] border border-[#1E4F91] w-[45px] rounded-md flex justify-center items-center">
+                                    <Iconoescudo/>
+                                </div>
+                                <div>
+                                    <h3 className="text-[#1A1C1C] font-medium text-[1.1rem] mb-[8px]">{item.titulo}</h3>
+                                    <span className="text-[#5B6B7A] text-[0.85rem] leading-relaxed">{item.descripcion}</span>
+                                </div>
+                            </article>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* MSSP */}
+            <section className="min-h-screen relative py-[80px] px-[20px] md:px-[80px] overflow-hidden">
+                <Bgcirclemove/>
+                <div className="relative z-10 flex flex-col md:flex-row items-center gap-[40px] max-w-[1100px] mx-auto">
+                    <div className="w-full md:w-[45%] flex justify-center">
+                        <img src="/servicios/proteccion-integral/imagensection2.svg" alt="MSSP" className="w-full max-w-[400px] rounded-xl"/>
+                    </div>
+                    <div className="w-full md:w-[55%] flex flex-col gap-[25px]">
+                        <div className="w-full mb-[50px] flex justify-center ">
+                            <h2 className="text-center text-[#00103E] border-b-4 border-[#A73918] w-fit font-semibold text-[1.5rem] md:text-[2rem]">MSSP</h2>
+                        </div>
+                        <p className="text-white text-[0.95rem] md:text-[1.1rem] font-bold leading-relaxed">Monitoreo profesional 24/7 de toda tu red por nuestro equipo especializado. Nosotros vigilamos y bloqueamos la respuesta a cualquier incidente, amenazas para que tú puedas enfocarte en tu negocio.</p>
+                        <div className="flex flex-row gap-[15px]">
+                            <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-lg p-[15px] flex-1">
+                                <div className="p-[12px] border border-[#1E4F91] w-[45px] rounded-md flex justify-center items-center">
+                                    <Iconoescudo/>
+                                </div>
+                                <span className="text-white text-[0.8rem]">Seguridad para Comercio Electrónico Protección de pagos y datos de clientes (cumpliendo Ley 29733).</span>
+                            </div>
+                            <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-lg p-[15px] flex-1">
+                                <div className="p-[12px] border border-[#1E4F91] w-[45px] rounded-md flex justify-center items-center">
+                                    <Iconoescudo/>
+                                </div>
+                                <span className="text-white text-[0.8rem]">Monitoreo profesional 24/7.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* Cámaras IP con IA Edge */}
+            <section className="min-h-screen relative py-[80px] px-[20px] md:px-[80px] overflow-hidden flex">
+                <Bgcirclemove/>
+                <div className="relative z-10 flex flex-col items-center  md:flex-row  gap-[40px] max-w-[1100px] mx-auto">
+                    <div className="w-full md:w-[45%] flex justify-center">
+                        <img src="/servicios/proteccion-integral/imagensection3.svg" alt="Cámaras IP con IA Edge" className="w-full max-w-[400px] rounded-xl"/>
+                    </div>
+                    <div className="w-full md:w-[55%] flex flex-col gap-[20px]">
+                        <div className="flex flex-col items-center">
+                            <h2 className="text-center text-[#00103E] font-semibold  border-b-4 border-[#A73918] text-[1.5rem] md:text-[2rem] mb-[50px] w-fit">Cámaras IP con IA Edge</h2>
+                        </div>
+                        <p className="text-white text-[0.95rem] md:text-[1.1rem] leading-relaxed font-bold">Videovigilancia inteligente con detección remota, personas y vehículos. Envía alertas inmediatas a tu celular y permite grabación local o en la nube.</p>
+                    </div>
+                </div>
+            </section>
+
+            {/* Enfoque especial */}
+            <section className="min-h-screen py-[80px] px-[20px] md:px-[80px] bg-white flex">
+                <div className="flex flex-col md:flex-row items-center gap-[40px] max-w-[1100px] mx-auto">
+                    <div className="w-full md:w-[45%] flex justify-center">
+                        <img src="/servicios/proteccion-integral/imagensection4.svg" alt="Enfoque especial" className="w-full max-w-[350px]"/>
+                    </div>
+                    <div className="w-full md:w-[55%] flex flex-col gap-[25px]">
+                        <div className="mb-[50px] w-full flex flex-col items-center justify-center">
+                            <h2 className="text-center w-fit text-[#00103E] font-semibold  border-b-4 border-[#A73918] text-[1.5rem] md:text-[2rem]">Enfoque especial</h2>
+                        </div>
+                        <p className="text-[#00103E] text-[0.95rem] md:text-[1.1rem] leading-relaxed font-medium">Prevención de ransomware y cumplimiento de la Ley de Protección de Datos Personales (Ley N° 29733).</p>
+                        <p className="text-[#00103E] text-[0.95rem] md:text-[1.1rem] leading-relaxed font-medium">Ayudándote a evitar multas mientras proteges la información de tus clientes.</p>
+                    </div>
+                </div>
+            </section>
+
+            {/* CTA */}
             <section className="min-h-[55vh] relative">
                 <div className="absolute inset-0">
                     <Bgcta/>
                 </div>
                 <div className="absolute h-full w-full flex flex-col items-center justify-center gap-[10px]">
                     <h4 className="text-white font-bold text-[40px]">{cta.titulo}</h4>
-                    <Link href="/soluciones/conectividad-satelital" className="text-white text-[32px] font-bold py-[18px] bg-white/5  border-1 border-white rounded-lg py-[20px] px-[200px] backdrop-blur-sm shadow-[22px_22px_0_rgba(0,0,0,0.25)]">{cta.solicitar}</Link>
+                    <Link href="/soluciones/ciberseguridad-y-seguridad-fisica" className="text-white text-[32px] font-bold py-[18px] bg-white/5  border-1 border-white rounded-lg py-[20px] px-[200px] backdrop-blur-sm shadow-[22px_22px_0_rgba(0,0,0,0.25)]">{cta.solicitar}</Link>
                 </div>
             </section>
         </main>
