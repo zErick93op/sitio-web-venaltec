@@ -148,7 +148,7 @@ export default function Proteccion() {
                             <div>
                                 <div className="flex flex-col gap-[10px] justify-center items-center sm:justify-start sm:items-start">
                                     <div className="w-[54px] h-[54px]">
-                                        <IconoCloud/>
+                                        <IconoCloud className="text-[#1E4F91]"/>
                                     </div>
                                     <span className="w-full sm:w-[60%]">
                                         <strong className="font-medium">Grabación en nube o local</strong>

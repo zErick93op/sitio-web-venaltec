@@ -3,12 +3,48 @@ import Footer from "../../../components/Footer";
 import HeroSolutions from "../../../components/HeroSolutions"
 import Bgcta from "../../../components/Bgcta"
 import Link from "next/link";
+import BgGracient from "../../../components/BgGracient";
+import CardSubservicio from "../../../components/CardSubservicio";
+import IconoEscudoCura from "../../../../public/iconos/IconoEscudocura";
+import IconoAntena from "../../../../public/iconos/IconoAntena";
+import IconoServercrash from "../../../../public/iconos/IconoServercrash";
+import IconoDatabasebackup from "../../../../public/iconos/IconoDatabasebackup";
 
 const cta = {
     titulo:"Asegura la continuidad de tu empresa",
     solicitar: "Solicita tu Plan de Continuidad Personalizado"
 }
 
+const Cardsbservicio = [
+    {
+        titulo:"Planes BCP (Business Continuity Planning)",
+        texto:"Planificamos para que tu negocio siga funcionando, aunque ocurra un imprevisto.",
+        badge1:"",
+        badge2:"",
+        icon: <IconoEscudoCura className="p-[10px] bg-white/10 border-white border-1 rounded-[16px]"/>
+    },
+    {
+        titulo:"Planes DRP (Disaster Recovery Plan)",
+        texto:"Procedimientos para recuperar rápidamente la información y operaciones después de un incidente.",
+        badge1:"",
+        badge2:"",
+        icon: <IconoServercrash className="p-[10px] bg-white/10 border-white border-1 rounded-[16px]"/>
+    },
+    {
+        titulo:"Backups Híbridos (locas + nube)",
+        texto:"Copias de seguridad automáticas en dos lugares para máxima protección.",
+        badge1:"",
+        badge2:"",
+        icon: <IconoDatabasebackup className="p-[10px] bg-white/10 border-white border-1 rounded-[16px]"/>
+    },
+    {
+        titulo:"Sistema de respaldo energético y de conectividad",
+        texto:"Combinamos energía solar y Comunicación Satelital para que nunca te quedes sin luz ni internet.",
+        badge1:"",
+        badge2:"",
+        icon: <IconoAntena className="p-[10px] bg-white/10 border-white border-1 rounded-[16px]"/>
+    }
+]
 
 export default function Continuidadnegocios() {
     return (
@@ -29,6 +65,17 @@ export default function Continuidadnegocios() {
                             <span className="w-full md:w-[70%] text-[1rem] md:text-[20px] font-light text-white"></span>
                         </div>
                     </div>
+                </div>
+            </section>
+            <section className="relative min-h-screen p-[40px] flex flex-col gap-[32px]">
+                <BgGracient/>
+                <div className=" w-full text-white font-bold flex flex-col items-center">
+                    <span className="p-[15px] bg-white/4 border-white border-1 rounded-[25px] w-fit">S E R V I C I O S</span>
+                </div>
+                <div className="flex flex-row flex-wrap gap-[30px] justify-center">
+                    {Cardsbservicio.map((Cardsbservicio) => (
+                        <CardSubservicio key={Cardsbservicio.titulo} {...Cardsbservicio} />
+                    ))}
                 </div>
             </section>
             <section className="min-h-[55vh] relative">

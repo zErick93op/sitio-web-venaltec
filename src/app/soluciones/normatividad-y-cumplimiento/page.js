@@ -3,12 +3,55 @@ import Footer from "../../../components/Footer";
 import HeroSolutions from "../../../components/HeroSolutions"
 import Bgcta from "../../../components/Bgcta"
 import Link from "next/link";
+import BgGracient from "../../../components/BgGracient";
+import CardSubservicio from "@/components/CardSubservicio";
+import Iconoescudocheck from "../../../../public/iconos/Iconoescudocheck";
+import IconoGrupopersonitas from "../../../../public/iconos/IconoGrupopersonitas";
+import IconoHojasegura from "../../../../public/iconos/IconoHojasegura";
+import IconoPersonitacheck from "../../../../public/iconos/IconoPersonirtacheck";
+import IconoHojacheck from "../../../../public/iconos/IconoHojacheck";
 
 const cta = {
     titulo: "Guía de Cumplimiento Ley  29733 + Solicita OPD Tercerizado.",
     solicitar:"Descarga gratis"
 }
-
+const Cardsbservicio = [
+    {
+        titulo:"Diagnóstico de cumplimiento",
+        texto:"Revisamos tu situación actual frente a la Ley 29733 y otras normativas.",
+        badge1:"",
+        badge2:"",
+        icon: <Iconoescudocheck className="p-[10px] bg-white/10 border-white border-1 rounded-[16px] w-[70px] h-[70px]"/>
+    },
+    {
+        titulo:"Implementación de Políticas de Privacidad",
+        texto:"Redactamos y ponemos en marcha las políticas que tu empresa necesita.",
+        badge1:"",
+        badge2:"",
+        icon: <IconoHojasegura className="p-[10px] bg-white/10 border-white border-1 rounded-[16px]"/>
+    },
+    {
+        titulo:"Oficial de Protección de Datos (OPD) Tercerizado",
+        texto:"Te asignamos un experto que actúa como tu Oficial de Protección de Datos sin necesidad de contratar personal adicional.",
+        badge1:"",
+        badge2:"",
+        icon: <IconoPersonitacheck className="p-[10px] bg-white/10 border-white border-1 rounded-[16px]"/>
+    },
+    {
+        titulo:"Capacitación Obligatoria",
+        texto:"Entrenamos a todo tu equipo de forma práctica y sencilla",
+        badge1:"Presencial",
+        badge2:"Asíncronico",
+        icon: <IconoGrupopersonitas className="p-[10px] bg-white/10 border-white border-1 rounded-[16px]"/>
+    },
+    {
+        titulo:"Auditorías Internas",
+        texto:"Realizamos revisiones periódicas para mantenerte siempre al día y evitar sanciones.",
+        badge1:"",
+        badge2:"",
+        icon: <IconoHojacheck className="p-[10px] bg-white/10 border-white border-1 rounded-[16px] w-[70px] h-[70px] text-white"/>
+    }
+]
 
 export default function Normativacumplimiento() {
     return (
@@ -31,6 +74,17 @@ export default function Normativacumplimiento() {
                             <span className="w-full md:w-[40%] text-[1rem] md:text-[20px] font-light text-white p-[10px] bg-white/10 backdrop-blur-sm">Ley N° 29733 de Protección de Datos Personales.</span>
                         </div>
                     </div>
+                </div>
+            </section>
+            <section className="relative min-h-screen p-[40px] flex flex-col gap-[32px]">
+                <BgGracient/>
+                <div className=" w-full text-white font-bold flex flex-col items-center">
+                    <span className="p-[15px] bg-white/4 border-white border-1 rounded-[25px] w-fit">S E R V I C I O S</span>
+                </div>
+                <div className="flex flex-row flex-wrap gap-[30px] justify-center">
+                    {Cardsbservicio.map((Cardsbservicio) => (
+                        <CardSubservicio key={Cardsbservicio.titulo} {...Cardsbservicio} />
+                    ))}
                 </div>
             </section>
             <section className="min-h-[55vh] relative">

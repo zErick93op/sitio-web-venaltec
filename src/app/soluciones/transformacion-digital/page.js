@@ -1,13 +1,60 @@
+'use client'
+
 import Navbar from "../../../components/Navbar"
 import Footer from "../../../components/Footer";
 import HeroSolutions from "../../../components/HeroSolutions"
-import Bgcta from "../../../components/Bgcta"
+import BgGracient from "../../../components/BgGracient";
+import CardSubservicio from "../../../components/CardSubservicio";
+import IconoPaper from "../../../../public/iconos/IconoPaper";
+import IconoRobot from "../../../../public/iconos/IconoRobot";
+import IconoDospersonitas from "../../../../public/iconos/IconoDospersonitas";
+import IconoCode from "../../../../public/iconos/IconoCode";
+import IconoCloud from "../../../../public/iconos/IconoCloud";
+import DotField from "@/components/DotField";
+import IconoDatabase from "../../../../public/iconos/IconoDatabase";
+import IconoWallet from "../../../../public/iconos/IconoWallet";
+import IconoTrendingup from "../../../../public/iconos/IconoTrendingup";
 
-const cta = {
-    
 
-}
+// titulo, texto, badge1, badge2
 
+const Cardsbservicio = [
+    {
+        titulo:"Implementación de sistemas Paperless ",
+        texto:"Elimina el uso excesivo de papel con documentos digitales firmados electrónicamente y organizados. ",
+        badge1:"Google Workspace",
+        badge2:"Microsoft 365",
+        icon: <IconoPaper className="p-[10px] bg-white/10 border-white border-1 rounded-[16px]"/>
+    },
+    {
+        titulo:"Automatización de procesos (RPA) ",
+        texto:"Automatizamos tareas repetitivas (facturación, reportes, control de inventario) para que ahorres tiempo y reduzcas errores. ",
+        badge1:"",
+        badge2:"",
+        icon: <IconoRobot className="p-[10px] bg-white/10 border-white border-1 rounded-[16px]"/>
+    },
+    {
+        titulo:"Herramientas de colaboración remota ",
+        texto:"Configuramos Teams, WhatsApp Business y otras herramientas para que tu equipo trabaje coordinado, aunque esté en zonas rurales.  ",
+        badge1:"",
+        badge2:"",
+        icon: <IconoDospersonitas className="p-[10px] bg-white/10 border-white border-1 rounded-[16px]"/>
+    },
+    {
+        titulo:"Desarrollo de soluciones a medida ",
+        texto:"Creamos aplicaciones o sistemas sencillos adaptados exactamente a las necesidades de tu negocio. ",
+        badge1:"",
+        badge2:"",
+        icon: <IconoCode className="p-[10px] bg-white/10 border-white border-1 rounded-[16px]"/>
+    },
+    {
+        titulo:"Migración a la Nube ",
+        texto:"Lleva tus archivos, correos y herramientas de trabajo a la nube de forma segura y accesible desde cualquier lugar. ",
+        badge1:"",
+        badge2:"",
+        icon: <IconoCloud className="p-[10px] bg-white/10 border-white border-1 rounded-[16px] w-[70px] h-[70px] text-white"/>
+    }
+]
 
 export default function Tranformaciondigital() {
     return (
@@ -32,14 +79,57 @@ export default function Tranformaciondigital() {
                     </div>
                 </div>
             </section>
-            <section className="min-h-[55vh] relative">
-                <div className="absolute inset-0">
-                    <Bgcta/>
+            <section className="relative min-h-screen p-[40px] flex flex-col gap-[32px]">
+            <BgGracient/>
+            <div className=" w-full text-white font-bold flex flex-col items-center">
+                <span className="p-[15px] bg-white/4 border-white border-1 rounded-[25px] w-fit">S E R V I C I O S</span>
+            </div>
+            <div className="flex flex-row flex-wrap gap-[30px] justify-center">
+                {Cardsbservicio.map((Cardsbservicio) => (
+                    <CardSubservicio key={Cardsbservicio.titulo} {...Cardsbservicio} />
+                ))}
+            </div>
+            </section>
+            <section className="min-h-full relative flex flex-col justify-center items-center">
+                <div className="absolute inset-0 z-0">
+                    <DotField dotRadius={1.5}
+                    dotSpacing={14}
+                    bulgeStrength={67}
+                    glowRadius={160}
+                    sparkle={false}
+                    waveAmplitude={0}
+                    cursorRadius={500} 
+                    cursorForce={0.1}
+                    bulgeOnly
+                    gradientFrom="#111827"
+                    gradientTo="#4b5563"
+                    glowColor="transparent" />
                 </div>
-                <div>
-                    <h4></h4>
-                    <span></span>
+                <div className="relative z-10 md:p-[50px] w-full">
+                    <div className="relative z-20 w-[100%] flex justify-center">
+                        <h2 className="text-[#1E4F91] font-bold text-[1.5rem] md:text-[1rem] w-fit border-b-2 border-[#A73918]">B E N E F I C I O S</h2>
+                    </div>
                 </div>
+                <div className="relative z-20 flex flex-col w-full sm:flex-row justify-center gap-[40px] px-[50px] pb-[50px] flex-wrap">
+                        <article className="flex flex-col items-center gap-[20px]">
+                            <div className="w-[100px] h-[100px] bg-white  border border-white/20 rounded-[20px] flex items-center justify-center inset-shadow-sm">
+                                <IconoTrendingup/>
+                            </div>
+                            <h3 className="text-[#00103E] font-semibold text-[1.5rem]">Mayor Productividad</h3>
+                        </article>
+                        <article className="flex flex-col items-center gap-[20px]">
+                            <div className="w-[100px] h-[100px] bg-white border border-white/20 rounded-[20px] flex items-center justify-center inset-shadow-sm">
+                                <IconoWallet/>
+                            </div>
+                            <h3 className="text-[#00103E] font-semibold text-[1.5rem]">Reducción de Costos</h3>
+                        </article>
+                        <article className="flex flex-col items-center gap-[20px]">
+                            <div className="w-[100px] h-[100px] bg-white border border-white/20 rounded-[20px] flex items-center justify-center inset-shadow-sm">
+                                <IconoDatabase/>
+                            </div>
+                            <h3 className="text-[#00103E] font-semibold text-[1.5rem]">Decisiones Basada en Datos</h3>
+                        </article>
+                    </div>
             </section>
         </main>
         <Footer/>
