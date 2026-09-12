@@ -33,7 +33,7 @@ const servicios = [
   {
     titulo: "Continuidad de Negocios",
     titulopequeño:"",
-    imagen: "/servicios/conectividad-satelital.webp",
+    imagen: "/servicios/Continuidad.webp",
     descripcion:
       "Tu negocio sigue operando, aunque todo falle.",
     href: "/soluciones/continuidad-de-negocios",
@@ -43,9 +43,9 @@ const servicios = [
   {
   titulo: "Transformación Digital",
   titulopequeño:"",
-  imagen: "/servicios/conectividad-satelital.webp",
+  imagen: "/servicios/TD.webp",
   descripcion:
-    "Pedirle Información a Ing. José",
+    "Acompañamos a tu empresa en el paso a lo digital de forma segura y ordenada.",
   href: "/soluciones/transformacion-digital",
   textoalt: "Cumplimiento normativo",
   textoboton: "Transformación Digital",
@@ -53,9 +53,9 @@ const servicios = [
   {
   titulo: "Normatividad y Cumplimiento",
   titulopequeño:"",
-  imagen: "/servicios/conectividad-satelital.webp",
+  imagen: "/servicios/NormatividadCumplimiento.webp",
   descripcion:
-    "Pedirle Información a Ing. José",
+    "Te ayudamos a cumplir con las normas de protección de datos y seguridad de la información vigentes",
   href: "/soluciones/normatividad-y-cumplimiento",
   textoalt: "Cumplimiento normativo",
   textoboton: "Normativa y Cumplimiento",

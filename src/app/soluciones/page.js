@@ -42,13 +42,14 @@ export default function Soluciones() {
                     
                       {/* Este div lo puse fuera del .map del componente Cardservicio ya que no me deja modoficar con exactitud este item dentro del grid para ponerlo al medio, ahora que lo hice de forma manual creando un div y dentro del article ya me dejo ponerlo al medio.. */}  
 
-                    <div className="lg:col-span-2">
-                        <article className="bg-white border-1 border-[#E2E8F0] rounded-[30px] px-[23px] py-[20] flex flex-col gap-[30px] items-center relative w-full sm:w-[463px] sm:h-auto">
+                    <div className="lg:col-span-2 flex justify-center">
+                        <article className="bg-white border-1 border-[#E2E8F0] rounded-[30px] px-[23px] py-[20px] flex flex-col gap-[30px] items-center relative w-full sm:w-[463px] sm:h-auto">
                             <h3 className=" text-[#1A1C1C] text-[1.5rem] sm:text-[2rem] text-center font-bold">Proyectos Especiales e Infraestructura TIC<span className="text-[1rem] pl-[2px] font-bold"></span></h3>
 
-                            <Image className="w-full h-auto rounded-[30px]" src="/servicios/conectividad-satelital.webp" alt="Proyectos Especiales e Infraestructura TIC" width={640} height={427}/> 
-
-                            <p className="text-[#444650] pb-[15px]">Pedirle Información a Ing.José</p>
+                            <div className="relative w-full h-[204px] overflow-hidden rounded-[30px]">
+                                <Image className="rounded-[30px] object-cover object-position-bottom" src="/servicios/P_ESP.webp" alt="Proyectos Especiales e Infraestructura TIC" fill/>
+                            </div>
+                                <p className="text-[#444650] text-center">Diseñamos e implementamos proyectos tecnológicos a medida: desde infraestructura de red y servidores hasta soluciones en la nube y sistemas especiales.</p>
                             <div className="absolute -bottom-10 left50 ">
                                 <Link className="inline-flex items-center gap-2 bg-[#1E4F91] px-[17px] md:px-[32px] py-[17px] text-white rounded-[10px]" href="/soluciones/proyectos-especiales-e-infraestructura-tic">
                                     <span>Proyectos Especiales e Infraestructura TIC</span>
