@@ -10,7 +10,7 @@ export default function Cardservicio({titulo, imagen, descripcion, href, textoal
             <h3 className=" text-[#1A1C1C] text-[1.5rem] sm:text-[2rem] text-center font-bold">{titulo}<span className="text-[1rem] pl-[2px] font-bold">{titulopequeño}</span></h3>
 
             <div className="relative w-full h-[204px] overflow-hidden rounded-[30px]">
-                <Image className="w-full h-auto object-cover rounded-[30px]" src={imagen} alt={textoalt} fill/>
+                <Image className=" object-cover rounded-[30px]" src={imagen} alt={textoalt} sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw" fill loading="eager"/>
             </div>
 
             <p className="text-[#444650] pb-[15px] text-center">{descripcion}</p>

@@ -47,7 +47,7 @@ export default function Soluciones() {
                             <h3 className=" text-[#1A1C1C] text-[1.5rem] sm:text-[2rem] text-center font-bold">Proyectos Especiales e Infraestructura TIC<span className="text-[1rem] pl-[2px] font-bold"></span></h3>
 
                             <div className="relative w-full h-[204px] overflow-hidden rounded-[30px]">
-                                <Image className="rounded-[30px] object-cover object-position-bottom" src="/servicios/P_ESP.webp" alt="Proyectos Especiales e Infraestructura TIC" fill/>
+                                <Image className="rounded-[30px] object-cover object-position-bottom" src="/servicios/P_ESP.webp" alt="Proyectos Especiales e Infraestructura TIC" fill sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"/>
                             </div>
                                 <p className="text-[#444650] text-center">Diseñamos e implementamos proyectos tecnológicos a medida: desde infraestructura de red y servidores hasta soluciones en la nube y sistemas especiales.</p>
                             <div className="absolute -bottom-10 left50 ">
