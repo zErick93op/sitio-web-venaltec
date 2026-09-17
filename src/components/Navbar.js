@@ -18,7 +18,7 @@ export default function Navbar() {
                     <li ><Link href="/soluciones" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Soluciones</Link></li>
                     <li ><Link href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Sectores</Link></li>
                     <li ><Link href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Productos</Link></li>
-                    <li ><Link href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Recursos</Link></li>
+                    <li ><Link href="/blog" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Recursos</Link></li>
                     <li ><Link href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Nosotros</Link></li>
                     <li ><Link href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Paquetes Integrados</Link></li>
                 </ul>   
