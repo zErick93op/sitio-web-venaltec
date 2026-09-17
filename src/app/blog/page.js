@@ -18,6 +18,7 @@ export default async function blog(){
                 {data.posts.nodes.map((post) => (
                     <article key={post.id} className="m-[12px] w-[495px]">
                     <img src={post.featuredImage?.node?.sourceUrl} alt={post.featuredImage?.node?.altText || post.title}/>
+                    <span>{post.categories?.edges?.[0]?.node?.name || "Sin categoría"}</span>
                     <h2>{post.title}</h2>
                     <p dangerouslySetInnerHTML={{ __html: post.excerpt }} />
                     <a>Ver más</a>

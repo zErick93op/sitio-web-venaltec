@@ -7,6 +7,16 @@ export const GET_POSTS = `
         slug
         excerpt
         date
+        content
+        categories {
+         edges {
+          node {
+           id
+           name
+           slug
+          }
+         }
+        }
         featuredImage{
          node{
           sourceUrl
