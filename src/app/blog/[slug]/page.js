@@ -44,7 +44,7 @@ export default function BlogPost() {
                 const post = postData.post || null;
                 setPost(post);
                     if (post) {
-                        setComments(post.comments?.nodes || []);
+                        setComments(post.comments?.nodes?.filter(Boolean) || []);
                     }   
             } catch (error) {
                 console.error('Error fetching post:', error);
@@ -72,13 +72,24 @@ export default function BlogPost() {
                 commentOn: post.databaseId,
             });
 
-            if (!data.createComment.success) {
+            console.log('RESPUESTA CREATE_COMMENT:', data);
+
+            if (!data.createComment?.success) {
                 throw new Error('No se pudo publicar el comentario');
             }
 
-            const comment = data.createComment.comment;
+            // Volvemos a consultar el post para obtener los comentarios actualizados
+            const postData = await fetchAPI(GET_POST_BY_SLUG, {
+                id: slug,
+                idType: 'SLUG'
+            });
 
-            setComments((prevComments) => [comment, ...prevComments]);
+            const updatedPost = postData.post || null;
+
+            if (updatedPost) {
+                setPost(updatedPost);
+                setComments(updatedPost.comments?.nodes?.filter(Boolean) || []);
+            }
 
             setNewComment({
                 nombre: '',
@@ -268,7 +279,7 @@ export default function BlogPost() {
                                     <div key={comment.id} className="p-[16px] bg-[#F1F3FC] rounded-[12px]">
                                         <div className="flex items-center gap-[12px] mb-[8px]">
                                             <div className="w-[40px] h-[40px] bg-[#005AB4] text-white rounded-full flex items-center justify-center font-bold text-[16px]">
-                                                {comment.nombre}
+                                                {comment?.author?.node?.name?.charAt(0).toUpperCase() || 'A'}
                                             </div>
                                             <div>
                                                 <p className="text-[#181C22] font-bold">{comment.author?.node?.name || 'Anónimo'}</p>
