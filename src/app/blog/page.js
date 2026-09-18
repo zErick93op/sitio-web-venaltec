@@ -1,32 +1,121 @@
+'use client'
+
+import { useState, useEffect, useMemo } from 'react';
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import {GET_POSTS} from "@/lib/queries"
 import {fetchAPI} from "@/lib/wordpress"
+import Link from 'next/link';
 
-export default async function blog(){
+function getExcerpt(html, maxLength = 150) {
+  const text = html
+    .replace(/<[^>]*>/g, '')
+    .replace(/\[&hellip;\]|\[…\]|&hellip;|…/gi, '')
+    .replace(/\s+/g, ' ')
+    .trim();
 
-    const data = await fetchAPI(GET_POSTS);
+  if (text.length > maxLength) {
+    return text.slice(0, maxLength).trimEnd() + '...';
+  }
 
-    return(
+  return text;
+}
+
+const categories = ['Todos', 'Ciberseguridad', 'Starlink Rural', 'Energía Solar', 'Normatividad', 'Transformación Digital'];
+
+export default function blog(){
+    const [posts, setPosts] = useState([]);
+    const [selectedCategory, setSelectedCategory] = useState('Todos');
+    const [searchTerm, setSearchTerm] = useState('');
+    const [loading, setLoading] = useState(true);
+
+    useEffect(() => {
+        const loadPosts = async () => {
+            try {
+                const data = await fetchAPI(GET_POSTS);
+                setPosts(data.posts.nodes);
+            } catch (error) {
+                console.error('Error fetching posts:', error);
+            } finally {
+                setLoading(false);
+            }
+        };
+        loadPosts();
+    }, []);
+
+    const filteredPosts = useMemo(() => {
+        return posts.filter(post => {
+            const postCategory = post.categories?.edges?.[0]?.node?.name || "Sin categoría";
+            const matchesCategory = selectedCategory === 'Todos' || postCategory === selectedCategory;
+            const matchesSearch = searchTerm === '' || 
+                post.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
+                (post.excerpt || '').toLowerCase().includes(searchTerm.toLowerCase());
+            return matchesCategory && matchesSearch;
+        });
+    }, [posts, selectedCategory, searchTerm]);
+
+    return (
         <>
         <Navbar/>
         <main>
-            <div>
-            <h1>Blog</h1>
+            <div className="px-[32px] py-[64px] flex justify-center bg-[#F1F3FC]">
+                <div className="flex flex-col items-center">
+                    <span className=" w-fit text-[#3F5881] px-[16px] py-[4px] bg-[#B6D0FF] text-[12px] font-medium rounded-[16px] tracking-[0.6px]">PUBLICACIONES</span>
+                    <h1 className="text-[#005AB4] font-bold text-[3.3rem] md:text-[4rem] text-center">Blog de Transformación Tecnológica</h1>
+                </div>
             </div>
-            <section className="flex ">
-                {data.posts.nodes.map((post) => (
-                    <article key={post.id} className="m-[12px] w-[495px]">
-                    <img src={post.featuredImage?.node?.sourceUrl} alt={post.featuredImage?.node?.altText || post.title}/>
-                    <span>{post.categories?.edges?.[0]?.node?.name || "Sin categoría"}</span>
-                    <h2>{post.title}</h2>
-                    <p dangerouslySetInnerHTML={{ __html: post.excerpt }} />
-                    <a>Ver más</a>
-                    </article>
+            <div className="px-[32px] py-[16px] flex flex-row gap-[16px] border-t-1 border-b-1 border-[#C1C6D5] items-center flex-wrap">
+                <span className="text-[#181C22] text-[16px] font-bold  border-r-1 border-[#C1C6D5] pr-[16px]">Categorías:</span>
+                {categories.map((cat) => (
+                    <span
+                        key={cat}
+                        onClick={() => setSelectedCategory(cat)}
+                        className={`text-[12px] font-medium px-[16px] py-[6px] rounded-[16px] text-[#414753] cursor-pointer transition-colors ${
+                            selectedCategory === cat
+                                ? 'bg-[#005AB4] text-white'
+                                : 'bg-[#EBEDF7] hover:bg-[#005AB4] hover:text-white'
+                        }`}
+                    >
+                        {cat}
+                    </span>
                 ))}
+            </div>
+            <div className="py-[25px] bg-[#F1F3FC] flex justify-center w-full">
+                <div className="p-[24px] border-[#C1C6D5] border-1 flex flex-col justify-center items-center gap-[16px] w-[90%] md:w-[40%] rounded-[16px]">
+                    <label htmlFor="buscarblog" className="text-[#181C22] font-bold">Buscar en el Blog</label>
+                    <input
+                        id="buscarblog"
+                        type="text"
+                        placeholder="¿Qué tecnología buscas?"
+                        value={searchTerm}
+                        onChange={(e) => setSearchTerm(e.target.value)}
+                        className="bg-white w-full p-[9px] rounded-[16px] border-[#C1C6D5] border-1"
+                    />
+                </div>
+            </div>
+            <section className="flex bg-[#F1F3FC] p-[20px] md:p-[60px] justify-center flex-wrap">
+                {loading ? (
+                    <div className="w-full text-center py-12 text-[#414753]">Cargando posts...</div>
+                ) : filteredPosts.length === 0 ? (
+                    <div className="w-full text-center py-12 text-[#414753]">No se encontraron posts</div>
+                ) : (
+                    filteredPosts.map((post) => (
+                        <article key={post.id} className="m-[12px] w-[100%] md:max-w-[400px] min-h-auto bg-white rounded-[16px] border-[#C1C6D5] border-1">
+                            <img src={post.featuredImage?.node?.sourceUrl} alt={post.featuredImage?.node?.altText || post.title} className=" h-auto w-[100%] rounded-t-[16px]"/>
+                            <div className="p-[24px] flex flex-col justify-between ">
+                                <div>
+                                    <span className="text-[#005AB4] text-[12px] font-bold">{post.categories?.edges?.[0]?.node?.name || "Sin categoría"}</span>
+                                    <h2 className="text-[#181C22] text-[20px] font-normal">{post.title}</h2>
+                                    <p className="text-[#414753] font-light mb-[24px]">{getExcerpt(post.excerpt, 150)}</p>
+                                </div>
+                                <Link href={`/blog/${post.slug}`} className="text-[#005AB4] font-bold cursor-pointer w-fit">Leer más</Link>
+                            </div>
+                        </article>
+                    ))
+                )}
             </section>
         </main>
         <Footer/>
         </>
     );
-};
+}
