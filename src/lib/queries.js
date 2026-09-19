@@ -38,6 +38,14 @@ export const GET_POST_BY_SLUG = `
       date
       slug
 
+      featuredImage{
+        node{
+          sourceUrl
+          altText          
+        }    
+      }
+
+
       comments {
         nodes {
           id
