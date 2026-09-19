@@ -153,7 +153,7 @@ export default function BlogPost() {
         <main className="bg-[#F1F3FC] min-h-screen relative z-10">
             <div className="absolute inset-0 z-0">
                 <DotField dotRadius={1.5}
-                dotSpacing={14}
+                dotSpacing={24}
                 bulgeStrength={67}
                 glowRadius={160}
                 sparkle={false}

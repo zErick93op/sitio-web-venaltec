@@ -24,7 +24,7 @@ export default function Page() {
       <section className="relative min-h-screen">
         <div className="absolute inset-0 z-0">
           <DotField dotRadius={1.5}
-            dotSpacing={14}
+            dotSpacing={24}
             bulgeStrength={67}
             glowRadius={160}
             sparkle={false}
@@ -124,7 +124,7 @@ export default function Page() {
       <section className="relative min-h-screen">
         <div className="absolute inset-0 z-0">
           <DotField dotRadius={1.5}
-            dotSpacing={14}
+            dotSpacing={24}
             bulgeStrength={67}
             glowRadius={160}
             sparkle={false}
@@ -184,7 +184,7 @@ export default function Page() {
               <div className="w-[100%] flex justify-around flex-wrap sm:flex-nowrap px-[20px]">
 
                   <div className="flex flex-row gap-[10px] items-center">
-                    <Iconoherramienta/>
+                    <Iconoherramienta className="text-white"/>
                     <div className="flex flex-col items-center justify-center">
                       <span className="text-white font-bold text-[2rem] text">+200</span>
                       <span className="text-white font-light text-[1.5rem] text-center">instalaciones Confianza que Respaldamos</span>
@@ -192,7 +192,7 @@ export default function Page() {
                   </div>
 
                   <div className="flex flex-row gap-[10px] items-center w-[800px] sm:justify-center">
-                    <Iconoclientes/>
+                    <Iconoclientes className="text-white"/>
                     <div className="flex flex-col items-center justify-center">
                       <span className="text-white font-light text-[1.5rem] text-center "> <span className="text-white font-bold text-[2rem]">500</span> Clientes atentidos</span>
                       <span className="text-white font-light text-[1.5rem] text-center"> <span className="text-white font-bold text-[2rem]">+20</span> años de experiencia</span>
@@ -200,7 +200,7 @@ export default function Page() {
                   </div>
 
                   <div className="flex flex-row gap-[10px] items-center">
-                    <Iconolocation/>
+                    <Iconolocation className="text-white"/>
                     <div className="flex items-center">
                       <span className="text-white font-light text-[1.5rem] text-center">Soporte local en <span className="text-white font-bold text-[2rem]">8 regiones del Perú</span> </span>
                     </div>
@@ -216,7 +216,7 @@ export default function Page() {
       <section className="relative md:p-[50px]">
         <div className="absolute inset-0 z-0">
           <DotField dotRadius={1.5}
-            dotSpacing={14}
+            dotSpacing={24}
             bulgeStrength={67}
             glowRadius={160}
             sparkle={false}
