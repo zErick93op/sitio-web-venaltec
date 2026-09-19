@@ -6,6 +6,9 @@ import Footer from "@/components/Footer";
 import {GET_POSTS} from "@/lib/queries"
 import {fetchAPI} from "@/lib/wordpress"
 import Link from 'next/link';
+import IconoFlecha from "../../../public/iconos/IconoFlecha";
+import IconoLupa from '../../../public/iconos/IconoLupa';
+
 
 function getExcerpt(html, maxLength = 150) {
   const text = html
@@ -83,14 +86,10 @@ export default function blog(){
             <div className="py-[25px] bg-[#F1F3FC] flex justify-center w-full">
                 <div className="p-[24px] border-[#C1C6D5] border-1 flex flex-col justify-center items-center gap-[16px] w-[90%] md:w-[40%] rounded-[16px]">
                     <label htmlFor="buscarblog" className="text-[#181C22] font-bold">Buscar en el Blog</label>
-                    <input
-                        id="buscarblog"
-                        type="text"
-                        placeholder="¿Qué tecnología buscas?"
-                        value={searchTerm}
-                        onChange={(e) => setSearchTerm(e.target.value)}
-                        className="bg-white w-full p-[9px] rounded-[16px] border-[#C1C6D5] border-1"
-                    />
+                    <div className='w-full relative'>
+                        <input id="buscarblog" type="text" placeholder="¿Qué tecnología buscas?" value={searchTerm} onChange={(e) => setSearchTerm(e.target.value)} className="bg-white w-full p-[9px] rounded-[16px] border-[#C1C6D5] border-1 pl-[30px]"/>
+                        <IconoLupa className='absolute left-2 top-1/2 -translate-y-1/2 ' />
+                    </div>
                 </div>
             </div>
             <section className="flex bg-[#F1F3FC] p-[20px] md:p-[60px] justify-center flex-wrap">
@@ -108,7 +107,9 @@ export default function blog(){
                                     <h2 className="text-[#181C22] text-[20px] font-normal">{post.title}</h2>
                                     <p className="text-[#414753] font-light mb-[24px]">{getExcerpt(post.excerpt, 150)}</p>
                                 </div>
-                                <Link href={`/blog/${post.slug}`} className="text-[#005AB4] font-bold cursor-pointer w-fit">Leer más</Link>
+                                <div className='inline-flex items-center gap-[8px]'>
+                                    <Link href={`/blog/${post.slug}`} className="text-[#005AB4] font-bold cursor-pointer w-fit">Leer más</Link> <IconoFlecha className="text-[#005AB4]" />
+                                </div>
                             </div>
                         </article>
                     ))
