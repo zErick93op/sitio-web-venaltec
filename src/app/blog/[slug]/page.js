@@ -10,6 +10,7 @@ import Link from 'next/link';
 import IconReloj3 from '../../../../public/iconos/IconReloj3';
 import IconTag from '../../../../public/iconos/IconTag';
 import DotField from '@/components/DotField';
+import LatticeLoader from '@/components/LatticeLoader';
 
 
 function getExcerpt(html, maxLength = 150) {
@@ -125,7 +126,26 @@ export default function BlogPost() {
             <>
             <Navbar/>
             <main className="min-h-screen flex items-center justify-center bg-[#F1F3FC]">
-                <div className="text-[#414753]">Cargando artículo...</div>
+                <div className="text-[#414753]">
+                    <LatticeLoader status="working"
+                                    label="Cargando"
+                                    doneLabel="Done in"
+                                    errorLabel="Failed after"
+                                    pattern="orbit"
+                                    grid={3}
+                                    shape="round"
+                                    doneColor="#22c55e"
+                                    errorColor="#ef4444"
+                                    cellSize={6}
+                                    gap={2}
+                                    fontSize={14}
+                                    step={90}
+                                    idleOpacity={0.15}
+                                    glow={false}
+                                    glowColor=""
+                                    showTimer
+                                    color="#1E4F91"/>
+                </div>
             </main>
             <Footer/>
             </>

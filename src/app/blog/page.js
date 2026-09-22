@@ -8,7 +8,7 @@ import {fetchAPI} from "@/lib/wordpress"
 import Link from 'next/link';
 import IconoFlecha from "../../../public/iconos/IconoFlecha";
 import IconoLupa from '../../../public/iconos/IconoLupa';
-
+import LatticeLoader from '@/components/LatticeLoader';
 
 function getExcerpt(html, maxLength = 150) {
   const text = html
@@ -94,7 +94,26 @@ export default function blog(){
             </div>
             <section className="flex bg-[#F1F3FC] p-[20px] md:p-[60px] justify-center flex-wrap">
                 {loading ? (
-                    <div className="w-full text-center py-12 text-[#414753]">Cargando posts...</div>
+                    <div className="w-full text-center py-12 text-[#414753]">
+                        <LatticeLoader status="working"
+                            label="Cargando"
+                            doneLabel="Done in"
+                            errorLabel="Failed after"
+                            pattern="orbit"
+                            grid={3}
+                            shape="round"
+                            doneColor="#22c55e"
+                            errorColor="#ef4444"
+                            cellSize={6}
+                            gap={2}
+                            fontSize={14}
+                            step={90}
+                            idleOpacity={0.15}
+                            glow={false}
+                            glowColor=""
+                            showTimer
+                            color="#1E4F91"/>
+                    </div>
                 ) : filteredPosts.length === 0 ? (
                     <div className="w-full text-center py-12 text-[#414753]">No se encontraron posts</div>
                 ) : (
