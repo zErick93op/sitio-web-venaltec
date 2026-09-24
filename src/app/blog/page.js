@@ -9,6 +9,7 @@ import Link from 'next/link';
 import IconoFlecha from "../../../public/iconos/IconoFlecha";
 import IconoLupa from '../../../public/iconos/IconoLupa';
 import LatticeLoader from '@/components/LatticeLoader';
+import IconoPlus from '../../../public/iconos/IconoPlus';
 
 function getExcerpt(html, maxLength = 150) {
   const text = html
@@ -83,7 +84,7 @@ export default function blog(){
                     </span>
                 ))}
             </div>
-            <div className="py-[25px] bg-[#F1F3FC] flex justify-center w-full">
+            <div className="py-[25px] bg-[#F1F3FC] flex justify-center items-center gap-[30px] w-full h-min-full flex-wrap">
                 <div className="p-[24px] border-[#C1C6D5] border-1 flex flex-col justify-center items-center gap-[16px] w-[90%] md:w-[40%] rounded-[16px]">
                     <label htmlFor="buscarblog" className="text-[#181C22] font-bold">Buscar en el Blog</label>
                     <div className='w-full relative'>
@@ -91,6 +92,10 @@ export default function blog(){
                         <IconoLupa className='absolute left-2 top-1/2 -translate-y-1/2 ' />
                     </div>
                 </div>
+                <button className="p-[20px] border-[#C1C6D5] border-1 flex flex-col justify-center items-center gap-[16px] w-[90%] md:w-[40%] rounded-[16px] flex flex-row h-[90px] md:max-w-[250px] cursor-pointer">
+                    <IconoPlus/>
+                    <span className='font-bold'>Añade Un Post</span>
+                </button>
             </div>
             <section className="flex bg-[#F1F3FC] p-[20px] md:p-[60px] justify-center flex-wrap">
                 {loading ? (
