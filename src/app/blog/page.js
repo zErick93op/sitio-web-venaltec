@@ -92,7 +92,7 @@ export default function blog(){
                         <IconoLupa className='absolute left-2 top-1/2 -translate-y-1/2 ' />
                     </div>
                 </div>
-                <button className="p-[20px] border-[#C1C6D5] border-1 flex flex-col justify-center items-center gap-[16px] w-[90%] md:w-[40%] rounded-[16px] flex flex-row h-[90px] md:max-w-[250px] cursor-pointer">
+                <button className="p-[20px] border-[#C1C6D5] border-1 justify-center items-center gap-[16px] w-[90%] md:w-[40%] rounded-[16px] flex flex-row h-[90px] md:max-w-[250px] cursor-pointer">
                     <IconoPlus/>
                     <span className='font-bold'>Añade Un Post</span>
                 </button>

@@ -34,7 +34,7 @@ export default function CardEbooks({ ebook }) {
             </h2>
         </div>
 
-        <div className="mt-auto p-5 border-[#C1C6D5] border-t p-5 ">
+        <div className="mt-auto p-5 border-[#C1C6D5] border-t ">
           {ebook?.downloadUrl ? (
             <a href={ebook.downloadUrl} target={ebook.target || '_blank'} rel="noreferrer" className="inline-flex items-center justify-center rounded-[14px] bg-[#163E73] py-[20px] text-[20px] font-bold text-white transition-colors w-full "> Descargar Aquí <IconoAntena className="w-[25px] h-[25px] pl-[10px]" /></a> 
           ) : (

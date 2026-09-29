@@ -35,7 +35,7 @@ export default function Nosotros(){
 
         <div className="relative">
             <section className="w-full flex flex-col justify-center items-center min-h-auto">
-                <div className="w-full max-w-[1200px] px-[40px] py-12 md:py-[80px] flex flex-col gap-10 gap-[58px] ">
+                <div className="w-full max-w-[1200px] px-[40px] py-12 md:py-[80px] flex flex-col gap-10">
 
                     <span className="w-full flex justify-center"><h1 className="text-[40px] text-[#1E4F91] font-bold border-b-4 border-[#A73918]">Nosotros</h1></span>
 
@@ -67,7 +67,7 @@ export default function Nosotros(){
                 </div>
             </section>
             <section className="w-full flex flex-col justify-center items-center min-h-auto">
-                <div className="w-full max-w-[1200px] px-5 md:px-8 py-12 md:py-[80px] flex flex-col gap-10 gap-[58px]">
+                <div className="w-full max-w-[1200px] px-5 md:px-8 py-12 md:py-[80px] flex flex-col gap-10">
 
                     <span className="w-full flex justify-center"><h2 className="text-[#1E4F91] text-[40px] font-bold border-b-4 border-[#A73918]" >Nuestros Valores</h2></span>
                 
@@ -128,7 +128,7 @@ export default function Nosotros(){
             </section>
 
             <section className="w-full min-h-[448px] flex flex-col justify-center items-center">
-                <div className="w-full max-w-[1200px] px-5 md:px-8 py-12 md:py-[80px] flex flex-col gap-10 gap-[58px] flex-wrap">
+                <div className="w-full max-w-[1200px] px-5 md:px-8 py-12 md:py-[80px] flex flex-col gap-10 flex-wrap">
                     <div className="flex flex-col gap-[50px] sm:flex-row sm:justify-between items-center flex-wrap">
                         <article className="flex flex-col items-center w-[33%]">
                             <Iconoherramienta className="h-[100px] w-[100px] text-[#1E4F91]"/>
