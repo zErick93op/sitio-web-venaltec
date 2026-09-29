@@ -1,3 +1,5 @@
+// Esta Query consume la data de los del Post para cada card que sale en el blog de mi WPHeadless
+
 export const GET_POSTS = `
   query GetPosts {
     posts {
@@ -62,6 +64,8 @@ export const GET_POST_BY_SLUG = `
   }
 `;
 
+// Esta Query consume la data de los Comentarios del Post del blog de mi WPHeadless
+
 
 export const CREATE_COMMENT = `
   mutation CreateComment(
@@ -86,6 +90,37 @@ export const CREATE_COMMENT = `
         author {
           node {
             name
+          }
+        }
+      }
+    }
+  }
+`;
+
+// Esta Query consume la data del Ebooks de mi WPHeadless usando el Plugin ACF
+export const GET_EBOOKS = `
+  query GetEbooks {
+    ebooks {
+      nodes {
+        id
+        title
+        slug
+        ebooksCards {
+          categoria
+          titulo
+          portada {
+            node {
+              sourceUrl
+              altText
+            }
+          }
+          descargas {
+            node {
+              mediaItemUrl
+              title
+              mimeType
+              fileSize
+            }
           }
         }
       }
