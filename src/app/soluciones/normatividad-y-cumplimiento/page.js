@@ -1,8 +1,11 @@
+'use client'
+
 import Navbar from "../../../components/Navbar"
 import Footer from "../../../components/Footer";
 import HeroSolutions from "../../../components/HeroSolutions"
 import Bgcta from "../../../components/Bgcta"
 import Link from "next/link";
+import { motion } from "framer-motion";
 import BgGracient from "../../../components/BgGracient";
 import CardSubservicio from "@/components/CardSubservicio";
 import Iconoescudocheck from "../../../../public/iconos/Iconoescudocheck";
@@ -63,37 +66,37 @@ export default function Normativacumplimiento() {
                 <div className="flex flex-row flex-wrap absolute w-full h-full p-[20px] md:p-[50px]">
                     <div className="flex flex-col gap-[30px] md:gap-[50px] w-full md:w-[100%] text-right">
                         <div className="w-full flex justify-end">
-                            <div className="w-full md:w-[100%] py-[10px] bg-white/10 text-center border-1 border-white/10 rounded-sm">
+                            <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-full md:w-[100%] py-[10px] bg-white/10 text-center border-1 border-white/10 rounded-sm">
                                 <h1 className="text-[2rem] sm:text-[3rem] md:text-[70px] font-bold text-white">Cumplimiento Normativo Simplificado</h1>
-                            </div>
+                            </motion.div>
                         </div>
                         <div className="w-[100%] flex flex-row justify-end text-center">
-                            <span className="text-[1.25rem] w-[65%] md:text-[35px] text-center sm:text-center font-bold text-white">Te ayudamos a cumplir con todas las obligaciones legales de forma sencilla y sin contratar personal extra.</span>
+                            <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-[1.25rem] w-[65%] md:text-[35px] text-center sm:text-center font-bold text-white">Te ayudamos a cumplir con todas las obligaciones legales de forma sencilla y sin contratar personal extra.</motion.span>
                         </div>
                         <div className="w-[100%] flex flex-row justify-end text-center">
-                            <span className="w-full md:w-[40%] text-[1rem] md:text-[20px] font-light text-white p-[10px] bg-white/10 backdrop-blur-sm">Ley N° 29733 de Protección de Datos Personales.</span>
+                            <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-full md:w-[40%] text-[1rem] md:text-[20px] font-light text-white p-[10px] bg-white/10 backdrop-blur-sm">Ley N° 29733 de Protección de Datos Personales.</motion.span>
                         </div>
                     </div>
                 </div>
             </section>
             <section className="relative min-h-screen p-[40px] flex flex-col gap-[32px]">
                 <BgGracient/>
-                <div className=" w-full text-white font-bold flex flex-col items-center">
+                <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className=" w-full text-white font-bold flex flex-col items-center">
                     <span className="p-[15px] bg-white/4 border-white border-1 rounded-[25px] w-fit">S E R V I C I O S</span>
-                </div>
-                <div className="flex flex-row flex-wrap gap-[30px] justify-center">
+                </motion.div>
+                <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.3 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="flex flex-row flex-wrap gap-[30px] justify-center">
                     {Cardsbservicio.map((Cardsbservicio) => (
                         <CardSubservicio key={Cardsbservicio.titulo} {...Cardsbservicio} />
                     ))}
-                </div>
+                </motion.div>
             </section>
             <section className="min-h-[55vh] relative">
                 <div className="absolute inset-0">
                     <Bgcta/>
                 </div>
                 <div className="absolute h-full w-full flex flex-col items-center justify-center gap-[10px]">
-                    <h4 className="text-white font-bold text-[40px]">{cta.titulo}</h4>
-                    <Link href="/soluciones/conectividad-satelital" className="text-white text-[32px] font-bold py-[18px] bg-white/5  border-1 border-white rounded-lg py-[20px] px-[200px] backdrop-blur-sm shadow-[22px_22px_0_rgba(0,0,0,0.25)]">{cta.solicitar}</Link>
+                    <motion.h4 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-white font-bold text-[40px]">{cta.titulo}</motion.h4>
+                    <Link href="/soluciones/conectividad-satelital" className="text-white text-[32px] font-bold py-[20px] bg-white/5 border-1 border-white rounded-lg px-[200px] backdrop-blur-sm shadow-[22px_22px_0_rgba(0,0,0,0.25)]">{cta.solicitar}</Link>
                 </div>
             </section>
         </main>

@@ -11,6 +11,7 @@ import IconReloj3 from '../../../../public/iconos/IconReloj3';
 import IconTag from '../../../../public/iconos/IconTag';
 import DotField from '@/components/DotField';
 import LatticeLoader from '@/components/LatticeLoader';
+import { motion } from "framer-motion"
 
 
 function getExcerpt(html, maxLength = 150) {
@@ -186,7 +187,7 @@ export default function BlogPost() {
                 glowColor="transparent" />
             </div>
             <div className='relative z-20'>
-                <article className="max-w-[1200px] mx-auto px-[32px] py-[60px] grid lg:grid-cols-[1fr_320px] gap-[60px]">
+                <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="max-w-[1200px] mx-auto px-[32px] py-[60px] grid lg:grid-cols-[1fr_320px] gap-[60px]">
                     <div className="bg-white rounded-[16px] overflow-hidden border border-[#C1C6D5]">
                         {post.featuredImage?.node?.sourceUrl && (
                             <img 
@@ -260,9 +261,9 @@ export default function BlogPost() {
                             </div>
                         </div>
                     </aside>
-                </article>
+                </motion.article>
 
-                <section className="max-w-[1200px] mx-auto px-[32px] pb-[60px]">
+                <motion.section initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="max-w-[1200px] mx-auto px-[32px] pb-[60px]">
                     <div className="bg-white rounded-[16px] p-[40px] border border-[#C1C6D5]">
                         <h2 className="text-[#181C22] font-bold text-[24px] mb-[24px]">Comentarios</h2>
                         
@@ -340,7 +341,7 @@ export default function BlogPost() {
                             )}
                         </div>
                     </div>
-                </section>
+                </motion.section>
             </div>
         </main>
         <Footer/>

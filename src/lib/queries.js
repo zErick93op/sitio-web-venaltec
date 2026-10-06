@@ -30,6 +30,7 @@ export const GET_POSTS = `
   }
 `;
 
+//Esta Query consume la data de los del de cada card en el blog y lo pone en el Post 
 export const GET_POST_BY_SLUG = `
   query GetPostBySlug($id: ID!, $idType: PostIdType!) {
     post(id: $id, idType: $idType) {

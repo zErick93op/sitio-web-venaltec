@@ -5,6 +5,7 @@ import HeroSolutions from "../../../components/HeroSolutions"
 import Bgcta from "../../../components/Bgcta"
 import Link from "next/link";
 import DotField from "@/components/DotField";
+import { motion } from "framer-motion";
 
 
 const cta = {
@@ -64,13 +65,13 @@ export default function Conectividadsatelital() {
                 <div className="flex flex-row flex-wrap absolute w-full h-full p-[20px] md:p-[50px]">
                     <div className="flex flex-col gap-[30px] md:gap-[50px] w-full md:w-[100%] text-right">
                         <div className="w-full flex justify-end">
-                            <div className="w-full md:w-[60%] py-[10px] bg-white/10 text-center border-1 border-white/10 rounded-sm">
+                            <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-full md:w-[60%] py-[10px] bg-white/10 text-center border-1 border-white/10 rounded-sm">
                                 <h1 className="text-[2rem] sm:text-[3rem] md:text-[70px] font-bold text-white">Conectividad Satelital</h1>
-                            </div>
+                            </motion.div>
                         </div>
-                        <span className="text-[1.25rem] md:text-[35px] text-center sm:text-right font-bold text-white">Internet de alta velocidad donde no llega la fibra óptica.</span>
+                        <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-[1.25rem] md:text-[35px] text-center sm:text-right font-bold text-white">Internet de alta velocidad donde no llega la fibra óptica.</motion.span>
                         <div className="w-[100%] flex flex-row justify-end text-center">
-                            <span className="w-full md:w-[50%] text-[1rem] md:text-[20px] font-light text-white">Conectamos tu negocio al mundo sin importar lo remoto que esté. <strong>Conectividad Satelital</strong> permite a las MiPymes de la sierra y zonas rurales tener internet estable, rápido y confiable.</span>
+                            <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-full md:w-[50%] text-[1rem] md:text-[20px] font-light text-white">Conectamos tu negocio al mundo sin importar lo remoto que esté. <strong>Conectividad Satelital</strong> permite a las MiPymes de la sierra y zonas rurales tener internet estable, rápido y confiable.</motion.span>
                         </div>
                     </div>
                 </div>
@@ -94,17 +95,17 @@ export default function Conectividadsatelital() {
                 </div>
                 <div className="relative">
                     <div>
-                        <div className="text-center mb-[50px]">
+                        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-center mb-[50px]">
                             <div className="flex flex-col items-center">
                                 <p className="text-[#1E4F91] w-[110px] font-light text-[14px] tracking-widest uppercase mb-[10px] border-[#A73918] border-b-1">Modalidades</p>
                             </div> 
 
                             <h2 className="text-[#1E4F91] font-bold text-[1.5rem] md:text-[2.5rem]">Conectividad Satelital para cada operación</h2>
                             <p className="text-[#1E4F91] text-[1rem] md:text-[1.1rem] mt-[15px] max-w-[700px] mx-auto font-semibold">Grupo Venaltec es socio autorizado e instalador certificado de Conectividad Satelital en Perú. Ofrecemos las modalidades de servicio <span className="text-[#A73918]">Residencial, Business y Roam</span> adaptadas a las necesidades reales de tu empresa.</p>
-                        </div>
+                        </motion.div>
                         <div className="grid grid-cols-1 md:grid-cols-3 gap-[30px]">
                             {modalidades.map((modalidad, i) => (
-                                <article key={i} className="bg-white rounded-2xl overflow-hidden shadow-lg border border-[#E2E8F0] flex flex-col">
+                                <motion.article key={i} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2 + i * 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="bg-white rounded-2xl overflow-hidden shadow-lg border border-[#E2E8F0] flex flex-col">
                                     <div className="h-[200px] overflow-hidden">
                                         <img src={modalidad.imagen} alt={modalidad.alt} className="w-full h-full object-cover"/>
                                     </div>
@@ -112,7 +113,7 @@ export default function Conectividadsatelital() {
                                         <h3 className="text-[#1E4F91] font-bold text-[1.25rem] mb-[10px]">{modalidad.titulo}</h3>
                                         <p className="text-[#444650] text-[0.95rem]">{modalidad.descripcion}</p>
                                     </div>
-                                </article>
+                                </motion.article>
                             ))}
                         </div>
                     </div>
@@ -121,13 +122,13 @@ export default function Conectividadsatelital() {
 
             {/* Comparativa */}
             <section className="py-[60px] px-[20px] md:px-[80px] bg-[#F8FAFC]">
-                <div className="text-center mb-[40px]">
+                <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-center mb-[40px]">
                     <div className="flex flex-col items-center">
                         <p className="text-[#1E4F91] w-[110px] font-light text-[14px] tracking-widest uppercase mb-[10px] border-[#A73918] border-b-1">Comparativa</p>
                     </div> 
                     <h2 className="text-[#1E4F91] font-bold text-[1.5rem] md:text-[2.5rem]">Conectividad Satelital vs. Redes Terrestres</h2>
-                </div>
-                <div className="max-w-[900px] mx-auto overflow-x-auto">
+                </motion.div>
+                <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.3 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="max-w-[900px] mx-auto overflow-x-auto">
                     <table className="w-full border-collapse">
                         <thead>
                             <tr className="border-b-2 border-[#E2E8F0]">
@@ -146,39 +147,39 @@ export default function Conectividadsatelital() {
                             ))}
                         </tbody>
                     </table>
-                </div>
+                </motion.div>
             </section>
 
             {/* Beneficios clave */}
             <section className="py-[80px] px-[20px] md:px-[80px] bg-[#F9F9F8]">
-                <div className="text-center mb-[50px]">
+                <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-center mb-[50px]">
                     <div className="flex flex-col items-center">
                         <p className="text-[#1E4F91] w-[140px] font-light text-[14px] tracking-widest uppercase mb-[10px] border-[#A73918] border-b-1">Beneficos Clave</p>
                     </div>
-                </div>
+                </motion.div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
                     {beneficios.map((beneficio, i) => (
-                        <article key={i} className="bg-white border border-[#E2E8F0] p-[30px] flex flex-col gap-[15px] hover:shadow-lg transition-shadow">
-                            <span className="text-[#1E4F91] font-light font-bold text-[2rem]">{beneficio.numero}</span>
+                        <motion.article key={i} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2 + i * 0.15, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="bg-white border border-[#E2E8F0] p-[30px] flex flex-col gap-[15px] hover:shadow-lg transition-shadow">
+                            <span className="text-[#1E4F91] font-bold text-[2rem]">{beneficio.numero}</span>
                             <p className="text-[#1E4F91] text-[0.95rem] leading-relaxed font-medium">{beneficio.texto}</p>
-                        </article>
+                        </motion.article>
                     ))}
                 </div>
             </section>
 
             {/* Casos de Uso */}
             <section className="py-[60px] px-[20px] md:px-[80px] bg-[#F9F9F8]">
-                <div className="text-center mb-[40px]">
+                <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-center mb-[40px]">
                     <div className="flex flex-col items-center">
                         <p className="text-[#1E4F91] w-[110px] font-light text-[14px] tracking-widest uppercase mb-[10px] border-[#A73918] border-b-1">Casos de Uso</p>
                     </div>
-                </div>
+                </motion.div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[25px]">
                     {casos.map((caso, i) => (
-                        <article key={i} className="bg-[#C3C6D2] rounded-xl p-[25px] flex items-center gap-[15px] hover:shadow-lg transition-shadow">
+                        <motion.article key={i} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2 + i * 0.15, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="bg-[#C3C6D2] rounded-xl p-[25px] flex items-center gap-[15px] hover:shadow-lg transition-shadow">
                             <span className="text-[#A73918] font-bold text-[1.5rem]">{caso.numero}</span>
                             <h3 className="text-[#1E4F91] font-semibold text-[0.95rem]">{caso.titulo}</h3>
-                        </article>
+                        </motion.article>
                     ))}
                 </div>
             </section>
@@ -189,8 +190,8 @@ export default function Conectividadsatelital() {
                     <Bgcta/>
                 </div>
                 <div className="absolute h-full w-full flex flex-col items-center justify-center gap-[10px]">
-                    <h4 className="text-white font-bold text-[40px]">{cta.titulo}</h4>
-                    <Link href="/soluciones/conectividad-satelital" className="text-white text-[32px] font-bold py-[18px] bg-white/5  border-1 border-white rounded-lg py-[20px] px-[200px] backdrop-blur-sm shadow-[22px_22px_0_rgba(0,0,0,0.25)]">{cta.solicitar}</Link>
+                    <motion.h4 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-white text-center font-bold text-[40px]">{cta.titulo}</motion.h4>
+                    <Link  href="/soluciones/conectividad-satelital" className="text-white text-center text-[32px] font-bold py-[20px] bg-white/5 border-1 border-white rounded-lg  w-[90%] md:w-[70%] backdrop-blur-sm shadow-[22px_22px_0_rgba(0,0,0,0.25)]">{cta.solicitar}</Link>
                 </div>
             </section>
         </main>

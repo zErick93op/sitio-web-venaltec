@@ -14,6 +14,7 @@ import Iconolocation from "../../../public/iconos/Iconolocation"
 import Iconoherramienta from "../../../public/iconos/Iconoherramienta"
 import ClientesCarousel from "../../components/AutoScrollClientes"
 import Bgcta from "../../components/Bgcta"
+import { motion } from "framer-motion"
 
 
 export default function Page() {
@@ -38,8 +39,8 @@ export default function Page() {
         </div>
         <div className="md:p-[50px]">
           <div className="relative z-20 w-[100%] flex justify-center py-[10px]">
-            <div className="border-b-4 border-[#A73918] w-auto text-center">
-              <h2 className="text-[#1E4F91] font-bold text-[1.5rem] md:text-[3rem]">Nuestros Pilares</h2>
+            <div className=" w-auto text-center">
+              <motion.h2 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-[#1E4F91] font-bold text-[1.5rem] md:text-[3rem] border-b-4 border-[#A73918]">Nuestros Pilares</motion.h2>
             </div>
           </div>
           <div className="relative z-10 flex flex-wrap justify-center gap-20 min-h-screen px-6 py-16">
@@ -56,14 +57,15 @@ export default function Page() {
             </div>
             <div className="relative z-20 w-[100%] flex flex-col justify-center py-[10px]">
               <div className="flex justify-center py-[10px]">
-                <div className="border-b-4 border-[#A73918] w-auto text-center">
-                  <h2 className="text-white font-bold text-[1.5rem] md:text-[3rem]">Paquetes Venaltec Total</h2>
+                <div className=" w-auto text-center">
+                  <motion.h2 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-white font-bold text-[1.5rem] md:text-[3rem] border-b-4 border-[#A73918]">Paquetes Venaltec Total</motion.h2>
                 </div>
               </div>
-              <span className="text-white font-normal text-[1rem] md:text-[1.5rem] text-center">Todo en uno para tu MiPyme</span>
+              <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-white font-normal text-[1rem] md:text-[1.5rem] text-center">Todo en uno para tu MiPyme</motion.span>
+
               <div className="relative z-10 grid grid-cols-1 lg:grid-cols-3 min-h-screen p-[50px] gap-[70px] place-items-center">
 
-                <article className="bg-white w-[100%] sm:w-[412px] rounded-2xl border-2 border-[#1E4F91] flex flex-col gap-[20px]">
+                <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="bg-white w-[100%] sm:w-[412px] rounded-2xl border-2 border-[#1E4F91] flex flex-col gap-[20px]">
                     <div className="p-[32px] border-b-2 border-[#F1F5F9]" >
                       <h3 className="text-[#1A1C1C] text-[1.5rem] font-bold">Venaltec Rural Avanzado</h3>
                     </div>
@@ -78,9 +80,9 @@ export default function Page() {
                     <div className=" w-[100%]  text-center flex flex-col p-[30px]">
                       <a className=" py-[12px] w-[100%] border-[#00103E] border-1 rounded-sm" href="#">Quiero este paquete</a>
                     </div>
-                </article>
+                </motion.article>
 
-                <article className="bg-white w-[100%] sm:w-[412px] sm:h-[520px]  rounded-2xl border-2 border-[#A73918] flex flex-col gap-[20px] relative">
+                <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="bg-white w-[100%] sm:w-[412px] sm:h-[520px]  rounded-2xl border-2 border-[#A73918] flex flex-col gap-[20px] relative">
                     <div className="absolute top-0 right-0 bg-[#A73918] px-[15px] py-[4px] rounded-sm rounded-r-lg">
                       <span className="text-[12px] text-white font-bold">MÁS POPULAR</span>
                     </div>
@@ -98,9 +100,9 @@ export default function Page() {
                     <div className=" w-[100%] h-[100px] text-center flex flex-col p-[30px]">
                       <a className=" py-[12px] w-[100%] rounded-sm bg-[#A73918] text-white " href="#">Quiero este paquete</a>
                     </div>
-                </article>
+                </motion.article>
 
-                <article className="bg-white w-[100%] sm:w-[412px] rounded-2xl border-2 border-[#1E4F91] flex flex-col gap-[20px]">
+                <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="bg-white w-[100%] sm:w-[412px] rounded-2xl border-2 border-[#1E4F91] flex flex-col gap-[20px]">
                     <div className="p-[32px] border-b-2 border-[#F1F5F9]">
                       <h3 className="text-[#1A1C1C] text-[1.5rem] font-bold">Venaltec Rural Avanzado</h3>
                     </div>
@@ -115,7 +117,7 @@ export default function Page() {
                     <div className=" w-[100%] text-center flex flex-col p-[30px]">
                       <a className=" py-[12px] w-[100%] border-[#00103E] border-1 rounded-sm" href="#">Quiero este paquete</a>
                     </div>
-                </article>
+                </motion.article>
 
               </div>
             </div>
@@ -138,35 +140,35 @@ export default function Page() {
         </div>
         <div className="md:p-[50px]">
           <div className="relative z-20 w-[100%] flex justify-center py-[10px]">
-            <div className="border-b-4 border-[#A73918] w-auto text-center">
-              <h2 className="text-[#1E4F91] font-bold text-[1.5rem] md:text-[3rem]">Sectores que Atendemos</h2>
+            <div className="w-auto text-center">
+              <motion.h2 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-[#1E4F91] font-bold text-[1.5rem] md:text-[3rem] border-b-4 border-[#A73918]">Sectores que Atendemos</motion.h2>
             </div>
           </div>
           <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-10 place-items-center min-h-screen px-6 py-16">
 
-            <article className="w-[100%] h-[288px] flex  justify-center items-center bg-[url(/sectores/Agroindrustria.webp)] bg-cover bg-center rounded-lg p-[20px]">
+            <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.3, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[100%] h-[288px] flex  justify-center items-center bg-[url(/sectores/Agroindrustria.webp)] bg-cover bg-center rounded-lg p-[20px]">
 
                 <a href='#' className='text-white font-bold text-[2rem] text-center px-[30px] py-[10px] bg-white/10 border border-white/20 w-auto rounded-md backdrop-blur-sm '>Agroindrustria Rural</a>
 
-            </article>
+            </motion.article>
 
-            <article className="w-[100%] h-[288px] flex justify-center items-center bg-[url(/sectores/Turismoruralyhb.webp)] bg-cover bg-center rounded-lg p-[20px]">
+            <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[100%] h-[288px] flex justify-center items-center bg-[url(/sectores/Turismoruralyhb.webp)] bg-cover bg-center rounded-lg p-[20px]">
 
               <a href="" className='text-white font-bold text-[2rem] text-center px-[30px] py-[10px] bg-white/10 border border-white/20 w-auto rounded-md backdrop-blur-sm '>Turismo Rural y Hoteles Boutique</a>
 
-            </article>
+            </motion.article>
             
-            <article className="w-[100%] h-[288px] flex justify-center items-center bg-[url(/sectores/Clinicasycentroseducativos.webp)] bg-cover bg-center rounded-lg p-[20px]">
+            <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.5, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[100%] h-[288px] flex justify-center items-center bg-[url(/sectores/Clinicasycentroseducativos.webp)] bg-cover bg-center rounded-lg p-[20px]">
             
               <a href="" className='text-white font-bold text-[2rem] text-center px-[30px] py-[10px] bg-white/10 border border-white/20 w-auto rounded-md backdrop-blur-sm '>Clínicas y Centros Educativos Privados</a>
 
-            </article>
+            </motion.article>
 
-            <article className="w-[100%] h-[288px] flex justify-center items-center bg-[url(/sectores/Sectorpublico.webp)] bg-cover bg-center rounded-lg p-[20px]">
+            <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[100%] h-[288px] flex justify-center items-center bg-[url(/sectores/Sectorpublico.webp)] bg-cover bg-center rounded-lg p-[20px]">
             
               <a href="" className='text-white font-bold text-[2rem] text-center px-[30px] py-[10px]bg-white/10 border border-white/20 w-auto rounded-md backdrop-blur-sm '>Sector Público</a>
 
-            </article>  
+            </motion.article>  
           </div>
         </div>
       </section>
@@ -177,8 +179,8 @@ export default function Page() {
             </div>
             <div className="relative z-20 w-[100%] flex flex-col items-center gap-[50px]">
               <div className="flex justify-center py-[10px]">
-                <div className="border-b-4 border-[#A73918] w-auto text-center">
-                  <h2 className="text-white font-bold text-[1.5rem] md:text-[3rem]">Confianza Que Respaldamos</h2>
+                <div className=" w-auto text-center">
+                  <motion.h2 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-white font-bold text-[1.5rem] md:text-[3rem] border-b-4 border-[#A73918]">Confianza Que Respaldamos</motion.h2>
                 </div>
               </div>
               <div className="w-[100%] flex justify-around flex-wrap sm:flex-nowrap px-[20px]">
@@ -230,8 +232,8 @@ export default function Page() {
         </div>
         <div className="h-[600px]">
           <div className="flex justify-center py-[10px]">
-            <div className="border-b-4 border-[#A73918] w-auto text-center">
-              <h2 className="text-[#1E4F91] font-bold text-[1.5rem] md:text-[3rem]">Lo que dicen nuestros clientes</h2>
+            <div className=" w-auto text-center">
+              <motion.h2 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-[#1E4F91] font-bold text-[1.5rem] md:text-[3rem] border-b-4 border-[#A73918]">Lo que dicen nuestros clientes</motion.h2>
             </div>
           </div>
           <div className="overflow-x-clip w-full h-[450px] flex flex-col justify-center">
@@ -246,12 +248,13 @@ export default function Page() {
         </div>
         <div className="relative z-10 flex items-center min-h-screen md:items-center justify-around flex-wrap p-[20px] md:p-0 gap-[30px]">
           <div className="w-full md:w-[55%] text-center flex flex-col gap-[32px]">
-            <h2 className="text-white font-bold text-[1.5rem] md:text-[35px]">¿LISTO PARA TRANSFORMAR TU NEGOCIO?</h2>
-            <span className="text-white font-bold text-[1rem] md:text-[25px] p-[10px] md:p-[20px] border-4 rounded-[16px]">Recibe una cotización personalizada en menos de 24 horas</span>
+            <motion.h2 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-white font-bold text-[1.5rem] md:text-[35px]">¿LISTO PARA TRANSFORMAR TU NEGOCIO?</motion.h2>
+            <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-white font-bold text-[1rem] md:text-[25px] p-[10px] md:p-[20px] border-4 rounded-[16px]">Recibe una cotización personalizada en menos de 24 horas</motion.span>
           </div>
 
           <div className="w-full md:w-auto p-0 md:p-[10px] flex justify-center">
-            <form className="w-full sm:w-[497px] flex flex-col gap-[24px]">
+
+            <motion.form initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-full sm:w-[497px] flex flex-col gap-[24px]">
 
               <div className="flex flex-col sm:flex-row gap-[24px]">
                 <div className="flex flex-col w-full gap-[8px]">
@@ -288,7 +291,8 @@ export default function Page() {
                 <textarea className="bg-white px-[12px] py-[14px] rounded-[4px] h-[128px]" id="message" name="message" placeholder="Cuéntanos tus retos de conectividad o energía..."></textarea>
               </div>
               <button className="text-white font-bold bg-[#00103E] py-[16px] rounded-[4px] cursor-pointer">Recibir cotización personalizada</button>
-            </form>
+            </motion.form>
+
           </div>
         </div>
      </section>

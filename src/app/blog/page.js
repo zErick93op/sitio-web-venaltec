@@ -10,6 +10,7 @@ import IconoFlecha from "../../../public/iconos/IconoFlecha";
 import IconoLupa from '../../../public/iconos/IconoLupa';
 import LatticeLoader from '@/components/LatticeLoader';
 import IconoPlus from '../../../public/iconos/IconoPlus';
+import { motion } from "framer-motion"
 
 function getExcerpt(html, maxLength = 150) {
   const text = html
@@ -64,8 +65,8 @@ export default function blog(){
         <main>
             <div className="px-[32px] py-[64px] flex justify-center bg-[#F1F3FC]">
                 <div className="flex flex-col items-center">
-                    <span className=" w-fit text-[#3F5881] px-[16px] py-[4px] bg-[#B6D0FF] text-[12px] font-medium rounded-[16px] tracking-[0.6px]">PUBLICACIONES</span>
-                    <h1 className="text-[#005AB4] font-bold text-[3.3rem] md:text-[4rem] text-center">Blog de Transformación Tecnológica</h1>
+                    <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className=" w-fit text-[#3F5881] px-[16px] py-[4px] bg-[#B6D0FF] text-[12px] font-medium rounded-[16px] tracking-[0.6px]">PUBLICACIONES</motion.span>
+                    <motion.h1 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.3, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-[#005AB4] font-bold text-[3.3rem] md:text-[4rem] text-center">Blog de Transformación Tecnológica</motion.h1>
                 </div>
             </div>
             <div className="px-[32px] py-[16px] flex flex-row gap-[16px] border-t-1 border-b-1 border-[#C1C6D5] items-center flex-wrap">
@@ -123,7 +124,7 @@ export default function blog(){
                     <div className="w-full text-center py-12 text-[#414753]">No se encontraron posts</div>
                 ) : (
                     filteredPosts.map((post) => (
-                        <article key={post.id} className="m-[12px] w-[100%] md:max-w-[400px] min-h-auto bg-white rounded-[16px] border-[#C1C6D5] border-1">
+                        <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.10, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} key={post.id} className="m-[12px] w-[100%] md:max-w-[400px] min-h-auto bg-white rounded-[16px] border-[#C1C6D5] border-1">
                             <img src={post.featuredImage?.node?.sourceUrl} alt={post.featuredImage?.node?.altText || post.title} className=" h-auto w-[100%] rounded-t-[16px]"/>
                             <div className="p-[24px] flex flex-col justify-between ">
                                 <div>
@@ -135,7 +136,7 @@ export default function blog(){
                                     <Link href={`/blog/${post.slug}`} className="text-[#005AB4] font-bold cursor-pointer w-fit">Leer más</Link> <IconoFlecha className="text-[#005AB4]" />
                                 </div>
                             </div>
-                        </article>
+                        </motion.article>
                     ))
                 )}
             </section>

@@ -7,6 +7,7 @@ import CardEbooks from '@/components/CardEbooks';
 import LatticeLoader from '@/components/LatticeLoader';
 import { GET_EBOOKS } from '@/lib/queries';
 import { fetchAPI } from '@/lib/wordpress';
+import { motion } from "framer-motion"
 
 export default function EbooksPage() {
   const [ebooks, setEbooks] = useState([]);
@@ -56,11 +57,11 @@ export default function EbooksPage() {
       <div className="absolute inset-0 bg-linear-to-b from-black/80 via-black/40 to-transparent" />
         <div className='w-full h-full p-[10px] md:p-[50px] absolute flex flex-col justify-center md:justify-start '>
 
-            <h1 className=' text-[5rem] md:text-[10rem] bg-linear-to-r from-[#1E4F91] via-[#1E4F91] to-[#00103E] bg-clip-text text-transparent font-bold'>eBooks</h1>
+            <motion.h1 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className=' text-[5rem] md:text-[10rem] bg-linear-to-r from-[#1E4F91] via-[#1E4F91] to-[#00103E] bg-clip-text text-transparent font-bold'>eBooks</motion.h1>
             
-            <span className='font-medium text-[1.3rem] text-white'>Amplia tu conocimiento a través de libros digitales que potencian tu futuro</span>
+            <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.3, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className='font-medium text-[1.3rem] text-white'>Amplia tu conocimiento a través de libros digitales que potencian tu futuro</motion.span>
     
-            <span className=" border-[#A73918] border-b-4 block w-[120px] mt-[10px]"/>
+            <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className=" border-[#A73918] border-b-4 block w-[120px] mt-[10px]"/>
         </div>
       </div>
       <main className="min-h-auto bg-[#F1F3FC]">
@@ -93,11 +94,11 @@ export default function EbooksPage() {
               No se encontraron ebooks disponibles por el momento.
             </div>
           ) : (
-            <div className="grid gap-[24px] md:grid-cols-2 xl:grid-cols-3">
+            <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="grid gap-[24px] md:grid-cols-2 xl:grid-cols-3">
               {ebookCards.map((ebook) => (
                 <CardEbooks key={ebook.id} ebook={ebook} />
               ))}
-            </div>
+            </motion.div>
           )}
         </section>
       </main>

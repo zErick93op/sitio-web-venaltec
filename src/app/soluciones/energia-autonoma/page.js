@@ -8,6 +8,7 @@ import Bgcirclemove from "../../../components/Bgcirclemove"
 import Link from "next/link";
 import Iconocheck from "../../../../public/iconos/Iconocheck";
 import DotField from "../../../components/DotField";
+import { motion } from "framer-motion";
 
 
 const cta = {
@@ -68,13 +69,13 @@ export default function Energiaautonoma() {
                 <div className="flex flex-row flex-wrap absolute w-full h-full p-[20px] md:p-[50px]">
                     <div className="flex flex-col gap-[30px] md:gap-[50px] w-full md:w-[100%] text-right">
                         <div className="w-full flex justify-end">
-                            <div className="w-full md:w-[90%] py-[10px] bg-white/10 text-center border-1 border-white/10 rounded-sm">
+                            <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-full md:w-[90%] py-[10px] bg-white/10 text-center border-1 border-white/10 rounded-sm">
                                 <h1 className="text-[2rem] sm:text-[3rem] md:text-[70px] font-bold text-white">Energía Autónoma Solar Híbrida</h1>
-                            </div>
+                            </motion.div>
                         </div>
-                        <span className="text-[1.25rem] md:text-[35px] text-center sm:text-right font-bold text-white">Ilumina y energiza tu negocio 24/7, incluso sin red eléctrica.</span>
+                        <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-[1.25rem] md:text-[35px] text-center sm:text-right font-bold text-white">Ilumina y energiza tu negocio 24/7, incluso sin red eléctrica.</motion.span>
                         <div className="w-[100%] flex flex-row justify-end text-center">
-                            <span className="w-full md:w-[55%] text-[1rem] md:text-[20px] font-light text-white">Olvídate de los cortes de luz que paralizan tu producción. Nuestros sistemas solares híbridos combinan paneles solares, inversores y baterías para garantizar energía continua y económica.</span>
+                            <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-full md:w-[55%] text-[1rem] md:text-[20px] font-light text-white">Olvídate de los cortes de luz que paralizan tu producción. Nuestros sistemas solares híbridos combinan paneles solares, inversores y baterías para garantizar energía continua y económica.</motion.span>
                         </div>
                     </div>
                 </div>
@@ -82,15 +83,15 @@ export default function Energiaautonoma() {
 
             {/* Kits */}
             <section className="py-[80px] px-[20px] md:px-[80px] bg-[#F9F9F8]">
-                <div className="text-center mb-[50px] w-[100%] flex flex-col justify-center items-center">
+                <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-center mb-[50px] w-[100%] flex flex-col justify-center items-center">
                     <div className="text-center w-auto border-b-4 border-[#A73918]">
                         <h2 className="text-[#1E4F91] font-bold text-[1.5rem] md:text-[2.5rem] ">Nuestros Kits</h2>
                     </div>
-                </div>
+                </motion.div>
                 
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[25px]">
                     {kits.map((kit, i) => (
-                        <article key={i} className="bg-white rounded-2xl overflow-hidden shadow-lg border border-[#E2E8F0] flex flex-col">
+                        <motion.article key={i} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2 + i * 0.15, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="bg-white rounded-2xl overflow-hidden shadow-lg border border-[#E2E8F0] flex flex-col">
                             <div className="h-[180px] overflow-hidden">
                                 <img src={kit.imagen} alt={kit.alt} className="w-full h-full object-cover"/>
                             </div>
@@ -98,7 +99,7 @@ export default function Energiaautonoma() {
                                 <h3 className="text-[#1E4F91] font-bold text-[1.1rem] mb-[10px] text-center">{kit.titulo}</h3>
                                 <p className="text-[#444650] text-[0.85rem] leading-relaxed text-center">{kit.descripcion}</p>
                             </div>
-                        </article>
+                        </motion.article>
                     ))}
                 </div>
             </section>
@@ -120,32 +121,32 @@ export default function Energiaautonoma() {
                     glowColor="transparent"/>
                 </div>              
                 <div className="max-w-[1000px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-[60px] relative">
-                    <div>
+                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}>
                         <div className="w-auto">
                             <h3 className="text-[#00103E] w-[20%] border-b-4 border-[#A73918] font-bold text-[1.5rem] mb-[25px]">Incluye</h3>
                         </div>
                         <ul className="flex flex-col gap-[15px]">
                             {incluye.map((item, i) => (
-                                <li key={i} className="flex items-start gap-[12px]">
+                                <motion.li key={i} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2 + i * 0.12, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="flex items-start gap-[12px]">
                                     <Iconocheck className="h-[20px] w-[20px]" />
                                     <span className="text-[#1E4F91] text-[0.95rem]">{item}</span>
-                                </li>
+                                </motion.li>
                             ))}
                         </ul>
-                    </div>
-                    <div>
+                    </motion.div>
+                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.3, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}>
                         <div className="w-auto">
                             <h3 className="text-[#00103E] w-[20%] border-b-4 border-[#A73918] font-bold text-[1.5rem] mb-[25px]">Ventajas</h3>
                         </div>
                         <ul className="flex flex-col gap-[15px]">
                             {ventajas.map((item, i) => (
-                                <li key={i} className="flex items-start gap-[12px]">
+                                <motion.li key={i} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2 + i * 0.12, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="flex items-start gap-[12px]">
                                     <Iconocheck className="h-[20px] w-[20px]" />
                                     <span className="text-[#1E4F91] text-[0.95rem]">{item}</span>
-                                </li>
+                                </motion.li>
                             ))}
                         </ul>
-                    </div>
+                    </motion.div>
                 </div>
             </section>
 
@@ -154,12 +155,12 @@ export default function Energiaautonoma() {
                 <Bgcirclemove/>
                 <div className="relative z-10 max-w-[900px] mx-auto flex flex-col gap-[20px]">
                     <div className="flex flex-row gap-[20px]">
-                        <div className="w-[60%] h-[180px] md:h-[220px]  overflow-hidden bg-white/20 backdrop-blur-sm"></div>
-                        <div className="w-[40%] h-[180px] md:h-[220px]  overflow-hidden bg-white/20 backdrop-blur-sm"></div>
+                        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[60%] h-[180px] md:h-[220px]  overflow-hidden bg-white/20 backdrop-blur-sm"></motion.div>
+                        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.35, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[40%] h-[180px] md:h-[220px]  overflow-hidden bg-white/20 backdrop-blur-sm"></motion.div>
                     </div>
                     <div className="flex flex-row gap-[20px]">
-                        <div className="w-[40%] h-[180px] md:h-[220px]  overflow-hidden bg-white/20 backdrop-blur-sm"></div>
-                        <div className="w-[60%] h-[180px] md:h-[220px]  overflow-hidden bg-white/20 backdrop-blur-sm"></div>
+                        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.5, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[40%] h-[180px] md:h-[220px]  overflow-hidden bg-white/20 backdrop-blur-sm"></motion.div>
+                        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.65, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[60%] h-[180px] md:h-[220px]  overflow-hidden bg-white/20 backdrop-blur-sm"></motion.div>
                     </div>
                 </div>
             </section>
@@ -170,8 +171,8 @@ export default function Energiaautonoma() {
                     <Bgcta/>
                 </div>
                 <div className="absolute h-full w-full flex flex-col items-center justify-center gap-[10px]">
-                    <h4 className="text-white font-bold text-[40px]">{cta.titulo}</h4>
-                    <Link href="/soluciones/energia-autonoma" className="text-white text-[32px] font-bold py-[18px] bg-white/5  border-1 border-white rounded-lg py-[20px] px-[200px] backdrop-blur-sm shadow-[22px_22px_0_rgba(0,0,0,0.25)]">{cta.solicitar}</Link>
+                    <motion.h4 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-white font-bold text-[40px]">{cta.titulo}</motion.h4>
+                        <Link href="/soluciones/energia-autonoma" className="text-white text-[32px] font-bold py-[20px] bg-white/5 border-1 border-white rounded-lg px-[200px] backdrop-blur-sm shadow-[22px_22px_0_rgba(0,0,0,0.25)]">{cta.solicitar}</Link>
                 </div>
             </section>
         </main>

@@ -1,42 +1,42 @@
-
+import { motion } from "framer-motion"
 
 export default function Footer() {
     return(
         <footer className="bg-[#163E73] grid grid-cols-1 md:grid-cols-5 p-[23px] gap-5 ">
 
             <div className="flex items-center">
-                <img src="../logos/FooterLogoVenaltec.webp" alt="Logo Venaltec Footer" />
+                <motion.img initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} src="../logos/FooterLogoVenaltec.webp" alt="Logo Venaltec Footer" />
             </div>
 
             <div className="flex flex-row justify-center items-center text-center">
                 <ul className="flex flex-col gap-[7px]">
-                    <li><a className="text-[#98A3B2]"  href="">Inicio</a></li>
-                    <li><a className="text-[#98A3B2]"  href="">Soluciones</a></li>
-                    <li><a className="text-[#98A3B2]"  href="">Sectores</a></li>
-                    <li><a className="text-[#98A3B2]"  href="">Productos</a></li>
-                    <li><a className="text-[#98A3B2]"  href="">Recursos</a></li>
-                    <li><a className="text-[#98A3B2]"  href="">Nosotros</a></li>
-                    <li><a className="text-[#98A3B2]"  href="">Paquetes Integrados</a></li>
+                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]"  href="">Inicio</a></motion.li>
+                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]"  href="">Soluciones</a></motion.li>
+                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.8, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]"  href="">Sectores</a></motion.li>
+                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 1, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]"  href="">Productos</a></motion.li>
+                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 1.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]"  href="">Recursos</a></motion.li>
+                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 1.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]"  href="">Nosotros</a></motion.li>
+                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 1.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]"  href="">Paquetes Integrados</a></motion.li>
                 </ul>
             </div>
             <div className="flex flex-row text-center justify-center items-center">
                 <ul className="flex flex-col gap-[7px]">
-                    <li><a className="text-[#98A3B2]" href="">Telefono</a></li>
-                    <li><a className="text-[#98A3B2]" href="">Email</a></li>
-                    <li><a className="text-[#98A3B2]" href="">Direccion</a></li>
+                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]" href="">Telefono</a></motion.li>
+                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]" href="">Email</a></motion.li>
+                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.8, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]" href="">Direccion</a></motion.li>
                 </ul> 
             </div>
             <div className=" flex flex-row text-center justify-center items-center">
                 <ul className="flex flex-col gap-[7px]">
-                    <li><a className="text-[#98A3B2]" href="">Política de Privacidad</a></li>
-                    <li><a className="text-[#98A3B2]" href="">Terminos & Condiciones</a></li>
+                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]" href="">Política de Privacidad</a></motion.li>
+                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]" href="">Terminos & Condiciones</a></motion.li>
                 </ul>
             </div>
             <div className="flex flex-row text-center justify-center items-center">
-                <span className="text-[#98A3B2]">Redes Sociales</span>
+                <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-[#98A3B2]">Redes Sociales</motion.span>
             </div>
             <div className=" text-center border-t-1 border-[#E2E8F0]/20 md:col-span-5 md:text-left">
-                <span className="text-[#98A3B2] block pt-[10px]" >Copyright © 2026 Grupo Venaltec </span>
+                <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:-50}, visible: { opacity: 1, y: 0} }} className="text-[#98A3B2] block pt-[10px]" >Copyright © 2026 Grupo Venaltec </motion.span>
             </div>
         </footer>
     )

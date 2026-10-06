@@ -8,6 +8,7 @@ import servicios from "@/data/servicios";
 import IconoFlecha from "../../../public/iconos/IconoFlecha";
 import Image from "next/image";
 import Link from "next/link";
+import { motion } from "framer-motion"
 
 export default function Soluciones() {
     return (
@@ -30,8 +31,8 @@ export default function Soluciones() {
             </div>
             <div className="relative z-10 md:p-[50px]">
                 <div className="relative z-20 w-[100%] flex justify-center py-[10px]">
-                    <div className="border-b-4 border-[#A73918] w-auto text-center">
-                        <h2 className="text-[#1E4F91] font-bold text-[1.5rem] md:text-[3rem]">Soluciones integradas que trabajan juntas</h2>
+                    <div className="w-auto text-center">
+                        <motion.h2 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.1, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="border-b-4 border-[#A73918] text-[#1E4F91] font-bold text-[1.5rem] md:text-[3rem]">Soluciones integradas que trabajan juntas</motion.h2>
                     </div>
                 </div>
                 <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-20 place-items-center min-h-screen px-6 py-16">
@@ -43,7 +44,7 @@ export default function Soluciones() {
                       {/* Este div lo puse fuera del .map del componente Cardservicio ya que no me deja modoficar con exactitud este item dentro del grid para ponerlo al medio, ahora que lo hice de forma manual creando un div y dentro del article ya me dejo ponerlo al medio.. */}  
 
                     <div className="lg:col-span-2 flex justify-center">
-                        <article className="bg-white border-1 border-[#E2E8F0] rounded-[30px] px-[23px] py-[20px] flex flex-col gap-[30px] items-center relative w-full sm:w-[463px] sm:h-auto">
+                        <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="bg-white border-1 border-[#E2E8F0] rounded-[30px] px-[23px] py-[20px] flex flex-col gap-[30px] items-center relative w-full sm:w-[463px] sm:h-auto">
                             <h3 className=" text-[#1A1C1C] text-[1.5rem] sm:text-[2rem] text-center font-bold">Proyectos Especiales e Infraestructura TIC<span className="text-[1rem] pl-[2px] font-bold"></span></h3>
 
                             <div className="relative w-full h-[204px] overflow-hidden rounded-[30px]">
@@ -56,7 +57,7 @@ export default function Soluciones() {
                                     <IconoFlecha/>
                                 </Link>
                             </div>
-                        </article>
+                        </motion.article>
                     </div>
 
                 </div>
