@@ -1,31 +1,124 @@
-import Link from 'next/link'
-import {Asimovian} from 'next/font/google'
+'use client'
 
-const asimovian = Asimovian({
-    subsets: ['latin'],
-    weight:['400']
-})
+import Link from 'next/link'
+import { useEffect, useState } from 'react'
+import { Menu } from 'lucide-react'
+import { X } from 'lucide-react'
+import { useLenis } from 'lenis/react'
 
 export default function Navbar() {
+
+    //Funcionalidad para que cuando el usuario baje el header tambien y torne transparente con blur
+
+    const lenis = useLenis()
+    const [isScrolled, setIsScrolled] = useState(false)
+    const [isOpen, setIsOpen] = useState(false)
+
+    useEffect(() => {
+        const handleScroll = () => {
+            setIsScrolled(window.scrollY > 20)
+        }
+
+        handleScroll()
+        window.addEventListener('scroll', handleScroll)
+
+        return () => window.removeEventListener('scroll', handleScroll)
+    }, [])
+
+    useEffect(() => {
+        const root = document.documentElement
+        const body = document.body
+
+        if (isOpen) {
+            const previousRootOverflow = root.style.overflow
+            const previousBodyOverflow = body.style.overflow
+
+            root.style.overflow = 'hidden'
+            body.style.overflow = 'hidden'
+
+            if (lenis) {
+                lenis.stop()
+            }
+
+            return () => {
+                root.style.overflow = previousRootOverflow
+                body.style.overflow = previousBodyOverflow
+
+                if (lenis) {
+                    lenis.start()
+                }
+            }
+        }
+
+        if (lenis) {
+            lenis.start()
+        }
+
+        return undefined
+    }, [isOpen, lenis])
+
+    const toggleMenu = () => {
+        setIsOpen((prev) => !prev)
+    }
+
+    const headerClasses = isOpen
+        ? 'bg-[#163E73] shadow-2xl border-b border-white/10'
+        : isScrolled
+            ? 'border-b border-white/10 bg-[#163E73]/75 backdrop-blur-xl rounded-br-[40px] rounded-bl-[40px]'
+            : 'bg-[#163E73] shadow-2xl'
+
     return(
-        <header className="bg-[#163E73] flex justify-around items-center py-[23px]">
-            <div>
-                <img src="../logos/LogoVenaltec.webp" alt="Logo Venaltec"/>
-            </div>
-            <nav className="text-[#fff] hidden md:block">
-                <ul className="flex gap-[34px]">
-                    <li ><Link href="/" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Inicio</Link></li>
-                    <li ><Link href="/soluciones" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Soluciones</Link></li>
-                    <li ><Link href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Sectores</Link></li>
-                    <li ><Link href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Productos</Link></li>
-                    <li ><Link href="/blog" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Recursos</Link></li>
-                    <li ><Link href="/nosotros" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Nosotros</Link></li>
-                    <li ><Link href="#" className={`${asimovian.className} hover:border-b-3 hover:border-[#A73918]  text-2xl sm:text-base md:text-lg` }>Paquetes Integrados</Link></li>
-                </ul>   
-            </nav>
-            <div className="text-[#fff] flex gap-[18px] flex items-center">
-                <a href="#" className="font-bold text-sm w-[125px] sm:w-[140px] sm:py-[10px] text-center py-[15px] border-[none] rounded-2xl shadow-md bg-[#1E4F91]">Contactos</a>
-                <a href="#" className="font-bold text-sm w-[125px] sm:w-[140px] sm:py-[10px] text-center py-[15px] border-2 border-[#fff] rounded-2xl">Cotiza Ahora</a>
+        <header className={`sticky top-0 z-50 w-full transition-colors duration-300 ease-out overflow-hidden ${headerClasses}`}>
+            <div className="mx-auto flex max-w-[1500px] items-center justify-around py-[23px]">
+                <div className=' w-[50px] h-[50px] md:w-[70px] md:h-[70px]'>
+                    <img src="../logos/LogoVenaltec.webp" alt="Logo Venaltec"/>
+                </div>
+                <nav className="text-[#fff] hidden lg:block">
+                    <ul className="flex gap-[34px]">
+                        <li ><Link href="/" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px] text-2xl sm:text-base md:text-lg">Inicio</Link></li>
+                        <li ><Link href="/soluciones" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px] text-2xl sm:text-base md:text-lg">Soluciones</Link></li>
+                        <li ><Link href="#" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px] text-2xl sm:text-base md:text-lg">Sectores</Link></li>
+                        <li ><Link href="#" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px] text-2xl sm:text-base md:text-lg">Productos</Link></li>
+                        <li ><Link href="/blog" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px]   text-2xl sm:text-base md:text-lg">Recursos</Link></li>
+                        <li ><Link href="/nosotros" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px]  text-2xl sm:text-base md:text-lg">Nosotros</Link></li>
+                        <li ><Link href="#" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px]  text-2xl sm:text-base md:text-lg">Paquetes Integrados</Link></li>
+                    </ul>   
+                </nav>
+                <div className="text-[#fff] gap-[18px] flex items-center">
+                    <a href="#" className="font-bold text-sm w-[105px] sm:w-[140px] sm:py-[10px] text-center py-[15px] border-[none] rounded-2xl shadow-md bg-[#1E4F91]">Contactos</a>
+                    <a href="#" className="font-bold text-sm w-[105px] sm:w-[140px] sm:py-[10px] text-center py-[15px] border-2 border-[#fff] rounded-2xl">Cotiza Ahora</a>
+                </div>
+                <div className='relative z-50 lg:hidden'>
+                    <button onClick={toggleMenu} type="button" aria-label="Abrir menú" className="flex items-center justify-center relative z-50">
+                        <Menu className='text-white cursor-pointer'/>
+                    </button>
+
+                    <button
+                        type="button"
+                        aria-label="Cerrar menú"
+                        onClick={toggleMenu}
+                        className={`fixed inset-0 z-40 bg-black/30 transition-opacity duration-300 ease-out ${isOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'}`}
+                    />
+
+                    <div className={`fixed top-0 right-0 h-full w-64 bg-[#163E73] shadow-lg transform transition-transform duration-300 ease-out z-50 ${isOpen ? 'translate-x-0' : 'translate-x-full'} ${isOpen ? 'pointer-events-auto' : 'pointer-events-none'}`}>
+                        <div className='flex justify-end p-4'>
+                            <button onClick={toggleMenu} type="button" aria-label="Cerrar menú" className="relative z-50">
+                                <X className='text-white cursor-pointer'/>
+                            </button>
+                        </div>
+                        <nav className="px-5 text-white">
+                            <ul className="flex flex-col gap-4 items-center">
+                                <li ><Link href="/" className="text-2xl">Inicio</Link></li>
+                                <li ><Link href="/soluciones" className="text-2xl">Soluciones</Link></li>
+                                <li ><Link href="#" className="text-2xl">Sectores</Link></li>
+                                <li ><Link href="#" className=" text-2xl">Productos</Link></li>
+                                <li ><Link href="/blog" className="text-2xl">Recursos</Link></li>
+                                <li ><Link href="/nosotros" className="text-2xl">Nosotros</Link></li>
+                                <li ><Link href="#" className="text-2xl whitespace-nowrap">Paquetes Integrados</Link></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
             </div>
         </header>
     )
