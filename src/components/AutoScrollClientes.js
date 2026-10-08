@@ -18,11 +18,11 @@ export default function ClientesCarousel() {
         <div className="embla__container clientes-container h-full">
           {[...clientes, ...clientes, ...clientes].map((cliente, i) => (
             <div key={i} className="embla__slide clientes-slide flex items-center justify-center">
-              <article className='bg-white border border-[#E2E8F0] rounded-2xl p-[40px] flex flex-col gap-[13px] box-sombra'>
+              <article className='bg-white border border-[#E2E8F0] rounded-2xl p-[40px] flex justify-center flex-col gap-[13px] box-sombra max-w-[582px] h-[250px]'>
                 <div className='flex gap-[5px]'>
                     <Iconoestrella/> <Iconoestrella/> <Iconoestrella/> <Iconoestrella/>
                 </div>
-                <div className='w-full'>
+                <div className=''>
                   <p className='text-[#1A1C1C]'>"{cliente.texto}"</p>
                 </div>
                 <div className='flex items-center justify-between'>

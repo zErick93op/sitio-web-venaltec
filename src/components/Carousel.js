@@ -12,7 +12,7 @@ export default function EmblaCarousel() {
       <div className="embla__viewport h-screen" ref={emblaRef}>
         <div className="embla__container h-full ">
           <div className="embla__slide relative h-full w-full overflow-hidden z-0">
-            <div className="absolute inset-0 bg-[url(/carrusel-inicio/imagen1.webp)] bg-cover bg-center z-10" />
+            <div className="absolute inset-0 bg-[url(/carrusel-inicio/imagenCarrusel1.webp)] bg-cover bg-center z-10" />
             <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/40 to-transparent z-20" />
             <div className="absolute h-full w-full z-30 flex justify-start items-center p-[30px]">
               <div className='flex flex-col gap-[20px]'>
@@ -29,7 +29,7 @@ export default function EmblaCarousel() {
           </div>
 
           <div className="embla__slide relative h-full w-full overflow-hidden">
-            <div className="absolute inset-0 bg-[url(/carrusel-inicio/imagen2.webp)] bg-cover bg-center" />
+            <div className="absolute inset-0 bg-[url(/carrusel-inicio/ImagenCarrusel2.webp)] bg-cover bg-center" />
             <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/40 to-transparent" />
             <div className="absolute h-full w-full z-30 flex justify-start items-center p-[30px]">
               <div className='flex flex-col gap-[20px]'>
@@ -46,7 +46,7 @@ export default function EmblaCarousel() {
           </div>
 
           <div className="embla__slide relative h-full w-full overflow-hidden">
-            <div className="absolute inset-0 bg-[url(/carrusel-inicio/imagen3.webp)] bg-cover bg-center" />
+            <div className="absolute inset-0 bg-[url(/carrusel-inicio/ImagenCarrusel3.webp)] bg-cover bg-center" />
             <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/40 to-transparent" />
             <div className="absolute h-full w-full z-30 flex justify-start items-center p-[30px]">
               <div className='flex flex-col gap-[20px]'>

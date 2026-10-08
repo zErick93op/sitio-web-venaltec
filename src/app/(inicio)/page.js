@@ -45,7 +45,7 @@ export default function Page() {
               <motion.h2 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-[#1E4F91] font-bold text-[1.5rem] md:text-[3rem] border-b-4 border-[#A73918]">Nuestros Pilares</motion.h2>
             </div>
           </div>
-          <div className="relative z-10 flex flex-wrap justify-center gap-20 min-h-screen px-6 py-16">
+          <div className="relative z-10 flex flex-wrap justify-center gap-20 min-h-auto px-6 py-16">
             {servicios.slice(0, 4).map((servicio) => (
               <Cardservicio key={servicio.titulo} {...servicio} />
             ))}
