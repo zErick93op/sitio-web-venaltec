@@ -4,7 +4,7 @@ import Navbar from "../../../components/Navbar"
 import Footer from "../../../components/Footer";
 import HeroSolutions from "../../../components/HeroSolutions"
 import Bgcta from "../../../components/Bgcta"
-import Bgcirclemove from "../../../components/Bgcirclemove"
+import GradientWaves from "@/components/GradientWaves";
 import Link from "next/link";
 import Iconocheck from "../../../../public/iconos/Iconocheck";
 import DotField from "../../../components/DotField";
@@ -152,7 +152,30 @@ export default function Energiaautonoma() {
 
             {/* Fotos/Grid */}
             <section className="relative py-[80px] px-[20px] md:px-[80px] overflow-hidden">
-                <Bgcirclemove/>
+                <div className="absolute inset-0">
+                    <GradientWaves
+                        horizonColor="#163E73"
+                        waveColor="#264670"
+                        crestColor="#FFFFFF"
+                        speed={0.4}
+                        amplitude={2.5}
+                        waveScale={0.6}
+                        waveRatio={0.9}
+                        swell={35}
+                        turbulence={20}
+                        tilt={1.11}
+                        zoom={2.5}
+                        height={5.5}
+                        fogDepth={15}
+                        detail="medium"
+                        brightness={1}
+                        opacity={8}
+                        mouseInteraction
+                        parallaxStrength={0.5}
+                        grain
+                        grainIntensity={0.05}
+                    />
+                </div>
                 <div className="relative z-10 max-w-[900px] mx-auto flex flex-col gap-[20px]">
                     <div className="flex flex-row gap-[20px]">
                         <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[60%] h-[180px] md:h-[220px]  overflow-hidden bg-white/20 backdrop-blur-sm"></motion.div>

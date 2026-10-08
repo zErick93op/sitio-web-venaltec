@@ -17,6 +17,7 @@ import Bgcta from "../../components/Bgcta"
 import IconoFlecha from "../../../public/iconos/IconoFlecha"
 import { Flame } from "lucide-react"
 import { motion } from "framer-motion"
+import GradientWaves from "../../components/GradientWaves"
 
 
 export default function Page() {
@@ -55,7 +56,28 @@ export default function Page() {
 
       <section className="relative min-h-screen">
             <div className="absolute inset-0">
-              <Bgcirclemove/>
+              <GradientWaves
+              horizonColor="#163E73"
+              waveColor="#264670"
+              crestColor="#FFFFFF"
+              speed={0.4}
+              amplitude={2.5}
+              waveScale={0.6}
+              waveRatio={0.9}
+              swell={35}
+              turbulence={20}
+              tilt={1.11}
+              zoom={2.5}
+              height={5.5}
+              fogDepth={15}
+              detail="medium"
+              brightness={1}
+              opacity={8}
+              mouseInteraction
+              parallaxStrength={0.5}
+              grain
+              grainIntensity={0.05}
+            />
             </div>
             <div className="relative z-20 w-[100%] flex flex-col justify-center py-[10px]">
               <div className="flex justify-center py-[10px]">
@@ -206,7 +228,28 @@ export default function Page() {
 
       <section className="relative md:p-[50px]">
             <div className="absolute inset-0">
-              <Bgcirclemove/>
+              <GradientWaves
+              horizonColor="#163E73"
+              waveColor="#264670"
+              crestColor="#FFFFFF"
+              speed={0.4}
+              amplitude={2.5}
+              waveScale={0.6}
+              waveRatio={0.9}
+              swell={35}
+              turbulence={20}
+              tilt={1.11}
+              zoom={2.5}
+              height={5.5}
+              fogDepth={15}
+              detail="medium"
+              brightness={1}
+              opacity={8}
+              mouseInteraction
+              parallaxStrength={0.5}
+              grain
+              grainIntensity={0.05}
+            />
             </div>
             <div className="relative z-20 w-[100%] flex flex-col items-center gap-[50px]">
               <div className="flex justify-center py-[10px]">
