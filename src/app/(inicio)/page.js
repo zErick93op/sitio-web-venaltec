@@ -17,9 +17,47 @@ import IconoFlecha from "../../../public/iconos/IconoFlecha"
 import { Flame } from "lucide-react"
 import { motion } from "framer-motion"
 import GradientWaves from "../../components/GradientWaves"
+import { animate, useMotionValue, useTransform } from "framer-motion"
+import { useEffect } from "react"
+import { useState } from "react"
 
 
 export default function Page() {
+
+
+  const count = useMotionValue(0)
+  const segundoCount = useMotionValue(0)
+  const tercerCount = useMotionValue(0)
+  const cuantoCount = useMotionValue(0)
+  const [startCounters, setStartCounters] = useState(false)
+
+  const rounded = useTransform(count, latest => Math.round(latest))
+  const segundoRounded = useTransform(segundoCount, latest => Math.round(latest))
+  const tercerRounded = useTransform(tercerCount, latest => Math.round(latest))
+  const cuartoRounded = useTransform(cuantoCount, latest => Math.round(latest))
+
+
+  useEffect(() => {
+    if (!startCounters) return
+
+    count.set(0)
+    segundoCount.set(0)
+    tercerCount.set(0)
+    cuantoCount.set(0)
+
+    const controls = animate(count, 200, { duration: 5 })
+    const segundoControls = animate(segundoCount, 500, { duration: 5 })
+    const tercerControls = animate(tercerCount, 20, { duration: 5 })
+    const cuartoControls = animate(cuantoCount, 8, { duration: 5 })
+
+    return () => {
+      controls.stop()
+      segundoControls.stop()
+      tercerControls.stop()
+      cuartoControls.stop()
+    }
+  }, [startCounters, count, segundoCount, tercerCount, cuantoCount])
+
   return (
     <>
       <Navbar/>
@@ -225,7 +263,12 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="relative md:p-[50px]">
+      <motion.section
+        onViewportEnter={() => setStartCounters(true)}
+        onViewportLeave={() => setStartCounters(false)}
+        viewport={{ once: false, amount: 0.5 }}
+        className="relative md:p-[50px]"
+      >
             <div className="absolute inset-0">
               <GradientWaves
               horizonColor="#163E73"
@@ -261,7 +304,7 @@ export default function Page() {
                   <div className="flex flex-row gap-[10px] items-center">
                     <Iconoherramienta className="text-white"/>
                     <div className="flex flex-col items-center justify-center">
-                      <span className="text-white font-bold text-[2rem] text">+200</span>
+                      <span className="text-white font-bold text-[2rem] text">+<motion.span>{rounded}</motion.span></span>
                       <span className="text-white font-light text-[1.5rem] text-center">instalaciones Confianza que Respaldamos</span>
                     </div>
                   </div>
@@ -269,15 +312,15 @@ export default function Page() {
                   <div className="flex flex-row gap-[10px] items-center w-[800px] sm:justify-center">
                     <Iconoclientes className="text-white"/>
                     <div className="flex flex-col items-center justify-center">
-                      <span className="text-white font-light text-[1.5rem] text-center "> <span className="text-white font-bold text-[2rem]">500</span> Clientes atentidos</span>
-                      <span className="text-white font-light text-[1.5rem] text-center"> <span className="text-white font-bold text-[2rem]">+20</span> años de experiencia</span>
+                      <span className="text-white font-light text-[1.5rem] text-center "> <span className="text-white font-bold text-[2rem]"><motion.span>{segundoRounded}</motion.span></span> Clientes atentidos</span>
+                      <span className="text-white font-light text-[1.5rem] text-center"> <span className="text-white font-bold text-[2rem]">+<motion.span>{tercerRounded}</motion.span></span> años de experiencia</span>
                     </div>
                   </div>
 
                   <div className="flex flex-row gap-[10px] items-center">
                     <Iconolocation className="text-white"/>
                     <div className="flex items-center">
-                      <span className="text-white font-light text-[1.5rem] text-center">Soporte local en <span className="text-white font-bold text-[2rem]">8 regiones del Perú</span> </span>
+                      <span className="text-white font-light text-[1.5rem] text-center">Soporte local en <span className="text-white font-bold text-[2rem]"><motion.span>{cuartoRounded}</motion.span> regiones del Perú</span> </span>
                     </div>
                   </div>
 
@@ -286,7 +329,7 @@ export default function Page() {
                 <LogosCarousel />
               </div>
             </div>
-      </section>
+      </motion.section>
 
       <section className="relative md:p-[50px]">
         <div className="absolute inset-0 z-0">
