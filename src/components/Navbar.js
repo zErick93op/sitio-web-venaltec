@@ -13,6 +13,8 @@ export default function Navbar() {
     const lenis = useLenis()
     const [isScrolled, setIsScrolled] = useState(false)
     const [isOpen, setIsOpen] = useState(false)
+    const [isSubnav, setIsSubnav] = useState(false)
+    const [isSubnavmobile, setIsSubnavmobile] = useState(false)
 
     useEffect(() => {
         const handleScroll = () => {
@@ -61,14 +63,29 @@ export default function Navbar() {
         setIsOpen((prev) => !prev)
     }
 
+    const subtoggleMenu = () => {
+        setIsSubnav((prev) => !prev)
+    }
+    
+    const subnavmobileMenu = () => {
+        setIsSubnavmobile((prev) => !prev)
+    }
+
     const headerClasses = isOpen
         ? 'bg-[#163E73] shadow-2xl border-b border-white/10'
         : isScrolled
             ? 'border-b border-white/10 bg-[#163E73]/75 backdrop-blur-xl rounded-br-[40px] rounded-bl-[40px]'
             : 'bg-[#163E73] shadow-2xl'
 
+    const subNavbarclasses = isOpen
+        ? 'bg-[#163E73] shadow-2xl border-b border-white/10 rounded-br-2xl'
+        : isScrolled
+            ? 'border-b border-white/10 bg-[#163E73]/75 backdrop-blur-xl'
+            : 'bg-[#163E73] shadow-2xl'
+
+
     return(
-        <header className={`sticky top-0 z-50 w-full transition-colors duration-300 ease-out overflow-hidden ${headerClasses}`}>
+        <header className={`sticky top-0 z-50 w-full transition-colors duration-300 ease-out overflow-x-clip ${headerClasses}`}>
             <div className="mx-auto flex max-w-[1500px] items-center justify-around py-[23px]">
                 <div className=' w-[50px] h-[50px] md:w-[70px] md:h-[70px]'>
                     <img src="../logos/LogoVenaltec.webp" alt="Logo Venaltec"/>
@@ -79,7 +96,17 @@ export default function Navbar() {
                         <li ><Link href="/soluciones" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px] text-2xl sm:text-base md:text-lg">Soluciones</Link></li>
                         <li ><Link href="#" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px] text-2xl sm:text-base md:text-lg">Sectores</Link></li>
                         <li ><Link href="#" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px] text-2xl sm:text-base md:text-lg">Productos</Link></li>
-                        <li ><Link href="/blog" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px]   text-2xl sm:text-base md:text-lg">Recursos</Link></li>
+                        
+
+                        <li ><Link href="#" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px]   text-2xl sm:text-base md:text-lg"><button onClick={subtoggleMenu} type="button" aria-label="Abrir Sub-Menu" className="cursor-pointer">Recursos</button></Link></li>
+
+                        {isSubnav && (
+                          <ul className={`absolute left-145 top-29 p-5 rounded-br-2xl rounded-bl-2xl ${subNavbarclasses}`}>
+                                <li><Link href="/blog" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px] text-2xl sm:text-base md:text-lg">Blog</Link></li>
+                                <li><Link href="/ebooks" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px] text-2xl sm:text-base md:text-lg">Ebooks</Link></li>
+                          </ul>          
+                        )}                        
+
                         <li ><Link href="/nosotros" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px]  text-2xl sm:text-base md:text-lg">Nosotros</Link></li>
                         <li ><Link href="#" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px]  text-2xl sm:text-base md:text-lg">Paquetes Integrados</Link></li>
                     </ul>   
@@ -111,8 +138,17 @@ export default function Navbar() {
                                 <li ><Link href="/" className="text-2xl">Inicio</Link></li>
                                 <li ><Link href="/soluciones" className="text-2xl">Soluciones</Link></li>
                                 <li ><Link href="#" className="text-2xl">Sectores</Link></li>
-                                <li ><Link href="#" className=" text-2xl">Productos</Link></li>
-                                <li ><Link href="/blog" className="text-2xl">Recursos</Link></li>
+
+                                <li><Link href="#" className="text-2xl"><button onClick={subnavmobileMenu} type="button" aria-label="Abrir Sub-Menu" className="cursor-pointer">Recursos</button></Link></li>
+
+                                {isSubnavmobile &&(
+                                
+                                <ul className='flex flex-col'>
+                                    <li ><Link href="/blog" className="text-2xl">Blog</Link></li>
+                                    <li ><Link href="/ebooks" className="text-2xl">Ebooks</Link></li>
+                                </ul>
+                                
+                                )}
                                 <li ><Link href="/nosotros" className="text-2xl">Nosotros</Link></li>
                                 <li ><Link href="#" className="text-2xl whitespace-nowrap">Paquetes Integrados</Link></li>
                             </ul>
