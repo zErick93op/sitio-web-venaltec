@@ -117,7 +117,7 @@ export default function Page() {
                 <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="bg-white w-[100%] sm:w-[412px] sm:h-[520px]  rounded-2xl border-2 border-[#A73918] flex flex-col relative">
 
                     <div className="absolute top-0 right-0 bg-[#A73918] px-[15px] py-[4px] rounded-bl-4xl rounded-tr-lg z-1000 flex items-center gap-1">
-                      <Flame className="text-white"/> <span className="text-[12px] text-white font-bold">MÁS POPULAR</span>
+                      <Flame className="text-white animate-bounce"/> <span className="text-[12px] text-white font-bold">MÁS POPULAR</span>
                     </div>
 
 
