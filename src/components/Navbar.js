@@ -95,7 +95,7 @@ export default function Navbar() {
                         <li ><Link href="/" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px] text-2xl sm:text-base md:text-lg">Inicio</Link></li>
                         <li ><Link href="/soluciones" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px] text-2xl sm:text-base md:text-lg">Soluciones</Link></li>
                         <li ><Link href="#" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px] text-2xl sm:text-base md:text-lg">Sectores</Link></li>
-                        <li ><Link href="#" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px] text-2xl sm:text-base md:text-lg">Productos</Link></li>
+
                         
 
                         <li ><Link href="#" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px]   text-2xl sm:text-base md:text-lg"><button onClick={subtoggleMenu} type="button" aria-label="Abrir Sub-Menu" className="cursor-pointer">Recursos</button></Link></li>
