@@ -30,9 +30,9 @@ export default function Soluciones() {
                 glowColor="transparent" />
             </div>
             <div className="relative z-10 md:p-[50px]">
-                <div className="relative z-20 w-[100%] flex justify-center py-[10px]">
+                <div className="relative z-20 w-[100%] flex justify-center py-[10px] px-5">
                     <div className="w-auto text-center">
-                        <motion.h2 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.1, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="border-b-4 border-[#A73918] text-[#1E4F91] font-bold text-[1.5rem] md:text-[3rem]">Soluciones integradas que trabajan juntas</motion.h2>
+                        <motion.h2 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.1, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="border-b-4 border-[#A73918] text-[#1E4F91] font-bold text-[1.5rem] md:text-[3rem]  w-fit">Soluciones integradas que trabajan juntas</motion.h2>
                     </div>
                 </div>
                 <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-20 place-items-center min-h-screen px-6 py-16">
@@ -52,7 +52,7 @@ export default function Soluciones() {
                             </div>
                                 <p className="text-[#444650] text-center">Diseñamos e implementamos proyectos tecnológicos a medida: desde infraestructura de red y servidores hasta soluciones en la nube y sistemas especiales.</p>
                             <div className="absolute -bottom-10 left50 ">
-                                <Link className="inline-flex items-center gap-2 bg-[#1E4F91] px-[17px] md:px-[32px] py-[17px] text-white rounded-[10px]" href="/soluciones/proyectos-especiales-e-infraestructura-tic">
+                                <Link className="inline-flex items-center gap-2 bg-[#1E4F91] px-[17px] md:px-[32px] py-[17px] text-white rounded-[10px] w-90" href="/soluciones/proyectos-especiales-e-infraestructura-tic">
                                     <span>Proyectos Especiales e Infraestructura TIC</span>
                                     <IconoFlecha/>
                                 </Link>

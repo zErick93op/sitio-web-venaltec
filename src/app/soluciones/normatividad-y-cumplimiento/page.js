@@ -74,7 +74,7 @@ export default function Normativacumplimiento() {
                             <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-[1.25rem] w-[65%] md:text-[35px] text-center sm:text-center font-bold text-white">Te ayudamos a cumplir con todas las obligaciones legales de forma sencilla y sin contratar personal extra.</motion.span>
                         </div>
                         <div className="w-[100%] flex flex-row justify-end text-center">
-                            <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-full md:w-[40%] text-[1rem] md:text-[20px] font-light text-white p-[10px] bg-white/10 backdrop-blur-sm">Ley N° 29733 de Protección de Datos Personales.</motion.span>
+                            <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-full md:w-[40%] text-[1rem] md:text-[20px] font-light text-white p-[10px] bg-white/10 backdrop-blur-sm rounded-2xl">Ley N° 29733 de Protección de Datos Personales.</motion.span>
                         </div>
                     </div>
                 </div>
@@ -95,8 +95,8 @@ export default function Normativacumplimiento() {
                     <Bgcta/>
                 </div>
                 <div className="absolute h-full w-full flex flex-col items-center justify-center gap-[10px]">
-                    <motion.h4 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-white font-bold text-[40px]">{cta.titulo}</motion.h4>
-                    <Link href="/soluciones/conectividad-satelital" className="text-white text-[32px] font-bold py-[20px] bg-white/5 border-1 border-white rounded-lg px-[200px] backdrop-blur-sm shadow-[22px_22px_0_rgba(0,0,0,0.25)]">{cta.solicitar}</Link>
+                    <motion.h4 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-white font-bold text-[40px] text-center">{cta.titulo}</motion.h4>
+                    <Link href="/soluciones/conectividad-satelital" className="text-white text-[32px] font-bold py-[20px] bg-white/5 border-1 border-white rounded-lg backdrop-blur-sm shadow-[22px_22px_0_rgba(0,0,0,0.25)] w-[90%] md:w-[70%] text-center">{cta.solicitar}</Link>
                 </div>
             </section>
         </main>

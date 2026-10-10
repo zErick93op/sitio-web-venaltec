@@ -121,9 +121,10 @@ export default function Energiaautonoma() {
                     glowColor="transparent"/>
                 </div>              
                 <div className="max-w-[1000px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-[60px] relative">
+                    
                     <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}>
-                        <div className="w-auto">
-                            <h3 className="text-[#00103E] w-[20%] border-b-4 border-[#A73918] font-bold text-[1.5rem] mb-[25px]">Incluye</h3>
+                        <div className="w-full flex flex-col items-center">
+                            <h3 className="text-[#00103E] md:w-[20%] border-b-4 border-[#A73918] font-bold text-[1.5rem] mb-[25px]">Incluye</h3>
                         </div>
                         <ul className="flex flex-col gap-[15px]">
                             {incluye.map((item, i) => (
@@ -134,9 +135,10 @@ export default function Energiaautonoma() {
                             ))}
                         </ul>
                     </motion.div>
+
                     <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.3, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}>
-                        <div className="w-auto">
-                            <h3 className="text-[#00103E] w-[20%] border-b-4 border-[#A73918] font-bold text-[1.5rem] mb-[25px]">Ventajas</h3>
+                        <div className="w-full flex flex-col items-center">
+                            <h3 className="text-[#00103E] md:w-[20%] border-b-4 border-[#A73918] font-bold text-[1.5rem] mb-[25px]">Ventajas</h3>
                         </div>
                         <ul className="flex flex-col gap-[15px]">
                             {ventajas.map((item, i) => (
@@ -194,8 +196,8 @@ export default function Energiaautonoma() {
                     <Bgcta/>
                 </div>
                 <div className="absolute h-full w-full flex flex-col items-center justify-center gap-[10px]">
-                    <motion.h4 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-white font-bold text-[40px]">{cta.titulo}</motion.h4>
-                        <Link href="/soluciones/energia-autonoma" className="text-white text-[32px] font-bold py-[20px] bg-white/5 border-1 border-white rounded-lg px-[200px] backdrop-blur-sm shadow-[22px_22px_0_rgba(0,0,0,0.25)]">{cta.solicitar}</Link>
+                    <motion.h4 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-white font-bold text-[40px] text-center">{cta.titulo}</motion.h4>
+                        <Link href="/soluciones/energia-autonoma" className="text-white text-[32px] text-center font-bold py-[20px] bg-white/5 border-1 border-white rounded-lg    backdrop-blur-sm shadow-[22px_22px_0_rgba(0,0,0,0.25)] w-[90%] md:w-[70%]">{cta.solicitar}</Link>
                 </div>
             </section>
         </main>
