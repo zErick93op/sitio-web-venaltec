@@ -51,8 +51,8 @@ export default function Soluciones() {
                                 <Image className="rounded-[30px] object-cover object-position-bottom" src="/servicios/P_ESP.webp" alt="Proyectos Especiales e Infraestructura TIC" fill sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"/>
                             </div>
                                 <p className="text-[#444650] text-center">Diseñamos e implementamos proyectos tecnológicos a medida: desde infraestructura de red y servidores hasta soluciones en la nube y sistemas especiales.</p>
-                            <div className="absolute -bottom-10 left50 ">
-                                <Link className="inline-flex items-center gap-2 bg-[#1E4F91] px-[17px] md:px-[32px] py-[17px] text-white rounded-[10px] w-90" href="/soluciones/proyectos-especiales-e-infraestructura-tic">
+                            <div className="absolute -bottom-10 left50 flex justify-center ">
+                                <Link className="inline-flex items-center gap-2 bg-[#1E4F91] px-[17px] md:px-[32px] py-[17px] text-white rounded-[10px] w-[100%] text-center" href="/soluciones/proyectos-especiales-e-infraestructura-tic">
                                     <span>Proyectos Especiales e Infraestructura TIC</span>
                                     <IconoFlecha/>
                                 </Link>

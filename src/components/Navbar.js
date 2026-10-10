@@ -134,23 +134,23 @@ export default function Navbar() {
                             </button>
                         </div>
                         <nav className="px-5 text-white">
-                            <ul className="flex flex-col gap-4 items-center">
-                                <li ><Link href="/" className="text-2xl">Inicio</Link></li>
-                                <li ><Link href="/soluciones" className="text-2xl">Soluciones</Link></li>
-                                <li ><Link href="#" className="text-2xl">Sectores</Link></li>
+                            <ul className="flex flex-col gap-8 items-center">
+                                <li><Link href="/" className="text-2xl hover:bg-white/10 active:bg-white/10 rounded-lg px-5 py-2">Inicio</Link></li>
+                                <li ><Link href="/soluciones" className="text-2xl hover:bg-white/10 active:bg-white/10 rounded-lg px-5 py-2">Soluciones</Link></li>
+                                <li ><Link href="#" className="text-2xl hover:bg-white/10 rounded-lg active:bg-white/10 px-5 py-2">Sectores</Link></li>
 
-                                <li><Link href="#" className="text-2xl"><button onClick={subnavmobileMenu} type="button" aria-label="Abrir Sub-Menu" className="cursor-pointer">Recursos</button></Link></li>
+                                <li><Link href="#" className="text-2xl hover:bg-white/10 rounded-lg active:bg-white/10 px-5 py-2"><button onClick={subnavmobileMenu} type="button" aria-label="Abrir Sub-Menu" className="cursor-pointer">Recursos</button></Link></li>
 
                                 {isSubnavmobile &&(
                                 
-                                <ul className='flex flex-col'>
-                                    <li ><Link href="/blog" className="text-2xl">Blog</Link></li>
-                                    <li ><Link href="/ebooks" className="text-2xl">Ebooks</Link></li>
+                                <ul className='flex flex-col gap-5'>
+                                    <li ><Link href="/blog" className="text-2xl hover:bg-white/10 active:bg-white/10 rounded-lg px-5 py-2">Blog</Link></li>
+                                    <li ><Link href="/ebooks" className="text-2xl hover:bg-white/10 active:bg-white/10 rounded-lg px-5 py-2">Ebooks</Link></li>
                                 </ul>
                                 
                                 )}
-                                <li ><Link href="/nosotros" className="text-2xl">Nosotros</Link></li>
-                                <li ><Link href="#" className="text-2xl whitespace-nowrap">Paquetes Integrados</Link></li>
+                                <li ><Link href="/nosotros" className="text-2xl hover:bg-white/10 active:bg-white/10 rounded-lg px-5 py-2">Nosotros</Link></li>
+                                <li ><Link href="#" className="text-2xl whitespace-nowrap hover:bg-white/10 active:bg-white/10 rounded-lg px-3 py-2">Paquetes Integrados</Link></li>
                             </ul>
                         </nav>
                     </div>
