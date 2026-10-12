@@ -2,10 +2,11 @@ import { motion } from "framer-motion"
 
 export default function Footer() {
     return(
-        <footer className="bg-[#163E73] grid grid-cols-1 md:grid-cols-5 p-[23px] gap-5 ">
+        <footer className="bg-[#163E73] grid grid-cols-1 md:grid-cols-5 p-[23px] gap-5" id="contactos">
 
             <div className="flex items-center">
-                <motion.img initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} src="../logos/FooterLogoVenaltec.webp" alt="Logo Venaltec Footer" />
+                <motion.img initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ 
+                    delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} src="../logos/FooterLogoVenaltec.webp" alt="Logo Venaltec Footer" />
             </div>
 
             <div className="flex flex-row justify-center items-center text-center">
@@ -21,9 +22,9 @@ export default function Footer() {
             </div>
             <div className="flex flex-row text-center justify-center items-center">
                 <ul className="flex flex-col gap-[7px]">
-                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]" href="">Telefono</a></motion.li>
-                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]" href="">Email</a></motion.li>
-                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.8, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]" href="">Direccion</a></motion.li>
+                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="font-medium text-[#98A3B2]">Contactos</motion.li>
+                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]" href="https://api.whatsapp.com/send/?phone=%2B51961162966&text&type=phone_number&app_absent=0" target="_blank">+51 961 162 966</a></motion.li>
+                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]" href="mailto:ventas@venaltec.pe">ventas@venaltec.pe</a></motion.li>
                 </ul> 
             </div>
             <div className=" flex flex-row text-center justify-center items-center">

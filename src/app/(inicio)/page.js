@@ -358,7 +358,7 @@ export default function Page() {
         </div>
       </section>
 
-     <section className="relative min-h-screen">
+     <section className="relative min-h-screen" id="cotizacion">
         <div className="absolute inset-0 z-0">
           <Bgcta/>
         </div>

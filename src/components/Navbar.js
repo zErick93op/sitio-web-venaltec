@@ -112,8 +112,8 @@ export default function Navbar() {
                     </ul>   
                 </nav>
                 <div className="text-[#fff] gap-[18px] flex items-center">
-                    <a href="#" className="font-bold text-sm w-[105px] sm:w-[140px] sm:py-[10px] text-center py-[15px] border-[none] rounded-2xl shadow-md bg-[#1E4F91]">Contactos</a>
-                    <a href="#" className="font-bold text-sm w-[105px] sm:w-[140px] sm:py-[10px] text-center py-[15px] border-2 border-[#fff] rounded-2xl">Cotiza Ahora</a>
+                    <a href="#contactos" className="font-bold text-sm w-[105px] sm:w-[140px] sm:py-[10px] text-center py-[15px] border-[none] rounded-2xl shadow-md bg-[#1E4F91]">Contactos</a>
+                    <a  href="#cotizacion" className="font-bold text-sm w-[105px] sm:w-[140px] sm:py-[10px] text-center py-[15px] border-2 border-[#fff] rounded-2xl">Cotiza Ahora</a>
                 </div>
                 <div className='relative z-50 lg:hidden'>
                     <button onClick={toggleMenu} type="button" aria-label="Abrir menú" className="flex items-center justify-center relative z-50">
