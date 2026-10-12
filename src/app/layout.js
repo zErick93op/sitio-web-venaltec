@@ -8,6 +8,7 @@ export default function rootLayout({ children }) {
 
   return (
     <html lang="es">
+    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
       <ReactLenis root options={{anchors: true}}>
         <body>
