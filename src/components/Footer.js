@@ -1,5 +1,8 @@
 import { motion } from "framer-motion"
 import Link from "next/link"
+import { ArrowDownIcon } from 'lucide-react'
+
+
 
 export default function Footer() {
     return(
@@ -15,7 +18,7 @@ export default function Footer() {
                     <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><Link href="/" className="text-[#98A3B2]">Inicio</Link></motion.li>
                     <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><Link href="/soluciones" className="text-[#98A3B2]">Soluciones</Link></motion.li>
                     <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.8, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]"  href="">Sectores</a></motion.li>
-                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 1.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]"  href="">Recursos</a></motion.li>
+                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 1.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]" href="">Recursos</a><ArrowDownIcon className="text-[#98A3B2] inline w-[15px] h-[15px] ml-[5px]"/></motion.li>
                     <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 1.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><Link href="/nosotros" className="text-[#98A3B2]">Nosotros</Link></motion.li>
                     <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 1.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]"  href="">Paquetes Integrados</a></motion.li>
                 </ul>

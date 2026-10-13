@@ -5,6 +5,7 @@ import { useEffect, useState } from 'react'
 import { Menu } from 'lucide-react'
 import { X } from 'lucide-react'
 import { useLenis } from 'lenis/react'
+import { ArrowDownIcon } from 'lucide-react'
 
 export default function Navbar() {
 
@@ -98,7 +99,7 @@ export default function Navbar() {
 
                         
 
-                        <li ><Link href="#" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px]   text-2xl sm:text-base md:text-lg"><button onClick={subtoggleMenu} type="button" aria-label="Abrir Sub-Menu" className="cursor-pointer">Recursos</button></Link></li>
+                        <li className='inline-flex items-center gap-[5px]' ><Link href="#" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px]   text-2xl sm:text-base md:text-lg"><button onClick={subtoggleMenu} type="button" aria-label="Abrir Sub-Menu" className="cursor-pointer">Recursos</button></Link> <ArrowDownIcon className="text-white w-[15px] h-[15px] inline"/></li>
 
                         {isSubnav && (
                           <ul className={`absolute left-145 top-29 p-5 rounded-br-2xl rounded-bl-2xl ${subNavbarclasses}`}>
@@ -139,7 +140,7 @@ export default function Navbar() {
                                 <li ><Link href="/soluciones" className="text-2xl hover:bg-white/10 active:bg-white/10 rounded-lg px-5 py-2">Soluciones</Link></li>
                                 <li ><Link href="#" className="text-2xl hover:bg-white/10 rounded-lg active:bg-white/10 px-5 py-2">Sectores</Link></li>
 
-                                <li><Link href="#" className="text-2xl hover:bg-white/10 rounded-lg active:bg-white/10 px-5 py-2"><button onClick={subnavmobileMenu} type="button" aria-label="Abrir Sub-Menu" className="cursor-pointer">Recursos</button></Link></li>
+                                <li><Link href="#" className="text-2xl hover:bg-white/10 rounded-lg active:bg-white/10 px-5 py-2"><button onClick={subnavmobileMenu} type="button" aria-label="Abrir Sub-Menu" className="cursor-pointer">Recursos</button> <ArrowDownIcon className="text-white w-[20px] h-[20px] inline"/></Link></li>
 
                                 {isSubnavmobile &&(
                                 
