@@ -36,8 +36,15 @@ export default function Footer() {
                     <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]" href="">Terminos & Condiciones</a></motion.li>
                 </ul>
             </div>
-            <div className="flex flex-row text-center justify-center items-center">
-                <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-[#98A3B2]">Redes Sociales</motion.span>
+            <div className="flex flex-row text-center justify-center items-center gap-[15px]">
+                <motion.a href="https://www.instagram.com/grupovenaltec/" target="_blank" initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-[#98A3B2]"><img src="/socials/instagram.webp" alt="" height="45px" width="45px"/></motion.a>
+
+                <motion.a href="https://www.facebook.com/GVenaltec" target="_blank"><img src="/socials/facebook.webp" alt="Icono Facebook" width="45px" height="45px"/></motion.a>
+
+                <motion.a href="https://x.com/GrupoVenaltec" target="_blank"><img src="/socials/x.webp" alt="Icono de X" width="45px" height="45px"/></motion.a>
+
+                <motion.a href="https://www.linkedin.com/company/grupovenaltec/" target="_blank"><img src="/socials/linkedin.webp" alt=" Icono de Linkeding" width="45px" height="45px"/></motion.a>
+
             </div>
             <div className=" text-center border-t-1 border-[#E2E8F0]/20 md:col-span-5 md:text-left">
                 <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:-50}, visible: { opacity: 1, y: 0} }} className="text-[#98A3B2] block pt-[10px]" >Copyright © 2026 Grupo Venaltec </motion.span>
