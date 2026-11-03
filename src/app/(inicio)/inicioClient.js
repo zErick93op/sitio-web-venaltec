@@ -14,12 +14,12 @@ import Iconoherramienta from "../../../public/iconos/Iconoherramienta"
 import ClientesCarousel from "../../components/AutoScrollClientes"
 import Bgcta from "../../components/Bgcta"
 import IconoFlecha from "../../../public/iconos/IconoFlecha"
-import { Flame } from "lucide-react"
 import { motion } from "framer-motion"
 import GradientWaves from "../../components/GradientWaves"
 import { animate, useMotionValue, useTransform } from "framer-motion"
 import { useEffect } from "react"
 import { useState } from "react"
+import { CircleAlert } from "lucide-react"
 
 
 export default function InicioCliente() {
@@ -126,7 +126,7 @@ export default function InicioCliente() {
 
               <div className="relative z-10 grid grid-cols-1 lg:grid-cols-3 min-h-screen p-[50px] gap-[70px] place-items-center">
 
-                <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="bg-white w-[100%] sm:w-[412px] rounded-2xl border-2 border-[#1E4F91] flex flex-col">
+                <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="bg-white w-[100%] sm:w-[412px] rounded-2xl border-2 border-[#1E4F91] flex flex-col min-h-[896px]">
 
                     <div className="p-[30px] flex flex-col border-b-2 border-[#F1F5F9] rounded-bl-2xl rounded-br-2xl relative overflow-hidden">
                       <div
@@ -135,28 +135,36 @@ export default function InicioCliente() {
                       <div className="absolute inset-0 bg-gradient-to-r from-[#163E73] via-[#264670]/89 to-[#6666]/0 rounded-[12px]"/>
 
                       <h3 className="relative z-10 text-white text-2xl font-bold">Venaltec</h3>
-                      <span className="relative z-10 text-white font-light text-2xl">Rural <span className="text-[#79BEFF] font-bold text-2xl">Avanzado</span></span>
+                      <span className="relative z-10 text-[#79BEFF] font-bold text-2xl">Conecta</span>
                       <span className="relative z-10 block w-[15%] border-[1.5px] border-[#79BEFF] mt-2"></span>
                     </div>
+                  <div className="flex flex-1 flex-col justify-between">
+                    <div>
+                      <div className="p-[20px]">
+                        <div className="flex flex-col gap-[9px]">
+                          <span className="font-black text-[#444650]/90">IDEAL PARA</span>
+                          <span className="text-[#163E73] font-semibold text-2xl">Para empresas que necesitan mejorar su conectividad.</span>
+                          <span className="px-[10px] py-[5px] inline-flex bg-[#C1C6D5]/50 font-light rounded-[9px] text-[#163E73] gap-[10px] w-fit"> <CircleAlert/> Puede incluir, según la evaluación</span>
+                        </div>
+                      </div>
 
-                    <div className="p-[20px]">
-                      <ul className="flex flex-col gap-[15px]">
-                        <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-2xl font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Beneficio 1</li>
-                        <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-2xl font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Beneficio 2</li>
-                        <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-2xl font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Beneficio 3</li>
-                        <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-2xl font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Beneficio 4</li>
-                      </ul>
+                      <div className="p-[20px]">
+                        <ul className="flex flex-col gap-[15px]">
+                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Evaluación de conectividad.</li>
+                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Implementación de internet satelital mediante proveedores disponibles.</li>
+                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Protección básica de la red.</li>
+                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Opción de soporte y mantenimiento.</li>
+                        </ul>
+                      </div>
                     </div>
-                    <div className=" w-[100%]  text-center flex flex-col p-[30px]">
+                    <div className="w-[100%] text-center flex flex-col p-[30px] mt-auto">
                       <a className=" flex items-center justify-center gap-[10px] bg-[#163E73] py-[12px] w-[100%] font-bold text-white rounded-2xl" href="#">Solicita tu cotización <IconoFlecha/></a>
                     </div>
+                  </div>
                 </motion.article>
 
-                <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="bg-white w-[100%] sm:w-[412px] sm:h-[520px]  rounded-2xl border-2 border-[#A73918] flex flex-col relative">
+                <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="bg-white w-[100%] sm:w-[412px] sm:min-h-[896px]  rounded-2xl border-2 border-[#A73918] flex flex-col relative">
 
-                    <div className="absolute top-0 right-0 bg-[#A73918] px-[15px] py-[4px] rounded-bl-4xl rounded-tr-lg z-1000 flex items-center gap-1">
-                      <Flame className="text-white animate-bounce"/> <span className="text-[12px] text-white font-bold">MÁS POPULAR</span>
-                    </div>
 
 
                     <div className="p-[32px] bg-[#A73918]/10 border-b-2 border-[#F1F5F9] rounded-2xl relative ">
@@ -167,24 +175,33 @@ export default function InicioCliente() {
 
 
                       <h3 className="text-white text-2xl font-bold z-10 relative">Venaltec</h3>
-                      <span className="text-2xl text-white z-10 relative">Rural <span className="text-2xl text-[#A73918] font-bold">Protegido</span></span>
+                      <span className="text-2xl text-[#A73918] font-bold z-10 relative">Protege</span>
                       <span className="relative z-10 block w-[15%] border-[1.5px] border-[#A73918] mt-2"></span>
                     </div>
-
-                    <div className="p-[20px]">
-                      <ul className="flex flex-col gap-[15px]">
-                        <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-medium text-2xl"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Beneficio 1</li>
-                        <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-medium text-2xl"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Beneficio 2</li>
-                        <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-medium text-2xl"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Beneficio 3</li>
-                        <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-medium text-2xl"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Beneficio 4</li>
-                      </ul>
-                    </div>
-                    <div className=" w-[100%] h-[100px] text-center flex flex-col p-[30px]">
-                      <a className=" flex items-center justify-center gap-[10px] py-[12px] w-[100%] rounded-2xl bg-[#A73918] text-white font-bold " href="#">Solicita tu contización <IconoFlecha/></a>
+                    <div className="flex flex-1 flex-col justify-between">
+                      <div className="p-[20px]">
+                        <div className="flex flex-col gap-[9px]">
+                          <span className="font-black text-[#444650]/90">IDEAL PARA</span>
+                          <span className="text-[#163E73] font-semibold text-2xl">Para empresas que necesitan cuidar sus equipos y su información.</span>
+                          <span className="px-[10px] py-[5px] inline-flex bg-[#C1C6D5]/50 font-light rounded-[9px] text-[#163E73] gap-[10px] w-fit"> <CircleAlert className="text-[#A73918]"/> Puede incluir</span>
+                        </div>
+                      </div>
+                      <div className="p-[20px]">
+                        <ul className="flex flex-col gap-[15px]">
+                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-[400] text-[18px]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Evaluación inicial de riesgos tecnológicos.</li>
+                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-[400] text-[18px]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Protección de equipos y cuentas, según el alcance contratado.</li>
+                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-[400] text-[18px]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Recomendaciones de seguridad.</li>
+                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-[400] text-[18px]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Respaldo de información, cuando esté incluido.</li>
+                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-[400] text-[18px]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Seguimiento y soporte mediante un servicio contratado.</li>
+                        </ul>
+                      </div>
+                      <div className="w-[100%] h-[100px] text-center flex flex-col p-[30px] mt-auto">
+                        <a className=" flex items-center justify-center gap-[10px] py-[12px] w-[100%] rounded-2xl bg-[#A73918] text-white font-bold " href="#">Solicita tu contización <IconoFlecha/></a>
+                      </div>
                     </div>
                 </motion.article>
 
-                <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="bg-white w-[100%] sm:w-[412px] rounded-2xl border-2 border-[#1E4F91] flex flex-col">
+                <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="bg-white w-[100%] sm:w-[412px] rounded-2xl border-2 border-[#1E4F91] flex flex-col min-h-[896px]">
 
                     <div className="p-[30px] flex flex-col border-b-2 border-[#F1F5F9] rounded-bl-2xl rounded-br-2xl relative overflow-hidden">
                       <div
@@ -192,21 +209,31 @@ export default function InicioCliente() {
                       />
                       <div className="absolute inset-0 bg-gradient-to-r from-[#163E73] via-[#264670]/89 to-[#6666]/0 rounded-[12px]"/>
 
-                      <h3 className="relative z-10 text-white text-2xl font-bold">Venaltec</h3>
-                      <span className="relative z-10 text-white font-light text-2xl">Rural <span className="text-[#79BEFF] font-bold text-2xl">Basico</span></span>
+                      <h3 className="relative z-10 text-[#79BEFF] text-2xl font-bold">Continuidad</h3>
+                      <span className="relative z-10 text-[#79BEFF] font-light text-2xl">360</span>
                       <span className="relative z-10 block w-[15%] border-[1.5px] border-[#79BEFF] mt-2"></span>
                     </div>
-
-                    <div className="p-[20px]">
-                      <ul className="flex flex-col gap-[15px]">
-                        <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-2xl font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Beneficio 1</li>
-                        <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-2xl font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Beneficio 2</li>
-                        <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-2xl font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Beneficio 3</li>
-                        <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-2xl font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Beneficio 4</li>
-                      </ul>
-                    </div>
-                    <div className=" w-[100%]  text-center flex flex-col p-[30px]">
-                      <a className="flex items-center justify-center gap-[10px] bg-[#163E73] py-[12px] w-[100%] font-bold text-white rounded-2xl" href="#">Solicita tu cotización <IconoFlecha/></a>
+                    <div className="flex flex-1 flex-col justify-between">
+                      <div className="p-[20px]">
+                        <div className="flex flex-col gap-[9px]">
+                          <span className="font-black text-[#444650]/90">IDEAL PARA</span>
+                          <span className="text-[#163E73] font-semibold text-2xl">Para empresas que necesitan integrar conectividad, protección y respaldo.</span>
+                          <span className="px-[10px] py-[5px] inline-flex bg-[#C1C6D5]/50 font-light rounded-[9px] text-[#163E73] gap-[10px] w-fit"> <CircleAlert/> Puede combinar</span>
+                        </div>
+                      </div>
+                      <div className="p-[20px]">
+                        <ul className="flex flex-col gap-[15px]">
+                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Conectividad empresarial.</li>
+                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Ciberseguridad gestionada.</li>
+                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Respaldo de información.</li>
+                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Evaluación de continuidad operativa.</li>
+                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Mantenimiento y soporte.</li>
+                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Energía autónoma para equipos seleccionados, cuando sea necesaria y técnicamente viable.</li>
+                        </ul>
+                      </div>
+                      <div className="w-[100%] text-center flex flex-col p-[30px] mt-auto">
+                        <a className="flex items-center justify-center gap-[10px] bg-[#163E73] py-[12px] w-[100%] font-bold text-white rounded-2xl" href="#">Solicita tu cotización <IconoFlecha/></a>
+                      </div>
                     </div>
                 </motion.article>
               </div>
