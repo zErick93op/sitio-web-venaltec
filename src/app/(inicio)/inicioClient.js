@@ -20,6 +20,8 @@ import { animate, useMotionValue, useTransform } from "framer-motion"
 import { useEffect } from "react"
 import { useState } from "react"
 import { CircleAlert } from "lucide-react"
+import Link from "next/link"
+import { ArrowRight } from "lucide-react"
 
 
 export default function InicioCliente() {
@@ -240,54 +242,12 @@ export default function InicioCliente() {
             </div>
       </section>
 
-      <section className="relative min-h-screen">
-        <div className="absolute inset-0 z-0">
-          <DotField dotRadius={1.5}
-            dotSpacing={24}
-            bulgeStrength={67}
-            glowRadius={160}
-            sparkle={false}
-            waveAmplitude={0}
-            cursorRadius={500}
-            cursorForce={0.1}
-            bulgeOnly
-            gradientFrom="#111827"
-            gradientTo="#4b5563"
-            glowColor="transparent" />
-        </div>
-        <div className="md:p-[50px]">
-          <div className="relative z-20 w-[100%] flex justify-center py-[10px]">
-            <div className="w-auto text-center">
-              <motion.h2 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-[#1E4F91] font-bold text-[1.5rem] md:text-[3rem] border-b-4 border-[#A73918]">Sectores que Atendemos</motion.h2>
-            </div>
-          </div>
-          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-10 place-items-center min-h-screen px-6 py-16">
 
-            <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.3, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[100%] h-[288px] flex  justify-center items-center bg-[url(/sectores/Agroindrustria.webp)] bg-cover bg-center rounded-lg p-[20px]">
-
-                <a href='#' className='text-white font-bold text-[2rem] text-center px-[30px] py-[10px] bg-white/10 border border-white/20 w-auto rounded-md backdrop-blur-sm '>Agroindrustria Rural</a>
-
-            </motion.article>
-
-            <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[100%] h-[288px] flex justify-center items-center bg-[url(/sectores/Turismoruralyhb.webp)] bg-cover bg-center rounded-lg p-[20px]">
-
-              <a href="" className='text-white font-bold text-[2rem] text-center px-[30px] py-[10px] bg-white/10 border border-white/20 w-auto rounded-md backdrop-blur-sm '>Turismo Rural y Hoteles Boutique</a>
-
-            </motion.article>
-            
-            <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.5, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[100%] h-[288px] flex justify-center items-center bg-[url(/sectores/Clinicasycentroseducativos.webp)] bg-cover bg-center rounded-lg p-[20px]">
-            
-              <a href="" className='text-white font-bold text-[2rem] text-center px-[30px] py-[10px] bg-white/10 border border-white/20 w-auto rounded-md backdrop-blur-sm '>Clínicas y Centros Educativos Privados</a>
-
-            </motion.article>
-
-            <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[100%] h-[288px] flex justify-center items-center bg-[url(/sectores/Sectorpublico.webp)] bg-cover bg-center rounded-lg p-[20px]">
-            
-              <a href="" className='text-white font-bold text-[2rem] text-center px-[30px] py-[10px]bg-white/10 border border-white/20 w-auto rounded-md backdrop-blur-sm '>Sector Público</a>
-
-            </motion.article>  
-          </div>
-        </div>
+      <section className="relative min-h-[300px] bg-[url(/sectores/section_sectores.webp)] lg:min-h-auto lg:bg-none w-full bg-no-repeat bg-center bg-cover flex items-center justify-center z-0">
+       <div className="w-full h-full hidden lg:block "><img src="/sectores/section_sectores.webp" /></div>
+       <div className="absolute bg-gradient-to-b from-white from-0% to-[#060606] to-55% w-full h-full opacity-[20%] z-10"/>
+       <span className="text-[#1E4F91] font-black text-[1.5rem] md:text-[3rem] border-b-4 border-[#A73918] absolute top-7 bg-white/10 rounded-[8px] z-90 block md:hidden">Sectores que Atendemos</span>
+       <Link href="/sectores" className="absolute inline-flex items-center px-[32px] py-[16px] bg-white/10 rounded-[8px] border-1 border-white/20 cursor-pointer text-[32px] lg:text-[64px] font-medium text-white z-20 backdrop-blur-sm">CONOCE MAS <ArrowRight className="w-[29px] h-[29px] h-[] lg:w-[49px] lg:h-[49px]" /></Link>
       </section>
 
       <motion.section
