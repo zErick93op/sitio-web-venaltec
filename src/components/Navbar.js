@@ -95,7 +95,7 @@ export default function Navbar() {
                     <ul className="flex gap-[34px]">
                         <li ><Link href="/" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px] text-2xl sm:text-base md:text-lg">Inicio</Link></li>
                         <li ><Link href="/soluciones" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px] text-2xl sm:text-base md:text-lg">Soluciones</Link></li>
-                        <li ><Link href="#" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px] text-2xl sm:text-base md:text-lg">Sectores</Link></li>
+                        <li ><Link href="/sectores" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px] text-2xl sm:text-base md:text-lg">Sectores</Link></li>
 
                         
 
@@ -138,7 +138,7 @@ export default function Navbar() {
                             <ul className="flex flex-col gap-8 items-center">
                                 <li><Link href="/" className="text-2xl hover:bg-white/10 active:bg-white/10 rounded-lg px-5 py-2">Inicio</Link></li>
                                 <li ><Link href="/soluciones" className="text-2xl hover:bg-white/10 active:bg-white/10 rounded-lg px-5 py-2">Soluciones</Link></li>
-                                <li ><Link href="#" className="text-2xl hover:bg-white/10 rounded-lg active:bg-white/10 px-5 py-2">Sectores</Link></li>
+                                <li ><Link href="/sectores" className="text-2xl hover:bg-white/10 rounded-lg active:bg-white/10 px-5 py-2">Sectores</Link></li>
 
                                 <li><Link href="#" className="text-2xl hover:bg-white/10 rounded-lg active:bg-white/10 px-5 py-2"><button onClick={subnavmobileMenu} type="button" aria-label="Abrir Sub-Menu" className="cursor-pointer">Recursos</button> <ArrowDownIcon className="text-white w-[20px] h-[20px] inline"/></Link></li>
 
