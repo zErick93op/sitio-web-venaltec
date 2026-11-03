@@ -19,7 +19,7 @@ import GradientWaves from "../../components/GradientWaves"
 import { animate, useMotionValue, useTransform } from "framer-motion"
 import { useEffect } from "react"
 import { useState } from "react"
-import { CircleAlert } from "lucide-react"
+import { CircleAlert, RotateCw } from "lucide-react"
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 
@@ -32,6 +32,19 @@ export default function InicioCliente() {
   const tercerCount = useMotionValue(0)
   const cuantoCount = useMotionValue(0)
   const [startCounters, setStartCounters] = useState(false)
+  const [flippedCards, setFlippedCards] = useState([false, false, false])
+
+  const toggleCard = (index) => {
+    setFlippedCards((prev) =>
+      prev.map((item, i) => (i === index ? !item : item))
+    )
+  }
+
+  const resetCard = (index) => {
+    setFlippedCards((prev) =>
+      prev.map((item, i) => (i === index ? false : item))
+    )
+  }
 
   const rounded = useTransform(count, latest => Math.round(latest))
   const segundoRounded = useTransform(segundoCount, latest => Math.round(latest))
@@ -126,117 +139,148 @@ export default function InicioCliente() {
               </div>
               <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-white font-normal text-[1rem] md:text-[1.5rem] text-center">Todo en uno para tu MiPyme</motion.span>
 
-              <div className="relative z-10 grid grid-cols-1 lg:grid-cols-3 min-h-screen p-[50px] gap-[70px] place-items-center">
+              <div className="relative z-10 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 min-h-screen p-4 sm:p-6 md:p-8 xl:p-[50px] gap-6 sm:gap-8 xl:gap-[70px] place-items-stretch">
 
-                <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="bg-white w-[100%] sm:w-[412px] rounded-2xl border-2 border-[#1E4F91] flex flex-col min-h-[896px]">
+                <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="group relative w-full max-w-[412px] mx-auto [perspective:1200px]" onMouseLeave={() => resetCard(0)}>
+                  <div className={`relative h-full w-full rounded-2xl transition-transform duration-[700ms] delay-150 [transform-style:preserve-3d] ${flippedCards[0] ? '[transform:rotateY(180deg)]' : ''}`}>
+                    <div className="bg-white rounded-2xl border-2 border-[#1E4F91] flex flex-col min-h-[640px] md:min-h-[760px] xl:min-h-[896px] [backface-visibility:hidden]">
+                      <div className="p-5 sm:p-[30px] flex flex-col border-b-2 border-[#F1F5F9] rounded-bl-2xl rounded-br-2xl relative overflow-hidden">
+                        <div
+                          className="absolute inset-0 bg-cover bg-center bg-[url(/carrusel-inicio/imagen2.webp)] rounded-[12px]"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-r from-[#163E73] via-[#264670]/89 to-[#6666]/0 rounded-[12px]"/>
 
-                    <div className="p-[30px] flex flex-col border-b-2 border-[#F1F5F9] rounded-bl-2xl rounded-br-2xl relative overflow-hidden">
-                      <div
-                        className="absolute inset-0 bg-cover bg-center bg-[url(/carrusel-inicio/imagen2.webp)] rounded-[12px]"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-r from-[#163E73] via-[#264670]/89 to-[#6666]/0 rounded-[12px]"/>
+                        <h3 className="relative z-10 text-white text-2xl font-bold">Venaltec</h3>
+                        <span className="relative z-10 text-[#79BEFF] font-bold text-2xl">Conecta</span>
+                        <span className="relative z-10 block w-[15%] border-[1.5px] border-[#79BEFF] mt-2"></span>
+                      </div>
+                      <div className="flex flex-1 flex-col justify-between">
+                        <div>
+                          <div className="p-5 sm:p-[20px]">
+                            <div className="flex flex-col gap-[9px]">
+                              <span className="font-black text-[#444650]/90">IDEAL PARA</span>
+                              <span className="text-[#163E73] font-semibold text-xl sm:text-2xl">Para empresas que necesitan mejorar su conectividad.</span>
+                              <span className="px-[10px] py-[5px] inline-flex bg-[#C1C6D5]/50 font-light rounded-[9px] text-[#163E73] gap-[10px] w-fit text-sm sm:text-base"> <CircleAlert/> Puede incluir, según la evaluación</span>
+                            </div>
+                          </div>
 
-                      <h3 className="relative z-10 text-white text-2xl font-bold">Venaltec</h3>
-                      <span className="relative z-10 text-[#79BEFF] font-bold text-2xl">Conecta</span>
-                      <span className="relative z-10 block w-[15%] border-[1.5px] border-[#79BEFF] mt-2"></span>
-                    </div>
-                  <div className="flex flex-1 flex-col justify-between">
-                    <div>
-                      <div className="p-[20px]">
-                        <div className="flex flex-col gap-[9px]">
-                          <span className="font-black text-[#444650]/90">IDEAL PARA</span>
-                          <span className="text-[#163E73] font-semibold text-2xl">Para empresas que necesitan mejorar su conectividad.</span>
-                          <span className="px-[10px] py-[5px] inline-flex bg-[#C1C6D5]/50 font-light rounded-[9px] text-[#163E73] gap-[10px] w-fit"> <CircleAlert/> Puede incluir, según la evaluación</span>
+                          <div className="p-5 sm:p-[20px]">
+                            <ul className="flex flex-col gap-[15px]">
+                              <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[15px] sm:text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Evaluación de conectividad.</li>
+                              <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[15px] sm:text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Implementación de internet satelital mediante proveedores disponibles.</li>
+                              <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[15px] sm:text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Protección básica de la red.</li>
+                              <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[15px] sm:text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Opción de soporte y mantenimiento.</li>
+                            </ul>
+                          </div>
+                        </div>
+                        <div className="w-[100%] p-5 sm:p-[30px] mt-auto">
+                          <div className="flex items-center gap-3">
+                            <a className="flex items-center justify-center gap-[10px] bg-[#163E73] py-[12px] flex-1 font-bold text-white rounded-2xl" href="#">Solicita tu cotización <IconoFlecha/></a>
+                            <button type="button" aria-label="Voltear tarjeta Conecta" onClick={() => toggleCard(0)} className="flex h-11 w-11 items-center justify-center rounded-full bg-[#D1D5DB] text-[#4B5563] shadow-sm transition hover:bg-[#c4c9d1]">
+                              <RotateCw className="h-4 w-4" />
+                            </button>
+                          </div>
                         </div>
                       </div>
-
-                      <div className="p-[20px]">
-                        <ul className="flex flex-col gap-[15px]">
-                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Evaluación de conectividad.</li>
-                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Implementación de internet satelital mediante proveedores disponibles.</li>
-                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Protección básica de la red.</li>
-                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Opción de soporte y mantenimiento.</li>
-                        </ul>
-                      </div>
                     </div>
-                    <div className="w-[100%] text-center flex flex-col p-[30px] mt-auto">
-                      <a className=" flex items-center justify-center gap-[10px] bg-[#163E73] py-[12px] w-[100%] font-bold text-white rounded-2xl" href="#">Solicita tu cotización <IconoFlecha/></a>
+
+                    <div className="absolute inset-0 rounded-2xl overflow-hidden bg-[#F8FAFC] [backface-visibility:hidden] [transform:rotateY(180deg)]">
+                      <img src="/imagenes-flipcard/Paquete1.webp" alt="Paquete Venaltec Conecta" className="absolute inset-0 h-full w-full object-contain object-center p-2" />
                     </div>
                   </div>
                 </motion.article>
 
-                <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="bg-white w-[100%] sm:w-[412px] sm:min-h-[896px]  rounded-2xl border-2 border-[#A73918] flex flex-col relative">
+                <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="group relative w-full max-w-[412px] mx-auto [perspective:1200px]" onMouseLeave={() => resetCard(1)}>
+                  <div className={`relative h-full w-full rounded-2xl transition-transform duration-[700ms] delay-150 [transform-style:preserve-3d] ${flippedCards[1] ? '[transform:rotateY(180deg)]' : ''}`}>
+                    <div className="bg-white rounded-2xl border-2 border-[#A73918] flex flex-col relative min-h-[640px] md:min-h-[760px] xl:min-h-[896px] [backface-visibility:hidden]">
+                      <div className="p-5 sm:p-[32px] bg-[#A73918]/10 border-b-2 border-[#F1F5F9] rounded-2xl relative ">
+                        <div className="absolute inset-0 bg-cover bg-center bg-[url(/carrusel-inicio/imagen2.webp)] rounded-[12px]"/>
+                        <div className="bsolute inset-0 bg-gradient-to-r from-[#163E73] via-[#264670]/89 to-[#6666]/0 rounded-[12px] absolute"/>
 
-
-
-                    <div className="p-[32px] bg-[#A73918]/10 border-b-2 border-[#F1F5F9] rounded-2xl relative ">
-                    
-                    <div className="absolute inset-0 bg-cover bg-center bg-[url(/carrusel-inicio/imagen2.webp)] rounded-[12px]"/>
-
-                    <div className="bsolute inset-0 bg-gradient-to-r from-[#163E73] via-[#264670]/89 to-[#6666]/0 rounded-[12px] absolute"/>
-
-
-                      <h3 className="text-white text-2xl font-bold z-10 relative">Venaltec</h3>
-                      <span className="text-2xl text-[#A73918] font-bold z-10 relative">Protege</span>
-                      <span className="relative z-10 block w-[15%] border-[1.5px] border-[#A73918] mt-2"></span>
-                    </div>
-                    <div className="flex flex-1 flex-col justify-between">
-                      <div className="p-[20px]">
-                        <div className="flex flex-col gap-[9px]">
-                          <span className="font-black text-[#444650]/90">IDEAL PARA</span>
-                          <span className="text-[#163E73] font-semibold text-2xl">Para empresas que necesitan cuidar sus equipos y su información.</span>
-                          <span className="px-[10px] py-[5px] inline-flex bg-[#C1C6D5]/50 font-light rounded-[9px] text-[#163E73] gap-[10px] w-fit"> <CircleAlert className="text-[#A73918]"/> Puede incluir</span>
+                        <h3 className="text-white text-2xl font-bold z-10 relative">Venaltec</h3>
+                        <span className="text-2xl text-[#A73918] font-bold z-10 relative">Protege</span>
+                        <span className="relative z-10 block w-[15%] border-[1.5px] border-[#A73918] mt-2"></span>
+                      </div>
+                      <div className="flex flex-1 flex-col justify-between">
+                        <div className="p-5 sm:p-[20px]">
+                          <div className="flex flex-col gap-[9px]">
+                            <span className="font-black text-[#444650]/90">IDEAL PARA</span>
+                            <span className="text-[#163E73] font-semibold text-xl sm:text-2xl">Para empresas que necesitan cuidar sus equipos y su información.</span>
+                            <span className="px-[10px] py-[5px] inline-flex bg-[#C1C6D5]/50 font-light rounded-[9px] text-[#163E73] gap-[10px] w-fit text-sm sm:text-base"> <CircleAlert className="text-[#A73918]"/> Puede incluir</span>
+                          </div>
+                        </div>
+                        <div className="p-5 sm:p-[20px]">
+                          <ul className="flex flex-col gap-[15px]">
+                            <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-[400] text-[15px] sm:text-[18px]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Evaluación inicial de riesgos tecnológicos.</li>
+                            <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-[400] text-[15px] sm:text-[18px]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Protección de equipos y cuentas, según el alcance contratado.</li>
+                            <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-[400] text-[15px] sm:text-[18px]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Recomendaciones de seguridad.</li>
+                            <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-[400] text-[15px] sm:text-[18px]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Respaldo de información, cuando esté incluido.</li>
+                            <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-[400] text-[15px] sm:text-[18px]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Seguimiento y soporte mediante un servicio contratado.</li>
+                          </ul>
+                        </div>
+                        <div className="w-[100%] p-5 sm:p-[30px] mt-auto">
+                          <div className="flex items-center gap-3">
+                            <a className=" flex items-center justify-center gap-[10px] py-[12px] flex-1 rounded-2xl bg-[#A73918] text-white font-bold " href="#">Solicita tu contización <IconoFlecha/></a>
+                            <button type="button" aria-label="Voltear tarjeta Protege" onClick={() => toggleCard(1)} className="flex h-11 w-11 items-center justify-center rounded-full bg-[#D1D5DB] text-[#4B5563] shadow-sm transition hover:bg-[#c4c9d1]">
+                              <RotateCw className="h-4 w-4" />
+                            </button>
+                          </div>
                         </div>
                       </div>
-                      <div className="p-[20px]">
-                        <ul className="flex flex-col gap-[15px]">
-                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-[400] text-[18px]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Evaluación inicial de riesgos tecnológicos.</li>
-                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-[400] text-[18px]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Protección de equipos y cuentas, según el alcance contratado.</li>
-                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-[400] text-[18px]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Recomendaciones de seguridad.</li>
-                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-[400] text-[18px]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Respaldo de información, cuando esté incluido.</li>
-                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[#163E73] font-[400] text-[18px]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#A73918]  inline mr-[10px]"/>Seguimiento y soporte mediante un servicio contratado.</li>
-                        </ul>
-                      </div>
-                      <div className="w-[100%] h-[100px] text-center flex flex-col p-[30px] mt-auto">
-                        <a className=" flex items-center justify-center gap-[10px] py-[12px] w-[100%] rounded-2xl bg-[#A73918] text-white font-bold " href="#">Solicita tu contización <IconoFlecha/></a>
-                      </div>
                     </div>
+
+                    <div className="absolute inset-0 rounded-2xl overflow-hidden bg-[#F8FAFC] [backface-visibility:hidden] [transform:rotateY(180deg)]">
+                      <img src="/imagenes-flipcard/Paquete2.webp" alt="Paquete Venaltec Protege" className="absolute inset-0 h-full w-full object-contain object-center p-2" />
+                    </div>
+                  </div>
                 </motion.article>
 
-                <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="bg-white w-[100%] sm:w-[412px] rounded-2xl border-2 border-[#1E4F91] flex flex-col min-h-[896px]">
+                <motion.article initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="group relative w-full max-w-[412px] mx-auto [perspective:1200px]" onMouseLeave={() => resetCard(2)}>
+                  <div className={`relative h-full w-full rounded-2xl transition-transform duration-[700ms] delay-150 [transform-style:preserve-3d] ${flippedCards[2] ? '[transform:rotateY(180deg)]' : ''}`}>
+                    <div className="bg-white rounded-2xl border-2 border-[#1E4F91] flex flex-col min-h-[640px] md:min-h-[760px] xl:min-h-[896px] [backface-visibility:hidden]">
+                      <div className="p-5 sm:p-[30px] flex flex-col border-b-2 border-[#F1F5F9] rounded-bl-2xl rounded-br-2xl relative overflow-hidden">
+                        <div
+                          className="absolute inset-0 bg-cover bg-center bg-[url(/carrusel-inicio/imagen2.webp)] rounded-[12px]"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-r from-[#163E73] via-[#264670]/89 to-[#6666]/0 rounded-[12px]"/>
 
-                    <div className="p-[30px] flex flex-col border-b-2 border-[#F1F5F9] rounded-bl-2xl rounded-br-2xl relative overflow-hidden">
-                      <div
-                        className="absolute inset-0 bg-cover bg-center bg-[url(/carrusel-inicio/imagen2.webp)] rounded-[12px]"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-r from-[#163E73] via-[#264670]/89 to-[#6666]/0 rounded-[12px]"/>
-
-                      <h3 className="relative z-10 text-[#79BEFF] text-2xl font-bold">Continuidad</h3>
-                      <span className="relative z-10 text-[#79BEFF] font-light text-2xl">360</span>
-                      <span className="relative z-10 block w-[15%] border-[1.5px] border-[#79BEFF] mt-2"></span>
-                    </div>
-                    <div className="flex flex-1 flex-col justify-between">
-                      <div className="p-[20px]">
-                        <div className="flex flex-col gap-[9px]">
-                          <span className="font-black text-[#444650]/90">IDEAL PARA</span>
-                          <span className="text-[#163E73] font-semibold text-2xl">Para empresas que necesitan integrar conectividad, protección y respaldo.</span>
-                          <span className="px-[10px] py-[5px] inline-flex bg-[#C1C6D5]/50 font-light rounded-[9px] text-[#163E73] gap-[10px] w-fit"> <CircleAlert/> Puede combinar</span>
+                        <h3 className="relative z-10 text-[#79BEFF] text-2xl font-bold">Continuidad</h3>
+                        <span className="relative z-10 text-[#79BEFF] font-light text-2xl">360</span>
+                        <span className="relative z-10 block w-[15%] border-[1.5px] border-[#79BEFF] mt-2"></span>
+                      </div>
+                      <div className="flex flex-1 flex-col justify-between">
+                        <div className="p-5 sm:p-[20px]">
+                          <div className="flex flex-col gap-[9px]">
+                            <span className="font-black text-[#444650]/90">IDEAL PARA</span>
+                            <span className="text-[#163E73] font-semibold text-xl sm:text-2xl">Para empresas que necesitan integrar conectividad, protección y respaldo.</span>
+                            <span className="px-[10px] py-[5px] inline-flex bg-[#C1C6D5]/50 font-light rounded-[9px] text-[#163E73] gap-[10px] w-fit text-sm sm:text-base"> <CircleAlert/> Puede combinar</span>
+                          </div>
+                        </div>
+                        <div className="p-5 sm:p-[20px]">
+                          <ul className="flex flex-col gap-[15px]">
+                            <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[15px] sm:text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Conectividad empresarial.</li>
+                            <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[15px] sm:text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Ciberseguridad gestionada.</li>
+                            <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[15px] sm:text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Respaldo de información.</li>
+                            <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[15px] sm:text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Evaluación de continuidad operativa.</li>
+                            <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[15px] sm:text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Mantenimiento y soporte.</li>
+                            <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[15px] sm:text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Energía autónoma para equipos seleccionados, cuando sea necesaria y técnicamente viable.</li>
+                          </ul>
+                        </div>
+                        <div className="w-[100%] p-5 sm:p-[30px] mt-auto">
+                          <div className="flex items-center gap-3">
+                            <a className="flex items-center justify-center gap-[10px] bg-[#163E73] py-[12px] flex-1 font-bold text-white rounded-2xl" href="#">Solicita tu cotización <IconoFlecha/></a>
+                            <button type="button" aria-label="Voltear tarjeta Continuidad" onClick={() => toggleCard(2)} className="flex h-11 w-11 items-center justify-center rounded-full bg-[#D1D5DB] text-[#4B5563] shadow-sm transition hover:bg-[#c4c9d1]">
+                              <RotateCw className="h-4 w-4" />
+                            </button>
+                          </div>
                         </div>
                       </div>
-                      <div className="p-[20px]">
-                        <ul className="flex flex-col gap-[15px]">
-                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Conectividad empresarial.</li>
-                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Ciberseguridad gestionada.</li>
-                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Respaldo de información.</li>
-                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Evaluación de continuidad operativa.</li>
-                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Mantenimiento y soporte.</li>
-                          <li className="border-b-2 border-[#C1C6D5]/50 pb-2.5 text-[18px] font-[400] text-[#163E73]"><IconoCheck className="text-white w-[25px] h-[25px] p-1.5 rounded-full bg-[#163E73]  inline mr-[10px]"/>Energía autónoma para equipos seleccionados, cuando sea necesaria y técnicamente viable.</li>
-                        </ul>
-                      </div>
-                      <div className="w-[100%] text-center flex flex-col p-[30px] mt-auto">
-                        <a className="flex items-center justify-center gap-[10px] bg-[#163E73] py-[12px] w-[100%] font-bold text-white rounded-2xl" href="#">Solicita tu cotización <IconoFlecha/></a>
-                      </div>
                     </div>
+
+                    <div className="absolute inset-0 rounded-2xl overflow-hidden bg-[#F8FAFC] [backface-visibility:hidden] [transform:rotateY(180deg)]">
+                      <img src="/imagenes-flipcard/Paquete3.webp" alt="Paquete Continuidad 360" className="absolute inset-0 h-full w-full object-contain object-center p-2" />
+                    </div>
+                  </div>
                 </motion.article>
               </div>
             </div>
