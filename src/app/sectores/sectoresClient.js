@@ -43,15 +43,15 @@ export default function SectoresClient(){
                 <section className=" w-full flex flex-col justify-center items-center min-h-auto">
                     <div className="w-full max-w-[1200px] px-[40px] py-12 md:py-[80px] flex flex-col gap-10">
                         <div className="w-full flex flex-col items-center">
-                            <h1 className="text-[#1E4F91] font-bold text-[40px]">Sectores Comerciales</h1>
-                            <span className="text-[#1E4F91] font-medium text-[20px]">Soluciones B2B para industrias, empresas y organizaciones</span>
+                            <h1 className="text-[#1E4F91] font-bold text-[40px] text-center">Sectores Comerciales</h1>
+                            <span className="text-[#1E4F91] font-medium text-[20px] text-center">Soluciones B2B para industrias, empresas y organizaciones</span>
                         </div>
-                        <div className="grid grid-cols-5 grid-rows-4 gap-[10px]">
+                        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 md:grid-rows-4 gap-4 md:gap-[10px]">
 
-                            <Dialog>
-                                <DialogTrigger className="text-center font-bold text-[#163E73] flex flex-col items-center cursor-pointer">
+                            <Dialog className="min-h-[150px]">
+                                <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
                                     <Store className="w-[51px] h-[51px]"/>
-                                    <h3>MiPymes rurales y pequeños negocios comerciales</h3> 
+                                    <h3 className="text-sm sm:text-base">MiPymes rurales y pequeños negocios comerciales</h3> 
                                 </DialogTrigger>
                                 <DialogContent className="bg-white/80 text-center">
                                     <DialogHeader>
@@ -63,10 +63,10 @@ export default function SectoresClient(){
                                 </DialogContent>
                             </Dialog>
                             
-                            <Dialog>
-                                <DialogTrigger className="text-center font-bold text-[#163E73] flex flex-col items-center cursor-pointer">
+                            <Dialog className="min-h-[150px]">
+                                <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
                                     <Tractor className="w-[51px] h-[51px]"/>
-                                    <h3>Agroindustria rural y pequeños negocios agroindustriales</h3>
+                                    <h3 className="text-sm sm:text-base">Agroindustria rural y pequeños negocios agroindustriales</h3>
                                 </DialogTrigger>
                                 <DialogContent className="bg-white/80 text-center">
                                     <DialogHeader>
@@ -78,13 +78,12 @@ export default function SectoresClient(){
                                 </DialogContent>
                             </Dialog>
 
-                            <div>
-                            </div>
+                            <div className="hidden md:block"></div>
 
-                            <Dialog>
-                                <DialogTrigger className="text-center font-bold text-[#163E73] flex flex-col items-center cursor-pointer">
+                            <Dialog className="min-h-[150px]">
+                                <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
                                     <RadioTower className="w-[51px] h-[51px]"/>
-                                    <h3>Empresas con operaciones remotas y contratistas</h3>
+                                    <h3 className="text-sm sm:text-base">Empresas con operaciones remotas y contratistas</h3>
                                 </DialogTrigger>
                                 <DialogContent className="bg-white/80 text-center" >
                                     <DialogHeader>
@@ -96,25 +95,25 @@ export default function SectoresClient(){
                                 </DialogContent>
                             </Dialog>
 
-                            <Dialog> 
-                            <DialogTrigger className="text-center font-bold text-[#163E73] flex flex-col items-center cursor-pointer">
-                                <Droplets className="w-[51px] h-[51px]"/>
-                                <h3>Agua y saneamiento rural</h3>
-                            </DialogTrigger>
-                            <DialogContent className="bg-white/80 text-center">
-                                <DialogHeader>
-                                    <DialogTitle className="text-[#163E73] font-bold text-2xl">Agua y saneamiento rural</DialogTitle>
-                                    <DialogDescription className="text-[#1A1C1C] font-medium">
-                                        Para JASS y organizaciones rurales de agua y saneamiento que necesitan evaluar conectividad de oficina, seguridad de cuentas, respaldo de registros y redes o energía para equipos tecnológicos seleccionados.
-                                    </DialogDescription>
-                                </DialogHeader>
-                            </DialogContent>
+                            <Dialog className="min-h-[150px]"> 
+                                <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
+                                    <Droplets className="w-[51px] h-[51px]"/>
+                                    <h3 className="text-sm sm:text-base">Agua y saneamiento rural</h3>
+                                </DialogTrigger>
+                                <DialogContent className="bg-white/80 text-center">
+                                    <DialogHeader>
+                                        <DialogTitle className="text-[#163E73] font-bold text-2xl">Agua y saneamiento rural</DialogTitle>
+                                        <DialogDescription className="text-[#1A1C1C] font-medium">
+                                            Para JASS y organizaciones rurales de agua y saneamiento que necesitan evaluar conectividad de oficina, seguridad de cuentas, respaldo de registros y redes o energía para equipos tecnológicos seleccionados.
+                                        </DialogDescription>
+                                    </DialogHeader>
+                                </DialogContent>
                             </Dialog>
 
-                            <Dialog>
-                                <DialogTrigger className="text-center font-bold text-[#163E73] flex flex-col items-center cursor-pointer">
+                            <Dialog className="min-h-[150px]">
+                                <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
                                     <HeartPulse className="w-[51px] h-[51px]"/>
-                                    <h3>Salud rural y servicios comunitarios</h3>
+                                    <h3 className="text-sm sm:text-base">Salud rural y servicios comunitarios</h3>
                                 </DialogTrigger>
                                 <DialogContent className="bg-white/80 text-center">
                                     <DialogHeader>
@@ -126,139 +125,135 @@ export default function SectoresClient(){
                                 </DialogContent>
                             </Dialog>
 
-                            <div>
-                            </div>
+                            <div className="hidden md:block"></div>
                             
-                            <div>
-                                <img src="/logos/LogoVenaltec.webp" alt="Logo de Grupo Venaltec" width="242px" height="242px" />
+                            <div className="hidden md:flex items-center justify-center">
+                                <img src="/logos/LogoVenaltec.webp" alt="Logo de Grupo Venaltec" className="w-[180px] md:w-[242px]" />
                             </div>
-                            <div>
-                                
-                            </div>
+                            <div className="hidden md:block"></div>
 
-                            <Dialog>
-                            <DialogTrigger className="text-center font-bold text-[#163E73] flex flex-col items-center cursor-pointer">
-                                <Pickaxe className="w-[51px] h-[51px]"/>
-                                <h3>Minería artesanal y pequeña minería</h3>
-                            </DialogTrigger>
-                            <DialogContent className="bg-white/80 text-center">
-                                <DialogHeader>
-                                    <DialogTitle className="text-[#163E73] font-bold text-2xl">Minería artesanal y pequeña minería</DialogTitle>
-                                    <DialogDescription className="text-[#1A1C1C] font-medium">
-                                        Para operadores, contratistas y proveedores con campamentos o instalaciones remotas. Evaluamos conectividad, redes, protección de equipos, respaldo documental e infraestructura, considerando las condiciones del sitio y requisitos aplicables.
-                                    </DialogDescription>
-                                </DialogHeader>
-                            </DialogContent>
+                            <Dialog className="min-h-[150px]">
+                                <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
+                                    <Pickaxe className="w-[51px] h-[51px]"/>
+                                    <h3 className="text-sm sm:text-base">Minería artesanal y pequeña minería</h3>
+                                </DialogTrigger>
+                                <DialogContent className="bg-white/80 text-center">
+                                    <DialogHeader>
+                                        <DialogTitle className="text-[#163E73] font-bold text-2xl">Minería artesanal y pequeña minería</DialogTitle>
+                                        <DialogDescription className="text-[#1A1C1C] font-medium">
+                                            Para operadores, contratistas y proveedores con campamentos o instalaciones remotas. Evaluamos conectividad, redes, protección de equipos, respaldo documental e infraestructura, considerando las condiciones del sitio y requisitos aplicables.
+                                        </DialogDescription>
+                                    </DialogHeader>
+                                </DialogContent>
                             </Dialog>
 
-                            <Dialog>
-                            <DialogTrigger className="text-center font-bold text-[#163E73] flex flex-col items-center cursor-pointer">
-                                <GraduationCap className="w-[51px] h-[51px] text-[#163E73]"/>
-                                <h3>Educación rural y centros de formación</h3>
-                            </DialogTrigger>
-                            <DialogContent className="bg-white/80 text-center">
-                                <DialogHeader>
-                                    <DialogTitle className="text-[#163E73] font-bold text-2xl">Educación rural y centros de formación</DialogTitle>
-                                    <DialogDescription className="text-[#1A1C1C] font-medium">
-                                        Para instituciones educativas, centros técnicos y organizaciones de capacitación rurales que requieren evaluar conectividad, Wi-Fi, protección de dispositivos y cuentas, respaldo de documentos e infraestructura tecnológica según sus recursos y prioridades.
-                                    </DialogDescription>
-                                </DialogHeader>
-                            </DialogContent>
+                            <Dialog className="min-h-[150px]">
+                                <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
+                                    <GraduationCap className="w-[51px] h-[51px] text-[#163E73]"/>
+                                    <h3 className="text-sm sm:text-base">Educación rural y centros de formación</h3>
+                                </DialogTrigger>
+                                <DialogContent className="bg-white/80 text-center">
+                                    <DialogHeader>
+                                        <DialogTitle className="text-[#163E73] font-bold text-2xl">Educación rural y centros de formación</DialogTitle>
+                                        <DialogDescription className="text-[#1A1C1C] font-medium">
+                                            Para instituciones educativas, centros técnicos y organizaciones de capacitación rurales que requieren evaluar conectividad, Wi-Fi, protección de dispositivos y cuentas, respaldo de documentos e infraestructura tecnológica según sus recursos y prioridades.
+                                        </DialogDescription>
+                                    </DialogHeader>
+                                </DialogContent>
                             </Dialog>
 
-
-                            <div className="col-span-3 text-center">
-                                <h2 className="text-[#1E4F91] text-[40px] font-bold">Grupo Venaltec</h2>
+                            <div className="col-span-full hidden md:block md:col-span-3 text-center">
+                                <h2 className="text-[#1E4F91] text-[28px] sm:text-[32px] md:text-[40px] font-bold">Grupo Venaltec</h2>
                             </div>
 
-                            <Dialog>
-                            <DialogTrigger className="text-center font-bold text-[#163E73] flex flex-col items-center cursor-pointer">
-                                <Handshake className="w-[51px] h-[51px]"/>
-                                <h3>Cooperativas agrarias y agrícolas</h3>
-                            </DialogTrigger>
-                            <DialogContent className="bg-white/80 text-center">
-                                <DialogHeader>
-                                    <DialogTitle className="text-[#163E73] font-bold text-2xl">Cooperativas agrarias y agrícolas</DialogTitle>
-                                    <DialogDescription className="text-[#1A1C1C] font-medium">
-                                        Para cooperativas y asociaciones que compran insumos, acopian, procesan o comercializan cosechas. Podemos evaluar la conexión entre oficinas y centros de acopio, la protección de registros de socios y documentos, y herramientas digitales para coordinar compras y ventas.
-                                    </DialogDescription>
-                                </DialogHeader>
-                            </DialogContent>
+                            <Dialog className="min-h-[150px]">
+                                <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
+                                    <Handshake className="w-[51px] h-[51px]"/>
+                                    <h3 className="text-sm sm:text-base">Cooperativas agrarias y agrícolas</h3>
+                                </DialogTrigger>
+                                <DialogContent className="bg-white/80 text-center">
+                                    <DialogHeader>
+                                        <DialogTitle className="text-[#163E73] font-bold text-2xl">Cooperativas agrarias y agrícolas</DialogTitle>
+                                        <DialogDescription className="text-[#1A1C1C] font-medium">
+                                            Para cooperativas y asociaciones que compran insumos, acopian, procesan o comercializan cosechas. Podemos evaluar la conexión entre oficinas y centros de acopio, la protección de registros de socios y documentos, y herramientas digitales para coordinar compras y ventas.
+                                        </DialogDescription>
+                                    </DialogHeader>
+                                </DialogContent>
                             </Dialog>
 
-                            <Dialog>
-                            <DialogTrigger className="text-center font-bold text-[#163E73] flex flex-col items-center">
-                                <IconoGrupopersonitas className="w-[51px] h-[51px] text-[#163E73]"/>
-                                <h3>Productores, asociaciones y comunidades productivas</h3>
-                            </DialogTrigger>
-                            <DialogContent className="bg-white/80 text-center">
-                                <DialogHeader>
-                                    <DialogTitle className="text-[#163E73] font-bold text-2xl">Productores, asociaciones y comunidades productivas</DialogTitle>
-                                    <DialogDescription className="text-[#1A1C1C] font-medium">
-                                        Para productores, asociaciones y grupos rurales que buscan comunicarse mejor, organizar información, acercarse a compradores y mantener copias de respaldo de documentos sin añadir complejidad innecesaria.
-                                    </DialogDescription>
-                                </DialogHeader>
-                            </DialogContent>
+                            <Dialog className="min-h-[150px]">
+                                <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
+                                    <IconoGrupopersonitas className="w-[51px] h-[51px] text-[#163E73]"/>
+                                    <h3 className="text-sm sm:text-base">Productores, asociaciones y comunidades productivas</h3>
+                                </DialogTrigger>
+                                <DialogContent className="bg-white/80 text-center">
+                                    <DialogHeader>
+                                        <DialogTitle className="text-[#163E73] font-bold text-2xl">Productores, asociaciones y comunidades productivas</DialogTitle>
+                                        <DialogDescription className="text-[#1A1C1C] font-medium">
+                                            Para productores, asociaciones y grupos rurales que buscan comunicarse mejor, organizar información, acercarse a compradores y mantener copias de respaldo de documentos sin añadir complejidad innecesaria.
+                                        </DialogDescription>
+                                    </DialogHeader>
+                                </DialogContent>
                             </Dialog>
 
-                            <Dialog>
-                            <DialogTrigger className="text-center font-bold text-[#163E73] flex flex-col items-center cursor-pointer">
-                                <Landmark className="w-[51px] h-[51px]"/>
-                                <h3>Gobiernos locales y entidades públicas rurales</h3>
-                            </DialogTrigger>
-                            <DialogContent className="bg-white/80 text-center" >
-                                <DialogHeader>
-                                    <DialogTitle className="text-[#163E73] font-bold text-2xl">Gobiernos locales y entidades públicas rurales</DialogTitle>
-                                    <DialogDescription className="text-[#1A1C1C] font-medium">
-                                        Para municipalidades y entidades públicas rurales que necesitan evaluar o mejorar conectividad, redes, cableado, servidores, respaldo, ciberseguridad y digitalización, de acuerdo con sus requerimientos y procedimientos de contratación.
-                                    </DialogDescription>
-                                </DialogHeader>
-                            </DialogContent>
+                            <Dialog className="min-h-[150px]">
+                                <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
+                                    <Landmark className="w-[51px] h-[51px]"/>
+                                    <h3 className="text-sm sm:text-base">Gobiernos locales y entidades públicas rurales</h3>
+                                </DialogTrigger>
+                                <DialogContent className="bg-white/80 text-center" >
+                                    <DialogHeader>
+                                        <DialogTitle className="text-[#163E73] font-bold text-2xl">Gobiernos locales y entidades públicas rurales</DialogTitle>
+                                        <DialogDescription className="text-[#1A1C1C] font-medium">
+                                            Para municipalidades y entidades públicas rurales que necesitan evaluar o mejorar conectividad, redes, cableado, servidores, respaldo, ciberseguridad y digitalización, de acuerdo con sus requerimientos y procedimientos de contratación.
+                                        </DialogDescription>
+                                    </DialogHeader>
+                                </DialogContent>
                             </Dialog>
 
-                            <Dialog>
-                            <DialogTrigger className="text-center font-bold text-[#163E73] flex flex-col items-center cursor-pointer">
-                                <TentTree className="w-[51px] h-[51px]"/>
-                                <h3>Turismo rural, vivencial y de naturaleza</h3>
-                            </DialogTrigger>
-                            <DialogContent className="bg-white/80 text-center">
-                                <DialogHeader>
-                                    <DialogTitle className="text-[#163E73] font-bold text-2xl">Turismo rural, vivencial y de naturaleza</DialogTitle>
-                                    <DialogDescription className="text-[#1A1C1C] font-medium">
-                                        Para hospedajes, albergues, operadores, restaurantes y asociaciones turísticas que desean evaluar conectividad y Wi-Fi, proteger cuentas, respaldar información y mejorar la comunicación con visitantes mediante herramientas digitales.
-                                    </DialogDescription>
-                                </DialogHeader>
-                            </DialogContent>
+                            <Dialog className="min-h-[150px]">
+                                <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
+                                    <TentTree className="w-[51px] h-[51px]"/>
+                                    <h3 className="text-sm sm:text-base">Turismo rural, vivencial y de naturaleza</h3>
+                                </DialogTrigger>
+                                <DialogContent className="bg-white/80 text-center">
+                                    <DialogHeader>
+                                        <DialogTitle className="text-[#163E73] font-bold text-2xl">Turismo rural, vivencial y de naturaleza</DialogTitle>
+                                        <DialogDescription className="text-[#1A1C1C] font-medium">
+                                            Para hospedajes, albergues, operadores, restaurantes y asociaciones turísticas que desean evaluar conectividad y Wi-Fi, proteger cuentas, respaldar información y mejorar la comunicación con visitantes mediante herramientas digitales.
+                                        </DialogDescription>
+                                    </DialogHeader>
+                                </DialogContent>
                             </Dialog>
 
-                            <Dialog>
-                            <DialogTrigger className="text-center font-bold text-[#163E73] flex flex-col items-center cursor-pointer">
-                                <IconoGrupopersonitas className="w-[51px] h-[51px] text-[#163E73]"/>
-                                <h3>Empresas comunales y organizaciones productivas comunales</h3>
-                            </DialogTrigger>
-                            <DialogContent className="bg-white/80 text-center">
-                                <DialogHeader>
-                                    <DialogTitle className="text-[#163E73] font-bold text-2xl">Empresas comunales y organizaciones productivas comunales</DialogTitle>
-                                    <DialogDescription className="text-[#1A1C1C] font-medium">
-                                        Para empresas comunales y organizaciones económicas de comunidades campesinas y nativas que necesitan mejorar sus comunicaciones, proteger equipos y cuentas, respaldar actas y contratos y organizar inventarios, servicios y ventas.
-                                    </DialogDescription>
-                                </DialogHeader>
-                            </DialogContent>
+                            <Dialog className="min-h-[150px]">
+                                <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
+                                    <IconoGrupopersonitas className="w-[51px] h-[51px] text-[#163E73]"/>
+                                    <h3 className="text-sm sm:text-base">Empresas comunales y organizaciones productivas comunales</h3>
+                                </DialogTrigger>
+                                <DialogContent className="bg-white/80 text-center">
+                                    <DialogHeader>
+                                        <DialogTitle className="text-[#163E73] font-bold text-2xl">Empresas comunales y organizaciones productivas comunales</DialogTitle>
+                                        <DialogDescription className="text-[#1A1C1C] font-medium">
+                                            Para empresas comunales y organizaciones económicas de comunidades campesinas y nativas que necesitan mejorar sus comunicaciones, proteger equipos y cuentas, respaldar actas y contratos y organizar inventarios, servicios y ventas.
+                                        </DialogDescription>
+                                    </DialogHeader>
+                                </DialogContent>
                             </Dialog>
 
-                            <Dialog>
-                            <DialogTrigger className="text-center font-bold text-[#163E73] flex flex-col items-center cursor-pointer">
-                                <Beef className="w-[51px] h-[51px]"/>
-                                <h3>Cooperativas ganaderas y organizaciones pecuarias</h3>
-                            </DialogTrigger>
-                            <DialogContent className="bg-white/80 text-center">
-                                <DialogHeader>
-                                    <DialogTitle className="text-[#163E73] font-bold text-2xl">Cooperativas ganaderas y organizaciones pecuarias</DialogTitle>
-                                    <DialogDescription className="text-[#1A1C1C] font-medium">
-                                        Para cooperativas lecheras, asociaciones de criadores y productores pecuarios que necesitan comunicarse entre localidades, organizar registros y proteger información sobre socios, entregas y operaciones.
-                                    </DialogDescription>
-                                </DialogHeader>
-                            </DialogContent>
+                            <Dialog className="min-h-[150px]">
+                                <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
+                                    <Beef className="w-[51px] h-[51px]"/>
+                                    <h3 className="text-sm sm:text-base">Cooperativas ganaderas y organizaciones pecuarias</h3>
+                                </DialogTrigger>
+                                <DialogContent className="bg-white/80 text-center">
+                                    <DialogHeader>
+                                        <DialogTitle className="text-[#163E73] font-bold text-2xl">Cooperativas ganaderas y organizaciones pecuarias</DialogTitle>
+                                        <DialogDescription className="text-[#1A1C1C] font-medium">
+                                            Para cooperativas lecheras, asociaciones de criadores y productores pecuarios que necesitan comunicarse entre localidades, organizar registros y proteger información sobre socios, entregas y operaciones.
+                                        </DialogDescription>
+                                    </DialogHeader>
+                                </DialogContent>
                             </Dialog>
 
                         </div>
