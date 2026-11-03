@@ -17,10 +17,9 @@ export default function Footer() {
                 <ul className="flex flex-col gap-[7px]">
                     <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><Link href="/" className="text-[#98A3B2]">Inicio</Link></motion.li>
                     <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><Link href="/soluciones" className="text-[#98A3B2]">Soluciones</Link></motion.li>
-                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.8, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]"  href="">Sectores</a></motion.li>
+                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.8, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]"  href="/sectores">Sectores</a></motion.li>
                     <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 1.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]" href="">Recursos</a><ArrowDownIcon className="text-[#98A3B2] inline w-[15px] h-[15px] ml-[5px]"/></motion.li>
                     <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 1.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><Link href="/nosotros" className="text-[#98A3B2]">Nosotros</Link></motion.li>
-                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 1.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]"  href="">Paquetes Integrados</a></motion.li>
                 </ul>
             </div>
             <div className="flex flex-row text-center justify-center items-center">
@@ -36,15 +35,18 @@ export default function Footer() {
                     <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><Link className="text-[#98A3B2]" href="/terminoscondiciones">Terminos & Condiciones</Link></motion.li>
                 </ul>
             </div>
-            <div className="flex flex-row text-center justify-center items-center gap-[15px]">
-                <motion.a href="https://www.instagram.com/grupovenaltec/" target="_blank" initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} ><img src="/socials/instagram.webp" alt="" height="45px" width="45px"/></motion.a>
+            <div className="flex flex-col text-center justify-center items-center gap-[15px]">
+                
+                <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="font-medium text-[#98A3B2]">Síguenos en</motion.span>
+                <div className="flex gap-[15px]">
+                    <motion.a href="https://www.instagram.com/grupovenaltec/" target="_blank" initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} ><img src="/socials/instagram.webp" alt="" height="45px" width="45px"/></motion.a>
 
-                <motion.a initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} href="https://www.facebook.com/GVenaltec" target="_blank"><img src="/socials/facebook.webp" alt="Icono Facebook" width="45px" height="45px"/></motion.a>
+                    <motion.a initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} href="https://www.facebook.com/GVenaltec" target="_blank"><img src="/socials/facebook.webp" alt="Icono Facebook" width="45px" height="45px"/></motion.a>
 
-                <motion.a initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} href="https://x.com/GrupoVenaltec" target="_blank"><img src="/socials/x.webp" alt="Icono de X" width="45px" height="45px"/></motion.a>
+                    <motion.a initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} href="https://x.com/GrupoVenaltec" target="_blank"><img src="/socials/x.webp" alt="Icono de X" width="45px" height="45px"/></motion.a>
 
-                <motion.a initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} href="https://www.linkedin.com/company/grupovenaltec/" target="_blank"><img src="/socials/linkedin.webp" alt=" Icono de Linkeding" width="45px" height="45px"/></motion.a>
-
+                    <motion.a initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} href="https://www.linkedin.com/company/grupovenaltec/" target="_blank"><img src="/socials/linkedin.webp" alt=" Icono de Linkeding" width="45px" height="45px"/></motion.a>
+                </div>
             </div>
             <div className=" text-center border-t-1 border-[#E2E8F0]/20 md:col-span-5 md:text-left">
                 <motion.span initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:-50}, visible: { opacity: 1, y: 0} }} className="text-[#98A3B2] block pt-[10px]" >Copyright © 2026 Grupo Venaltec </motion.span>

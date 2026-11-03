@@ -123,7 +123,7 @@ export default function NosotrosClient(){
                             <h3 className="text-[#1E4F91] text-[36px] font-semibold">Cercanía</h3>
                             
                             <div className="bg-[#1E4F91] p-[10px] rounded-tl-[16px] rounded-br-[16px]">
-                                <IconoGrupopersonitas/>
+                                <IconoGrupopersonitas className="text-white"/>
                             </div>
 
                             <p className="text-[#00103E] text-[20px] font-medium text-center leading-[33px]">Entendemos tus necesidades porque estamos cerca de tu negocio. Nuestro enfoque personalizado asegura que cada solución esté diseñada pensando en tus objetivos y retos específicos.</p>
