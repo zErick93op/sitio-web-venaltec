@@ -45,7 +45,7 @@ const Cardsbservicio = [
         texto:"Entrenamos a todo tu equipo de forma práctica y sencilla",
         badge1:"Presencial",
         badge2:"Asíncronico",
-        icon: <IconoGrupopersonitas className="p-[10px] bg-white/10 border-white border-1 rounded-[16px]"/>
+        icon: <IconoGrupopersonitas className="p-[10px] bg-white/10 border-white border-1 rounded-[16px] text-white"/>
     },
     {
         titulo:"Auditorías Internas",

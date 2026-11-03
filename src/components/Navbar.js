@@ -109,7 +109,6 @@ export default function Navbar() {
                         )}                        
 
                         <li ><Link href="/nosotros" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px]  text-2xl sm:text-base md:text-lg">Nosotros</Link></li>
-                        <li ><Link href="#" className="bg-linear-to-r from-[#A73918] to-[#A73918] bg-left-bottom bg-no-repeat bg-[length:0%_3px] transition-[background-size] duration-300 ease-in-out hover:bg-[length:100%_3px]  text-2xl sm:text-base md:text-lg">Paquetes Integrados</Link></li>
                     </ul>   
                 </nav>
                 <div className="text-[#fff] gap-[18px] flex items-center">
