@@ -3,6 +3,7 @@
 import React from 'react'
 import useEmblaCarousel from 'embla-carousel-react'
 import Autoplay from 'embla-carousel-autoplay'
+import Image from 'next/image'
 
 export default function EmblaCarousel() {
   const [emblaRef] = useEmblaCarousel({loop: false}, [Autoplay ({delay: 3000, stopOnInteraction: false,})])
@@ -12,7 +13,7 @@ export default function EmblaCarousel() {
       <div className="embla__viewport h-screen" ref={emblaRef}>
         <div className="embla__container h-full ">
           <div className="embla__slide relative h-full w-full overflow-hidden z-0">
-            <div className="absolute inset-0 bg-[url(/carrusel-inicio/imagenCarrusel1.webp)] bg-cover bg-center z-10" />
+            <Image src="/carrusel-inicio/imagenCarrusel1.webp" alt="" fill priority className="object-cover absolute z-10" />
             <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/40 to-transparent z-20" />
             <div className="absolute h-full w-full z-30 flex justify-start items-center p-[30px]">
               <div className='flex flex-col gap-[20px]'>
@@ -29,7 +30,7 @@ export default function EmblaCarousel() {
           </div>
 
           <div className="embla__slide relative h-full w-full overflow-hidden">
-            <div className="absolute inset-0 bg-[url(/carrusel-inicio/ImagenCarrusel2.webp)] bg-cover bg-center" />
+            <Image src="/carrusel-inicio/imagenCarrusel2.webp" alt="" fill loading="lazy" className="object-cover absolute"/>
             <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/40 to-transparent" />
             <div className="absolute h-full w-full z-30 flex justify-start items-center p-[30px]">
               <div className='flex flex-col gap-[20px]'>
@@ -46,7 +47,7 @@ export default function EmblaCarousel() {
           </div>
 
           <div className="embla__slide relative h-full w-full overflow-hidden">
-            <div className="absolute inset-0 bg-[url(/carrusel-inicio/ImagenCarrusel3.webp)] bg-cover bg-center" />
+            <Image src="/carrusel-inicio/imagenCarrusel3.webp" alt="" fill loading="lazy" className="object-cover absolute"/>
             <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/40 to-transparent" />
             <div className="absolute h-full w-full z-30 flex justify-start items-center p-[30px]">
               <div className='flex flex-col gap-[20px]'>
@@ -62,7 +63,7 @@ export default function EmblaCarousel() {
           </div>
 
           <div className="embla__slide relative h-full w-full overflow-hidden">
-            <div className="absolute inset-0 bg-[url(/carrusel-inicio/ImagenCarrousel4.webp)] bg-cover bg-center" />
+            <Image src="/carrusel-inicio/ImagenCarrousel4.webp" alt="" fill loading="lazy" className="object-cover absolute"/>
             <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/40 to-transparent" />
             <div className="absolute h-full w-full z-30 flex justify-start items-center p-[30px]">
               <div className='flex flex-col gap-[20px]'>
