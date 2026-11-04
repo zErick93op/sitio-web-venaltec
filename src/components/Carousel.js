@@ -47,7 +47,7 @@ export default function EmblaCarousel() {
           </div>
 
           <div className="embla__slide relative h-full w-full overflow-hidden">
-            <Image src="/carrusel-inicio/imagenCarrusel3.webp" alt="" fill loading="lazy" className="object-cover absolute"/>
+            <Image src="/carrusel-inicio/ImagenCarrusel3.webp" alt="" fill loading="lazy" className="object-cover absolute"/>
             <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/40 to-transparent" />
             <div className="absolute h-full w-full z-30 flex justify-start items-center p-[30px]">
               <div className='flex flex-col gap-[20px]'>
