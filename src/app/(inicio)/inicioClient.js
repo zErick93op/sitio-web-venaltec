@@ -22,6 +22,7 @@ import { useState } from "react"
 import { CircleAlert, RotateCw } from "lucide-react"
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
+import Image from "next/image"
 
 
 export default function InicioCliente() {
@@ -145,9 +146,8 @@ export default function InicioCliente() {
                   <div className={`relative h-full w-full rounded-2xl transition-transform duration-[700ms] delay-150 [transform-style:preserve-3d] ${flippedCards[0] ? '[transform:rotateY(180deg)]' : ''}`}>
                     <div className="bg-white rounded-2xl border-2 border-[#1E4F91] flex flex-col min-h-[640px] md:min-h-[760px] xl:min-h-[896px] [backface-visibility:hidden]">
                       <div className="p-5 sm:p-[30px] flex flex-col border-b-2 border-[#F1F5F9] rounded-bl-2xl rounded-br-2xl relative overflow-hidden">
-                        <div
-                          className="absolute inset-0 bg-cover bg-center bg-[url(/carrusel-inicio/ImagenCarrusel2.webp)] rounded-[12px]"
-                        />
+
+                        <Image src="/carrusel-inicio/ImagenCarrusel2.webp" alt="Imagen Card" fill loading="lazy" className="object-cover rounded-[12px]"/>
                         <div className="absolute inset-0 bg-gradient-to-r from-[#163E73] via-[#264670]/89 to-[#6666]/0 rounded-[12px]"/>
 
                         <h3 className="relative z-10 text-white text-2xl font-bold">Venaltec</h3>
@@ -185,7 +185,7 @@ export default function InicioCliente() {
                     </div>
 
                     <div className="absolute inset-0 rounded-2xl overflow-hidden bg-[#F8FAFC] [backface-visibility:hidden] [transform:rotateY(180deg)]">
-                      <img src="/imagenes-flipcard/Paquete1.webp" alt="Paquete Venaltec Conecta" className="absolute inset-0 h-full w-full object-contain object-center p-2" />
+                      <Image src="/imagenes-flipcard/Paquete1.webp" alt="Paquete Venaltec Conecta" fill loading="lazy" className="object-contain" />
                     </div>
                   </div>
                 </motion.article>
@@ -194,7 +194,9 @@ export default function InicioCliente() {
                   <div className={`relative h-full w-full rounded-2xl transition-transform duration-[700ms] delay-150 [transform-style:preserve-3d] ${flippedCards[1] ? '[transform:rotateY(180deg)]' : ''}`}>
                     <div className="bg-white rounded-2xl border-2 border-[#A73918] flex flex-col relative min-h-[640px] md:min-h-[760px] xl:min-h-[896px] [backface-visibility:hidden]">
                       <div className="p-5 sm:p-[32px] bg-[#A73918]/10 border-b-2 border-[#F1F5F9] rounded-2xl relative ">
-                        <div className="absolute inset-0 bg-cover bg-center bg-[url(/carrusel-inicio/ImagenCarrusel2.webp)] rounded-[12px]"/>
+
+                        <Image src="/carrusel-inicio/ImagenCarrusel2.webp" alt="Imagen Card" fill loading="lazy" className="object-cover rounded-[12px]"/>
+
                         <div className="bsolute inset-0 bg-gradient-to-r from-[#163E73] via-[#264670]/89 to-[#6666]/0 rounded-[12px] absolute"/>
 
                         <h3 className="text-white text-2xl font-bold z-10 relative">Venaltec</h3>
@@ -230,7 +232,7 @@ export default function InicioCliente() {
                     </div>
 
                     <div className="absolute inset-0 rounded-2xl overflow-hidden bg-[#F8FAFC] [backface-visibility:hidden] [transform:rotateY(180deg)]">
-                      <img src="/imagenes-flipcard/Paquete2.webp" alt="Paquete Venaltec Protege" className="absolute inset-0 h-full w-full object-contain object-center p-2" />
+                      <Image src="/imagenes-flipcard/Paquete2.webp" alt="Paquete Venaltec Protege" fill loading="lazy" className="object-contain" />
                     </div>
                   </div>
                 </motion.article>
@@ -239,9 +241,7 @@ export default function InicioCliente() {
                   <div className={`relative h-full w-full rounded-2xl transition-transform duration-[700ms] delay-150 [transform-style:preserve-3d] ${flippedCards[2] ? '[transform:rotateY(180deg)]' : ''}`}>
                     <div className="bg-white rounded-2xl border-2 border-[#1E4F91] flex flex-col min-h-[640px] md:min-h-[760px] xl:min-h-[896px] [backface-visibility:hidden]">
                       <div className="p-5 sm:p-[30px] flex flex-col border-b-2 border-[#F1F5F9] rounded-bl-2xl rounded-br-2xl relative overflow-hidden">
-                        <div
-                          className="absolute inset-0 bg-cover bg-center bg-[url(/carrusel-inicio/ImagenCarrusel2.webp)] rounded-[12px]"
-                        />
+                        <Image src="/carrusel-inicio/ImagenCarrusel2.webp" alt="Imagen Card" fill loading="lazy" className="object-cover rounded-[12px]"/>
                         <div className="absolute inset-0 bg-gradient-to-r from-[#163E73] via-[#264670]/89 to-[#6666]/0 rounded-[12px]"/>
 
                         <h3 className="relative z-10 text-[#79BEFF] text-2xl font-bold">Continuidad</h3>
@@ -278,7 +278,7 @@ export default function InicioCliente() {
                     </div>
 
                     <div className="absolute inset-0 rounded-2xl overflow-hidden bg-[#F8FAFC] [backface-visibility:hidden] [transform:rotateY(180deg)]">
-                      <img src="/imagenes-flipcard/Paquete3.webp" alt="Paquete Continuidad 360" className="absolute inset-0 h-full w-full object-contain object-center p-2" />
+                      <Image src="/imagenes-flipcard/Paquete3.webp" alt="Paquete Continuidad 360" fill loading="lazy" className="object-contain" />
                     </div>
                   </div>
                 </motion.article>
@@ -288,7 +288,7 @@ export default function InicioCliente() {
 
 
       <section className="relative min-h-[300px] bg-[url(/sectores/section_sectores.webp)] lg:min-h-auto lg:bg-none w-full bg-no-repeat bg-center bg-cover flex items-center justify-center z-0">
-       <div className="w-full h-full hidden lg:block "><img src="/sectores/section_sectores.webp" /></div>
+       <div className="w-full h-full hidden lg:block lg:min-h-[434px]"><Image src="/sectores/section_sectores.webp" alt="Sectores Grupo Venaltec" fill loading="lazy"/></div>
        <div className="absolute bg-gradient-to-b from-white from-0% to-[#060606] to-55% w-full h-full opacity-[20%] z-10"/>
        <span className="text-[#1E4F91] font-black text-[1.5rem] md:text-[3rem] border-b-4 border-[#A73918] absolute top-7 bg-white/10 rounded-[8px] z-90 block md:hidden">Sectores que Atendemos</span>
        <Link href="/sectores" className="absolute inline-flex items-center px-[32px] py-[16px] bg-white/10 rounded-[8px] border-1 border-white/20 cursor-pointer text-[32px] lg:text-[64px] font-medium text-white z-20 backdrop-blur-sm">CONOCE MAS <ArrowRight className="w-[29px] h-[29px] h-[] lg:w-[49px] lg:h-[49px]" /></Link>
