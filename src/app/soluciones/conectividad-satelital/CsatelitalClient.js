@@ -22,13 +22,13 @@ const modalidades = [
   },
   {
     titulo: "Business",
-    imagen: "/sectores/Sectorpublico.webp",
+    imagen: "/servicios/conectividad-satelital.webp",
     alt: "Conectividad satelital business",
     descripcion: "Mayor prioridad de descarga y soporte técnico premium para operaciones críticas."
   },
   {
     titulo: "Roam",
-    imagen: "/sectores/Turismoruralyhb.webp",
+    imagen: "/servicios/conectividad-satelital.webp",
     alt: "Conectividad satelital roam",
     descripcion: "Perfecta para turismo rural, transporte y operaciones móviles."
   }

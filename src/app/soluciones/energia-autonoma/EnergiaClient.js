@@ -25,19 +25,19 @@ const kits = [
   },
   {
     titulo: "Intermedio 5-10kW",
-    imagen: "/sectores/Agroindrustria.webp",
+    imagen: "/servicios/energia-autonoma.webp",
     alt: "Kit solar intermedio",
     descripcion: "Perfecto para pequeñas empresas, tiendas y oficinas con mayor consumo. Incluye baterías de respaldo y soporte técnico premium. Esta solución permite operar múltiples sistemas simultáneamente sin interrupciones, garantizando la continuidad del negocio incluso en días nublados. Ideal para comercios que requieren estabilidad y ahorro a mediano plazo."
   },
   {
     titulo: "Avanzado 10-25kW",
-    imagen: "/sectores/Clinicasycentroseducativos.webp",
+    imagen: "/servicios/energia-autonoma.webp",
     alt: "Kit solar avanzado",
     descripcion: "Diseñado para medianas empresas, clínicas y hoteles con infraestructura más exigente. Este diseño escalable permite comenzar con una capacidad inicial e ir ampliando según las necesidades del negocio, sin incurrir en costos adicionales de改造. La flexibilidad y escalabilidad lo hacen ideal para negocios en crecimiento."
   },
   {
     titulo: "Kits Personalizado",
-    imagen: "/sectores/Turismoruralyhb.webp",
+    imagen: "/servicios/energia-autonoma.webp",
     alt: "Kit solar personalizado",
     descripcion: "Creamos un sistema solar a la medida de las necesidades específicas de tu negocio. Evaluamos tu consumo, ubicación y presupuesto para diseñar una solución única que maximice el ahorro y la eficiencia. Incluye monitoreo remoto, mantenimiento preventivo y soporte técnico prioritario las 24 horas del día."
   }
@@ -180,12 +180,12 @@ export default function EnergiaAutonoma() {
                 </div>
                 <div className="relative z-10 max-w-[900px] mx-auto flex flex-col gap-[20px]">
                     <div className="flex flex-row gap-[20px]">
-                        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[60%] h-[180px] md:h-[220px]  overflow-hidden bg-white/20 backdrop-blur-sm"></motion.div>
-                        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.35, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[40%] h-[180px] md:h-[220px]  overflow-hidden bg-white/20 backdrop-blur-sm"></motion.div>
+                        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[60%] h-[180px] md:h-[220px]  overflow-hidden bg-white/20 backdrop-blur-sm"><img src="/fotos-energiaautonoma/imagenCampoUno.webp" alt="Imagen en campo uno"/></motion.div>
+                        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.35, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[40%] h-[180px] md:h-[220px]  overflow-hidden bg-white/20 backdrop-blur-sm"><img src="/fotos-energiaautonoma/imagenCampoDos.webp" alt="Imagen en campo dos"/></motion.div>
                     </div>
                     <div className="flex flex-row gap-[20px]">
-                        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.5, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[40%] h-[180px] md:h-[220px]  overflow-hidden bg-white/20 backdrop-blur-sm"></motion.div>
-                        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.65, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[60%] h-[180px] md:h-[220px]  overflow-hidden bg-white/20 backdrop-blur-sm"></motion.div>
+                        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.5, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[40%] h-[180px] md:h-[220px]  overflow-hidden bg-white/20 backdrop-blur-sm"><img src="/fotos-energiaautonoma/imagenCampoTres.webp" alt="Imagen en campo tres"/></motion.div>
+                        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.65, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="w-[60%] h-[180px] md:h-[220px]  overflow-hidden bg-white/20 backdrop-blur-sm"><img src="/fotos-energiaautonoma/imagenCampoCuatro.webp" alt="Imagen en campo cuatro"/></motion.div>
                     </div>
                 </div>
             </section>
