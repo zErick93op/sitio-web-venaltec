@@ -77,7 +77,7 @@ export default function InicioCliente() {
   return (
     <>
       <Navbar/>
-      <EmblaCarousel/>
+      {/* <EmblaCarousel/> */}
       <section className="relative min-h-screen">
         <div className="absolute inset-0 z-0">
           <DotField dotRadius={1.5}
@@ -384,7 +384,7 @@ export default function InicioCliente() {
             </div>
           </div>
           <div className="overflow-x-clip w-full h-[450px] flex flex-col justify-center">
-            <ClientesCarousel/>
+            {/* <ClientesCarousel/> */}
           </div>
         </div>
       </section>
