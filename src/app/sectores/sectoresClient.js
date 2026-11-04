@@ -51,7 +51,7 @@ export default function SectoresClient(){
 
                             <Dialog className="min-h-[150px]">
                                 <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
-                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="transition delay-150 duration-300 ease-in-out hover:scale-125">
+                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}>
                                         <Store className="w-[51px] h-[51px]"/>
                                     </motion.div>
                                     <motion.h3 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-sm sm:text-base">MiPymes rurales y pequeños negocios comerciales</motion.h3> 
@@ -68,7 +68,7 @@ export default function SectoresClient(){
                             
                             <Dialog className="min-h-[150px]">
                                 <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
-                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="transition delay-150 duration-300 ease-in-out hover:scale-125">
+                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}>
                                         <Tractor className="w-[51px] h-[51px]"/>
                                     </motion.div>
                                     <motion.h3 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-sm sm:text-base">Agroindustria rural y pequeños negocios agroindustriales</motion.h3>
@@ -87,7 +87,7 @@ export default function SectoresClient(){
 
                             <Dialog className="min-h-[150px]">
                                 <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
-                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="transition delay-150 duration-300 ease-in-out hover:scale-125">
+                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}>
                                         <RadioTower className="w-[51px] h-[51px]"/>
                                     </motion.div>
                                     <motion.h3 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-sm sm:text-base">Empresas con operaciones remotas y contratistas</motion.h3>
@@ -104,7 +104,7 @@ export default function SectoresClient(){
 
                             <Dialog className="min-h-[150px]"> 
                                 <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
-                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="transition delay-150 duration-300 ease-in-out hover:scale-125">
+                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}>
                                         <Droplets className="w-[51px] h-[51px]"/>
                                     </motion.div>
                                     <motion.h3 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-sm sm:text-base">Agua y saneamiento rural</motion.h3>
@@ -121,7 +121,7 @@ export default function SectoresClient(){
 
                             <Dialog className="min-h-[150px]">
                                 <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
-                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="transition delay-150 duration-300 ease-in-out hover:scale-125">
+                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}>
                                         <HeartPulse className="w-[51px] h-[51px]"/>
                                     </motion.div>
                                     <motion.h3 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-sm sm:text-base">Salud rural y servicios comunitarios</motion.h3>
@@ -146,7 +146,7 @@ export default function SectoresClient(){
 
                             <Dialog className="min-h-[150px]">
                                 <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
-                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="transition delay-150 duration-300 ease-in-out hover:scale-125">
+                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}>
                                         <Pickaxe className="w-[51px] h-[51px]"/>
                                     </motion.div>
                                     <motion.h3 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-sm sm:text-base">Minería artesanal y pequeña minería</motion.h3>
@@ -163,7 +163,7 @@ export default function SectoresClient(){
 
                             <Dialog className="min-h-[150px]">
                                 <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
-                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="transition delay-150 duration-300 ease-in-out hover:scale-125">
+                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}>
                                         <GraduationCap className="w-[51px] h-[51px] text-[#163E73]"/>
                                     </motion.div>
                                     <motion.h3 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-sm sm:text-base">Educación rural y centros de formación</motion.h3>
@@ -184,7 +184,7 @@ export default function SectoresClient(){
 
                             <Dialog className="min-h-[150px]">
                                 <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
-                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="transition delay-150 duration-300 ease-in-out hover:scale-125">
+                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}>
                                         <Handshake className="w-[51px] h-[51px]"/>
                                     </motion.div>
                                     <motion.h3 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-sm sm:text-base">Cooperativas agrarias y agrícolas</motion.h3>
@@ -201,7 +201,7 @@ export default function SectoresClient(){
 
                             <Dialog className="min-h-[150px]">
                                 <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
-                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="transition delay-150 duration-300 ease-in-out hover:scale-125">
+                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}>
                                         <IconoGrupopersonitas className="w-[51px] h-[51px] text-[#163E73]"/>
                                     </motion.div>
                                     <motion.h3 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-sm sm:text-base">Productores, asociaciones y comunidades productivas</motion.h3>
@@ -218,7 +218,7 @@ export default function SectoresClient(){
 
                             <Dialog className="min-h-[150px]">
                                 <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
-                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="transition delay-150 duration-300 ease-in-out hover:scale-125">
+                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}>
                                         <Landmark className="w-[51px] h-[51px]"/>
                                     </motion.div>
                                     <motion.h3 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-sm sm:text-base">Gobiernos locales y entidades públicas rurales</motion.h3>
@@ -235,7 +235,7 @@ export default function SectoresClient(){
 
                             <Dialog className="min-h-[150px]">
                                 <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
-                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="transition delay-150 duration-300 ease-in-out hover:scale-125">
+                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}>
                                         <TentTree className="w-[51px] h-[51px]"/>
                                     </motion.div>
                                     <motion.h3 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-sm sm:text-base">Turismo rural, vivencial y de naturaleza</motion.h3>
@@ -252,7 +252,7 @@ export default function SectoresClient(){
 
                             <Dialog className="min-h-[150px]">
                                 <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
-                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="transition delay-150 duration-300 ease-in-out hover:scale-125">
+                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}>
                                         <IconoGrupopersonitas className="w-[51px] h-[51px] text-[#163E73]"/>
                                     </motion.div>
                                     <motion.h3 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-sm sm:text-base">Empresas comunales y organizaciones productivas comunales</motion.h3>
@@ -269,7 +269,7 @@ export default function SectoresClient(){
 
                             <Dialog className="min-h-[150px]">
                                 <DialogTrigger className="w-full h-full text-center font-bold text-[#163E73] flex flex-col items-center justify-center cursor-pointer px-2 py-4 gap-2">
-                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="transition delay-150 duration-300 ease-in-out hover:scale-125">
+                                    <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}>
                                         <Beef className="w-[51px] h-[51px]"/>
                                     </motion.div>
                                     <motion.h3 initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="text-sm sm:text-base">Cooperativas ganaderas y organizaciones pecuarias</motion.h3>
