@@ -6,6 +6,7 @@ import { Menu } from 'lucide-react'
 import { X } from 'lucide-react'
 import { useLenis } from 'lenis/react'
 import { ArrowDownIcon } from 'lucide-react'
+import Image from 'next/image'
 
 export default function Navbar() {
 
@@ -89,7 +90,7 @@ export default function Navbar() {
         <header className={`sticky top-0 z-50 w-full transition-colors duration-300 ease-out overflow-x-clip ${headerClasses}`}>
             <div className="mx-auto flex max-w-[1500px] items-center justify-around py-[23px]">
                 <div className=' w-[50px] h-[50px] md:w-[70px] md:h-[70px]'>
-                    <img src="../logos/LogoVenaltec.webp" alt="Logo Venaltec"/>
+                    <Image src="/logos/LogoVenaltec.webp" width="200" height="200" priority className="object-contain"/>
                 </div>
                 <nav className="text-[#fff] hidden lg:block">
                     <ul className="flex gap-[34px]">

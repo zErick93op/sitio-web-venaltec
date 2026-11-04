@@ -10,7 +10,7 @@ export default function Footer() {
 
             <div className="flex items-center">
                 <motion.img initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ 
-                    delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} src="../logos/FooterLogoVenaltec.webp" alt="Logo Venaltec Footer" />
+                    delay: 0.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} src="../logos/FooterLogoVenaltec.webp" alt="Logo Venaltec Footer" className="w-full h-auto" />
             </div>
 
             <div className="flex flex-row justify-center items-center text-center">
