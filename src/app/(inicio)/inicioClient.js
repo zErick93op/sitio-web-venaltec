@@ -146,7 +146,7 @@ export default function InicioCliente() {
                     <div className="bg-white rounded-2xl border-2 border-[#1E4F91] flex flex-col min-h-[640px] md:min-h-[760px] xl:min-h-[896px] [backface-visibility:hidden]">
                       <div className="p-5 sm:p-[30px] flex flex-col border-b-2 border-[#F1F5F9] rounded-bl-2xl rounded-br-2xl relative overflow-hidden">
                         <div
-                          className="absolute inset-0 bg-cover bg-center bg-[url(/carrusel-inicio/imagen2.webp)] rounded-[12px]"
+                          className="absolute inset-0 bg-cover bg-center bg-[url(/carrusel-inicio/ImagenCarrusel2.webp)] rounded-[12px]"
                         />
                         <div className="absolute inset-0 bg-gradient-to-r from-[#163E73] via-[#264670]/89 to-[#6666]/0 rounded-[12px]"/>
 
@@ -194,7 +194,7 @@ export default function InicioCliente() {
                   <div className={`relative h-full w-full rounded-2xl transition-transform duration-[700ms] delay-150 [transform-style:preserve-3d] ${flippedCards[1] ? '[transform:rotateY(180deg)]' : ''}`}>
                     <div className="bg-white rounded-2xl border-2 border-[#A73918] flex flex-col relative min-h-[640px] md:min-h-[760px] xl:min-h-[896px] [backface-visibility:hidden]">
                       <div className="p-5 sm:p-[32px] bg-[#A73918]/10 border-b-2 border-[#F1F5F9] rounded-2xl relative ">
-                        <div className="absolute inset-0 bg-cover bg-center bg-[url(/carrusel-inicio/imagen2.webp)] rounded-[12px]"/>
+                        <div className="absolute inset-0 bg-cover bg-center bg-[url(/carrusel-inicio/ImagenCarrusel2.webp)] rounded-[12px]"/>
                         <div className="bsolute inset-0 bg-gradient-to-r from-[#163E73] via-[#264670]/89 to-[#6666]/0 rounded-[12px] absolute"/>
 
                         <h3 className="text-white text-2xl font-bold z-10 relative">Venaltec</h3>
@@ -240,7 +240,7 @@ export default function InicioCliente() {
                     <div className="bg-white rounded-2xl border-2 border-[#1E4F91] flex flex-col min-h-[640px] md:min-h-[760px] xl:min-h-[896px] [backface-visibility:hidden]">
                       <div className="p-5 sm:p-[30px] flex flex-col border-b-2 border-[#F1F5F9] rounded-bl-2xl rounded-br-2xl relative overflow-hidden">
                         <div
-                          className="absolute inset-0 bg-cover bg-center bg-[url(/carrusel-inicio/imagen2.webp)] rounded-[12px]"
+                          className="absolute inset-0 bg-cover bg-center bg-[url(/carrusel-inicio/ImagenCarrusel2.webp)] rounded-[12px]"
                         />
                         <div className="absolute inset-0 bg-gradient-to-r from-[#163E73] via-[#264670]/89 to-[#6666]/0 rounded-[12px]"/>
 
