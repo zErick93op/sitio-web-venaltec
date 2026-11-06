@@ -1,10 +1,21 @@
+
 import { motion } from "framer-motion"
 import Link from "next/link"
 import { ArrowDownIcon } from 'lucide-react'
+import { useState } from "react"
 
 
 
 export default function Footer() {
+    
+        //Funcion para subnavbar
+
+        const [isOpen, setIsOpen] = useState(false)
+
+        const toggleMenu = () => {
+            setIsOpen((prev) => !prev)
+        }
+
     return(
         <footer className="bg-[#163E73] grid grid-cols-1 md:grid-cols-5 p-[23px] gap-5" id="contactos">
 
@@ -18,7 +29,20 @@ export default function Footer() {
                     <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><Link href="/" className="text-[#98A3B2]">Inicio</Link></motion.li>
                     <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.6, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><Link href="/soluciones" className="text-[#98A3B2]">Soluciones</Link></motion.li>
                     <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 0.8, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]"  href="/sectores">Sectores</a></motion.li>
-                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 1.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><a className="text-[#98A3B2]" href="">Recursos</a><ArrowDownIcon className="text-[#98A3B2] inline w-[15px] h-[15px] ml-[5px]"/></motion.li>
+
+                    <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 1.2, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }} className="cursor-pointer">
+                        <button onClick={toggleMenu} type="button" aria-label="Abrir Sub-Menu" className="inline-flex items-center gap-[5px] text-[#98A3B2] cursor-pointer">
+                            <span>Recursos</span> <ArrowDownIcon className="text-[#98A3B2] inline w-[15px] h-[15px]" />
+                        </button>
+
+                        {isOpen && (
+                            <ul className="mt-2 flex flex-col gap-2 pl-3">
+                                <li><Link href="/blog" className="block text-[#98A3B2] hover:text-white">Blog</Link></li>
+                                <li><Link href="/ebooks" className="block text-[#98A3B2] hover:text-white">Ebooks</Link></li>
+                            </ul>
+                        )}
+                    </motion.li>
+
                     <motion.li initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} transition={{ delay: 1.4, duration: 0.5}} variants={{ hidden: { opacity: 0, y:50}, visible: { opacity: 1, y: 0} }}><Link href="/nosotros" className="text-[#98A3B2]">Nosotros</Link></motion.li>
                 </ul>
             </div>
